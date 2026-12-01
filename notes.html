@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,19 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a2606b28cd43f4faea98b7c6f8c57655.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b9d565ae32c896729b9692dad242a6cd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-a2606b28cd43f4faea98b7c6f8c57655.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c81de96222cec82bd58dc79366b0101a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d1d3ae0a4adda09d3b10805e07d09548.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c81de96222cec82bd58dc79366b0101a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -103,6 +99,12 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +112,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -147,7 +149,7 @@ window.Quarto = {
 <meta name="twitter:card" content="summary">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -170,7 +172,6 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
-          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -200,19 +201,13 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455).
-    // Not run on load: stylesheets are set before first paint there, and
-    // scrolling would undo the scroll to a URL fragment (#14973).
-    // The one pixel nudge keeps the reader where they were.
-    const refreshSafariScrollbar = () => {
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        const scrollY = window.scrollY;
-        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        window.scrollTo(0, 1);
         setTimeout(() => {
-          window.scrollTo(0, scrollY);
+          window.scrollTo(0, 0);
           manageTransitions("body", true);
         }, 40);
       }
@@ -306,7 +301,6 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
-      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -321,7 +315,7 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -332,7 +326,8 @@ window.Quarto = {
     <span class="navbar-title">statsplaining</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -363,9 +358,8 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -376,7 +370,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <h5 class="quarto-listing-category-title">Topics</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All topics <span class="quarto-category-count">(68)</span></div><div class="category" data-category="Q2x1c3RlciUyMHRyaWFscw==">Cluster trials <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u">Correlation and regression <span class="quarto-category-count">(8)</span></div><div class="category" data-category="RGlhZ25vc3RpYyUyMHRlc3Rz">Diagnostic tests <span class="quarto-category-count">(4)</span></div><div class="category" data-category="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=">Effect measures and causal inference <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==">Foundations and description <span class="quarto-category-count">(8)</span></div><div class="category" data-category="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==">Hypothesis tests and P values <span class="quarto-category-count">(10)</span></div><div class="category" data-category="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=">Interaction and subgroups <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=">Measurement and agreement <span class="quarto-category-count">(5)</span></div><div class="category" data-category="TWlzc2luZyUyMGRhdGE=">Missing data <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UmFuZG9taXNlZCUyMHRyaWFscw==">Randomised trials <span class="quarto-category-count">(8)</span></div><div class="category" data-category="U3R1ZHklMjBkZXNpZ24=">Study design <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U3Vydml2YWwlMjBhbmFseXNpcw==">Survival analysis <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VHJhbnNmb3JtYXRpb25z">Transformations <span class="quarto-category-count">(6)</span></div><div class="category" data-category="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=">Uncertainty and inference <span class="quarto-category-count">(8)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page-left" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -464,7 +458,7 @@ Topics
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1514764800000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Population attributable fraction">
+<tr data-index="0" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1514764800000" data-listing-file-modified-sort="1796143477885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Population attributable fraction">
 <td>
 <span class="listing-number">68</span>
 </td>
@@ -483,7 +477,7 @@ Topics
 
 </tr>
 
-<tr data-index="1" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2UlMkNUcmFuc2Zvcm1hdGlvbnM=" data-listing-date-sort="1483228800000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Percentage differences, symmetry, and natural logarithms">
+<tr data-index="1" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2UlMkNUcmFuc2Zvcm1hdGlvbnM=" data-listing-date-sort="1483228800000" data-listing-file-modified-sort="1796143477885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Percentage differences, symmetry, and natural logarithms">
 <td>
 <span class="listing-number">67</span>
 </td>
@@ -502,7 +496,7 @@ Topics
 
 </tr>
 
-<tr data-index="2" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1483228800000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="What is a percentage difference?">
+<tr data-index="2" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1483228800000" data-listing-file-modified-sort="1796143477885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="What is a percentage difference?">
 <td>
 <span class="listing-number">66</span>
 </td>
@@ -521,7 +515,7 @@ Topics
 
 </tr>
 
-<tr data-index="3" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1451606400000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Inverse probability weighting">
+<tr data-index="3" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="1451606400000" data-listing-file-modified-sort="1796143477885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Inverse probability weighting">
 <td>
 <span class="listing-number">65</span>
 </td>
@@ -540,7 +534,7 @@ Topics
 
 </tr>
 
-<tr data-index="4" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1420070400000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bootstrap resampling methods">
+<tr data-index="4" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1420070400000" data-listing-file-modified-sort="1796143477885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bootstrap resampling methods">
 <td>
 <span class="listing-number">64</span>
 </td>
@@ -559,7 +553,7 @@ Topics
 
 </tr>
 
-<tr data-index="5" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1388534400000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty beyond sampling error">
+<tr data-index="5" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1388534400000" data-listing-file-modified-sort="1796143477884" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty beyond sampling error">
 <td>
 <span class="listing-number">63</span>
 </td>
@@ -578,7 +572,7 @@ Topics
 
 </tr>
 
-<tr data-index="6" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1388534400000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty and sampling error">
+<tr data-index="6" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="1388534400000" data-listing-file-modified-sort="1796143477884" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty and sampling error">
 <td>
 <span class="listing-number">62</span>
 </td>
@@ -597,7 +591,7 @@ Topics
 
 </tr>
 
-<tr data-index="7" data-categories="TWlzc2luZyUyMGRhdGElMkNSYW5kb21pc2VkJTIwdHJpYWxz" data-listing-date-sort="1356998400000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing outcomes in randomised trials">
+<tr data-index="7" data-categories="TWlzc2luZyUyMGRhdGElMkNSYW5kb21pc2VkJTIwdHJpYWxz" data-listing-date-sort="1356998400000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing outcomes in randomised trials">
 <td>
 <span class="listing-number">61</span>
 </td>
@@ -616,7 +610,7 @@ Topics
 
 </tr>
 
-<tr data-index="8" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Brackets (parentheses) in formulas">
+<tr data-index="8" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Brackets (parentheses) in formulas">
 <td>
 <span class="listing-number">60</span>
 </td>
@@ -635,7 +629,7 @@ Topics
 
 </tr>
 
-<tr data-index="9" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2UlMkNIeXBvdGhlc2lzJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the P value from a confidence interval">
+<tr data-index="9" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2UlMkNIeXBvdGhlc2lzJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the P value from a confidence interval">
 <td>
 <span class="listing-number">59</span>
 </td>
@@ -654,7 +648,7 @@ Topics
 
 </tr>
 
-<tr data-index="10" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2UlMkNIeXBvdGhlc2lzJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the confidence interval from a P value">
+<tr data-index="10" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2UlMkNIeXBvdGhlc2lzJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the confidence interval from a P value">
 <td>
 <span class="listing-number">58</span>
 </td>
@@ -673,7 +667,7 @@ Topics
 
 </tr>
 
-<tr data-index="11" data-categories="UmFuZG9taXNlZCUyMHRyaWFscyUyQ0h5cG90aGVzaXMlMjB0ZXN0cyUyMGFuZCUyMFAlMjB2YWx1ZXM=" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparisons within randomised groups can be very misleading">
+<tr data-index="11" data-categories="UmFuZG9taXNlZCUyMHRyaWFscyUyQ0h5cG90aGVzaXMlMjB0ZXN0cyUyMGFuZCUyMFAlMjB2YWx1ZXM=" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparisons within randomised groups can be very misleading">
 <td>
 <span class="listing-number">57</span>
 </td>
@@ -692,7 +686,7 @@ Topics
 
 </tr>
 
-<tr data-index="12" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation in restricted ranges of data">
+<tr data-index="12" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="1293840000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation in restricted ranges of data">
 <td>
 <span class="listing-number">56</span>
 </td>
@@ -711,7 +705,7 @@ Topics
 
 </tr>
 
-<tr data-index="13" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1230768000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of continuous data from small samples">
+<tr data-index="13" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1230768000000" data-listing-file-modified-sort="1796143477883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of continuous data from small samples">
 <td>
 <span class="listing-number">55</span>
 </td>
@@ -730,7 +724,7 @@ Topics
 
 </tr>
 
-<tr data-index="14" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1230768000000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Parametric v non-parametric methods for data analysis">
+<tr data-index="14" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1230768000000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Parametric v non-parametric methods for data analysis">
 <td>
 <span class="listing-number">54</span>
 </td>
@@ -749,7 +743,7 @@ Topics
 
 </tr>
 
-<tr data-index="15" data-categories="TWlzc2luZyUyMGRhdGE=" data-listing-date-sort="1167609600000" data-listing-file-modified-sort="1796144177793" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing data">
+<tr data-index="15" data-categories="TWlzc2luZyUyMGRhdGE=" data-listing-date-sort="1167609600000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing data">
 <td>
 <span class="listing-number">53</span>
 </td>
@@ -768,7 +762,7 @@ Topics
 
 </tr>
 
-<tr data-index="16" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9uJTJDRm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="1136073600000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The cost of dichotomising continuous variables">
+<tr data-index="16" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9uJTJDRm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="1136073600000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The cost of dichotomising continuous variables">
 <td>
 <span class="listing-number">52</span>
 </td>
@@ -787,7 +781,7 @@ Topics
 
 </tr>
 
-<tr data-index="17" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbiUyQ1VuY2VydGFpbnR5JTIwYW5kJTIwaW5mZXJlbmNl" data-listing-date-sort="1104537600000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Standard deviations and standard errors">
+<tr data-index="17" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbiUyQ1VuY2VydGFpbnR5JTIwYW5kJTIwaW5mZXJlbmNl" data-listing-date-sort="1104537600000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Standard deviations and standard errors">
 <td>
 <span class="listing-number">51</span>
 </td>
@@ -806,7 +800,7 @@ Topics
 
 </tr>
 
-<tr data-index="18" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="1104537600000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation by minimisation">
+<tr data-index="18" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="1104537600000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation by minimisation">
 <td>
 <span class="listing-number">50</span>
 </td>
@@ -825,7 +819,7 @@ Topics
 
 </tr>
 
-<tr data-index="19" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="1072915200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 4: likelihood ratios">
+<tr data-index="19" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="1072915200000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 4: likelihood ratios">
 <td>
 <span class="listing-number">49</span>
 </td>
@@ -844,7 +838,7 @@ Topics
 
 </tr>
 
-<tr data-index="20" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="1072915200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The logrank test">
+<tr data-index="20" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="1072915200000" data-listing-file-modified-sort="1796143477882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The logrank test">
 <td>
 <span class="listing-number">48</span>
 </td>
@@ -863,7 +857,7 @@ Topics
 
 </tr>
 
-<tr data-index="21" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="1041379200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction revisited: the difference between two estimates">
+<tr data-index="21" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="1041379200000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction revisited: the difference between two estimates">
 <td>
 <span class="listing-number">47</span>
 </td>
@@ -882,7 +876,7 @@ Topics
 
 </tr>
 
-<tr data-index="22" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="1009843200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Validating scales and indexes">
+<tr data-index="22" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="1009843200000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Validating scales and indexes">
 <td>
 <span class="listing-number">46</span>
 </td>
@@ -901,7 +895,7 @@ Topics
 
 </tr>
 
-<tr data-index="23" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysing controlled trials with baseline and follow up measurements">
+<tr data-index="23" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysing controlled trials with baseline and follow up measurements">
 <td>
 <span class="listing-number">45</span>
 </td>
@@ -920,7 +914,7 @@ Topics
 
 </tr>
 
-<tr data-index="24" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Concealing treatment allocation in randomised trials">
+<tr data-index="24" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Concealing treatment allocation in randomised trials">
 <td>
 <span class="listing-number">44</span>
 </td>
@@ -939,7 +933,7 @@ Topics
 
 </tr>
 
-<tr data-index="25" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="946684800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Blinding in clinical trials and other studies">
+<tr data-index="25" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="946684800000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Blinding in clinical trials and other studies">
 <td>
 <span class="listing-number">43</span>
 </td>
@@ -958,7 +952,7 @@ Topics
 
 </tr>
 
-<tr data-index="26" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="946684800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The odds ratio">
+<tr data-index="26" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMjBhbmQlMjBjYXVzYWwlMjBpbmZlcmVuY2U=" data-listing-date-sort="946684800000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The odds ratio">
 <td>
 <span class="listing-number">42</span>
 </td>
@@ -977,7 +971,7 @@ Topics
 
 </tr>
 
-<tr data-index="27" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to randomise">
+<tr data-index="27" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796143477881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to randomise">
 <td>
 <span class="listing-number">41</span>
 </td>
@@ -996,7 +990,7 @@ Topics
 
 </tr>
 
-<tr data-index="28" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Variables and parameters">
+<tr data-index="28" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Variables and parameters">
 <td>
 <span class="listing-number">40</span>
 </td>
@@ -1015,7 +1009,7 @@ Topics
 
 </tr>
 
-<tr data-index="29" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation in controlled trials: why randomise?">
+<tr data-index="29" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation in controlled trials: why randomise?">
 <td>
 <span class="listing-number">39</span>
 </td>
@@ -1034,7 +1028,7 @@ Topics
 
 </tr>
 
-<tr data-index="30" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Survival probabilities (the Kaplan-Meier method)">
+<tr data-index="30" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Survival probabilities (the Kaplan-Meier method)">
 <td>
 <span class="listing-number">38</span>
 </td>
@@ -1053,7 +1047,7 @@ Topics
 
 </tr>
 
-<tr data-index="31" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bayesians and frequentists">
+<tr data-index="31" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBpbmZlcmVuY2U=" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bayesians and frequentists">
 <td>
 <span class="listing-number">37</span>
 </td>
@@ -1072,7 +1066,7 @@ Topics
 
 </tr>
 
-<tr data-index="32" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Time to event (survival) data">
+<tr data-index="32" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Time to event (survival) data">
 <td>
 <span class="listing-number">36</span>
 </td>
@@ -1091,7 +1085,7 @@ Topics
 
 </tr>
 
-<tr data-index="33" data-categories="U3R1ZHklMjBkZXNpZ24lMkNVbmNlcnRhaW50eSUyMGFuZCUyMGluZmVyZW5jZQ==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Generalisation and extrapolation">
+<tr data-index="33" data-categories="U3R1ZHklMjBkZXNpZ24lMkNVbmNlcnRhaW50eSUyMGFuZCUyMGluZmVyZW5jZQ==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Generalisation and extrapolation">
 <td>
 <span class="listing-number">35</span>
 </td>
@@ -1110,7 +1104,7 @@ Topics
 
 </tr>
 
-<tr data-index="34" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The intra-cluster correlation coefficient in cluster randomisation">
+<tr data-index="34" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The intra-cluster correlation coefficient in cluster randomisation">
 <td>
 <span class="listing-number">34</span>
 </td>
@@ -1129,7 +1123,7 @@ Topics
 
 </tr>
 
-<tr data-index="35" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Sample size in cluster randomisation">
+<tr data-index="35" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Sample size in cluster randomisation">
 <td>
 <span class="listing-number">33</span>
 </td>
@@ -1148,7 +1142,7 @@ Topics
 
 </tr>
 
-<tr data-index="36" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Weighted comparison of means">
+<tr data-index="36" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477879" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Weighted comparison of means">
 <td>
 <span class="listing-number">32</span>
 </td>
@@ -1167,7 +1161,7 @@ Topics
 
 </tr>
 
-<tr data-index="37" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of a trial randomised in clusters">
+<tr data-index="37" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-file-modified-sort="1796143477879" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of a trial randomised in clusters">
 <td>
 <span class="listing-number">31</span>
 </td>
@@ -1186,7 +1180,7 @@ Topics
 
 </tr>
 
-<tr data-index="38" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Trials randomised in clusters">
+<tr data-index="38" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Trials randomised in clusters">
 <td>
 <span class="listing-number">30</span>
 </td>
@@ -1205,7 +1199,7 @@ Topics
 
 </tr>
 
-<tr data-index="39" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Units of analysis">
+<tr data-index="39" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Units of analysis">
 <td>
 <span class="listing-number">29</span>
 </td>
@@ -1224,7 +1218,7 @@ Topics
 
 </tr>
 
-<tr data-index="40" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Cronbach's alpha">
+<tr data-index="40" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="852076800000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Cronbach's alpha">
 <td>
 <span class="listing-number">28</span>
 </td>
@@ -1243,7 +1237,7 @@ Topics
 
 </tr>
 
-<tr data-index="41" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Detecting skewness from summary information">
+<tr data-index="41" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Detecting skewness from summary information">
 <td>
 <span class="listing-number">27</span>
 </td>
@@ -1262,7 +1256,7 @@ Topics
 
 </tr>
 
-<tr data-index="42" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 3: How to examine heterogeneity">
+<tr data-index="42" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 3: How to examine heterogeneity">
 <td>
 <span class="listing-number">26</span>
 </td>
@@ -1281,7 +1275,7 @@ Topics
 
 </tr>
 
-<tr data-index="43" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 2: compare effect sizes not P values">
+<tr data-index="43" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 2: compare effect sizes not P values">
 <td>
 <span class="listing-number">25</span>
 </td>
@@ -1300,7 +1294,7 @@ Topics
 
 </tr>
 
-<tr data-index="44" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 1: Heterogeneity of effects">
+<tr data-index="44" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBzdWJncm91cHM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 1: Heterogeneity of effects">
 <td>
 <span class="listing-number">24</span>
 </td>
@@ -1319,7 +1313,7 @@ Topics
 
 </tr>
 
-<tr data-index="45" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQlMkNUcmFuc2Zvcm1hdGlvbnM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error proportional to the mean">
+<tr data-index="45" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQlMkNUcmFuc2Zvcm1hdGlvbnM=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error proportional to the mean">
 <td>
 <span class="listing-number">23</span>
 </td>
@@ -1338,7 +1332,7 @@ Topics
 
 </tr>
 
-<tr data-index="46" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQlMkNDb3JyZWxhdGlvbiUyMGFuZCUyMHJlZ3Jlc3Npb24=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error and correlation coefficients">
+<tr data-index="46" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQlMkNDb3JyZWxhdGlvbiUyMGFuZCUyMHJlZ3Jlc3Npb24=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error and correlation coefficients">
 <td>
 <span class="listing-number">22</span>
 </td>
@@ -1357,7 +1351,7 @@ Topics
 
 </tr>
 
-<tr data-index="47" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error">
+<tr data-index="47" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBhZ3JlZW1lbnQ=" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error">
 <td>
 <span class="listing-number">21</span>
 </td>
@@ -1376,7 +1370,7 @@ Topics
 
 </tr>
 
-<tr data-index="48" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparing several groups using analysis of variance">
+<tr data-index="48" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparing several groups using analysis of variance">
 <td>
 <span class="listing-number">20</span>
 </td>
@@ -1395,7 +1389,7 @@ Topics
 
 </tr>
 
-<tr data-index="49" data-categories="VHJhbnNmb3JtYXRpb25zJTJDSHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The use of transformations when comparing two means">
+<tr data-index="49" data-categories="VHJhbnNmb3JtYXRpb25zJTJDSHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The use of transformations when comparing two means">
 <td>
 <span class="listing-number">19</span>
 </td>
@@ -1414,7 +1408,7 @@ Topics
 
 </tr>
 
-<tr data-index="50" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transformations, means and confidence intervals">
+<tr data-index="50" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transformations, means and confidence intervals">
 <td>
 <span class="listing-number">18</span>
 </td>
@@ -1433,7 +1427,7 @@ Topics
 
 </tr>
 
-<tr data-index="51" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transforming data">
+<tr data-index="51" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transforming data">
 <td>
 <span class="listing-number">17</span>
 </td>
@@ -1452,7 +1446,7 @@ Topics
 
 </tr>
 
-<tr data-index="52" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Logarithms">
+<tr data-index="52" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Logarithms">
 <td>
 <span class="listing-number">16</span>
 </td>
@@ -1471,7 +1465,7 @@ Topics
 
 </tr>
 
-<tr data-index="53" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Presentation of numerical data">
+<tr data-index="53" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="820454400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Presentation of numerical data">
 <td>
 <span class="listing-number">15</span>
 </td>
@@ -1490,7 +1484,7 @@ Topics
 
 </tr>
 
-<tr data-index="54" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Multiple significance tests: the Bonferroni method">
+<tr data-index="54" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Multiple significance tests: the Bonferroni method">
 <td>
 <span class="listing-number">14</span>
 </td>
@@ -1509,7 +1503,7 @@ Topics
 
 </tr>
 
-<tr data-index="55" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Absence of evidence is not evidence of absence">
+<tr data-index="55" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796143477876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Absence of evidence is not evidence of absence">
 <td>
 <span class="listing-number">13</span>
 </td>
@@ -1528,7 +1522,7 @@ Topics
 
 </tr>
 
-<tr data-index="56" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects">
+<tr data-index="56" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796143477875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects">
 <td>
 <span class="listing-number">12</span>
 </td>
@@ -1547,7 +1541,7 @@ Topics
 
 </tr>
 
-<tr data-index="57" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects">
+<tr data-index="57" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796143477875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects">
 <td>
 <span class="listing-number">11</span>
 </td>
@@ -1566,7 +1560,7 @@ Topics
 
 </tr>
 
-<tr data-index="58" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The normal distribution">
+<tr data-index="58" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="788918400000" data-listing-file-modified-sort="1796143477875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The normal distribution">
 <td>
 <span class="listing-number">10</span>
 </td>
@@ -1585,7 +1579,7 @@ Topics
 
 </tr>
 
-<tr data-index="59" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Matching">
+<tr data-index="59" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Matching">
 <td>
 <span class="listing-number">9</span>
 </td>
@@ -1604,7 +1598,7 @@ Topics
 
 </tr>
 
-<tr data-index="60" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Quartiles, quintiles, centiles, and other quantiles">
+<tr data-index="60" data-categories="Rm91bmRhdGlvbnMlMjBhbmQlMjBkZXNjcmlwdGlvbg==" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Quartiles, quintiles, centiles, and other quantiles">
 <td>
 <span class="listing-number">8</span>
 </td>
@@ -1623,7 +1617,7 @@ Topics
 
 </tr>
 
-<tr data-index="61" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Some examples of regression towards the mean">
+<tr data-index="61" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Some examples of regression towards the mean">
 <td>
 <span class="listing-number">7</span>
 </td>
@@ -1642,7 +1636,7 @@ Topics
 
 </tr>
 
-<tr data-index="62" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="One- and two-sided tests of significance">
+<tr data-index="62" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="One- and two-sided tests of significance">
 <td>
 <span class="listing-number">6</span>
 </td>
@@ -1661,7 +1655,7 @@ Topics
 
 </tr>
 
-<tr data-index="63" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 3: receiver operating characteristic plots">
+<tr data-index="63" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 3: receiver operating characteristic plots">
 <td>
 <span class="listing-number">5</span>
 </td>
@@ -1680,7 +1674,7 @@ Topics
 
 </tr>
 
-<tr data-index="64" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 2: predictive values">
+<tr data-index="64" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477873" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 2: predictive values">
 <td>
 <span class="listing-number">4</span>
 </td>
@@ -1699,7 +1693,7 @@ Topics
 
 </tr>
 
-<tr data-index="65" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 1: sensitivity and specificity">
+<tr data-index="65" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477873" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 1: sensitivity and specificity">
 <td>
 <span class="listing-number">3</span>
 </td>
@@ -1718,7 +1712,7 @@ Topics
 
 </tr>
 
-<tr data-index="66" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Regression towards the mean">
+<tr data-index="66" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477873" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Regression towards the mean">
 <td>
 <span class="listing-number">2</span>
 </td>
@@ -1737,7 +1731,7 @@ Topics
 
 </tr>
 
-<tr data-index="67" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796144177792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation, regression and repeated data">
+<tr data-index="67" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-file-modified-sort="1796143477872" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation, regression and repeated data">
 <td>
 <span class="listing-number">1</span>
 </td>
@@ -1767,50 +1761,15 @@ Topics
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const toggle = window.document.createElement('button');
-      toggle.type = "button";
-      toggle.setAttribute("role", "switch");
-      toggle.setAttribute("aria-checked", "false");
-      toggle.classList.add('top-right');
-      toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Toggle dark mode");
-      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      toggle.appendChild(i);
-      // Put the toggle in a landmark of its own, so that landmark navigation
-      // can reach it.
-      //
-      // The container is always a fresh direct child of body, and the toggle is
-      // never moved into page furniture that the theme or the author controls.
-      // The toggle is positioned against the page, so any ancestor that
-      // establishes a containing block captures it: a positioned element or a
-      // grid for position: absolute, and transform, filter, will-change or
-      // contain for position: fixed. A direct child of body has none of these
-      // to inherit, and the shift when one appears is silent and visual.
-      //
-      // ARIA says a document should have at most one banner, and axe reports a
-      // duplicate whether or not the banners carry distinct labels. So use a
-      // header when the page has no banner yet, and a named region otherwise.
-      //
-      // A header is a banner wherever it sits, unless it is inside sectioning
-      // content, so this cannot just look at the children of body: a custom
-      // page layout wraps the title block header in a plain div. An explicit
-      // role="banner" always counts.
-      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
-      const hasBanner = Array.from(
-        window.document.querySelectorAll('header:not([role]), [role="banner"]')
-      ).some(function(el) {
-        return el.hasAttribute("role") || el.closest(sectioning) === null;
-      });
-      const container = window.document.createElement(hasBanner ? "div" : "header");
-      if (hasBanner) {
-        container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Toggle dark mode");
-      }
-      container.classList.add('quarto-color-scheme-toggle-container');
-      container.appendChild(toggle);
-      window.document.body.appendChild(container);
+      a.appendChild(i);
+      window.document.body.appendChild(a);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1884,31 +1843,12 @@ Topics
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/gscollins1973\.github\.io\/statsplaining\/");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1922,70 +1862,8 @@ Topics
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1999,7 +1877,6 @@ Topics
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2162,54 +2039,44 @@ Topics
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2307,9 +2174,6 @@ Topics
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
