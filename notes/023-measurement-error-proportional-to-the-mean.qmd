@@ -1,0 +1,15 @@
+---
+title: "Measurement error proportional to the mean"
+number: 23
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;313:106"
+categories: ["Measurement and agreement", "Transformations"]
+bmj-volume: 313
+bmj-page: "106"
+doi: "10.1136/bmj.313.7049.106"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Measurement error proportional to the mean. BMJ 1996;313:106. doi:10.1136/bmj.313.7049.106"
+---

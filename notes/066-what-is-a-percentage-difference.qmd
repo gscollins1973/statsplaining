@@ -1,0 +1,15 @@
+---
+title: "What is a percentage difference?"
+number: 66
+author:
+  - name: "Tim J Cole"
+  - name: "Douglas G Altman"
+date: 2017-01-01
+description: "BMJ 2017;358:j3663"
+categories: ["Effect measures and causal inference"]
+bmj-volume: 358
+bmj-page: "j3663"
+doi: "10.1136/bmj.j3663"
+doi-status: article-id
+reference: "Cole TJ, Altman DG. What is a percentage difference? BMJ 2017;358:j3663. doi:10.1136/bmj.j3663"
+---

@@ -1,0 +1,15 @@
+---
+title: "Analysis of continuous data from small samples"
+number: 55
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 2009-01-01
+description: "BMJ 2009;338:a3166"
+categories: ["Hypothesis tests and P values"]
+bmj-volume: 338
+bmj-page: "a3166"
+doi: "10.1136/bmj.a3166"
+doi-status: article-id
+reference: "Bland JM, Altman DG. Analysis of continuous data from small samples. BMJ 2009;338:a3166. doi:10.1136/bmj.a3166"
+---

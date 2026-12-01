@@ -1,0 +1,15 @@
+---
+title: "Presentation of numerical data"
+number: 15
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1996-01-01
+description: "BMJ 1996;312:572"
+categories: ["Foundations and description"]
+bmj-volume: 312
+bmj-page: "572"
+doi: "10.1136/bmj.312.7030.572"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Presentation of numerical data. BMJ 1996;312:572. doi:10.1136/bmj.312.7030.572"
+---

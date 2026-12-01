@@ -1,0 +1,15 @@
+---
+title: "Trials randomised in clusters"
+number: 30
+author:
+  - name: "J Martin Bland"
+  - name: "Sally M Kerry"
+date: 1997-01-01
+description: "BMJ 1997;315:600"
+categories: ["Cluster trials"]
+bmj-volume: 315
+bmj-page: "600"
+doi: "10.1136/bmj.315.7108.600"
+doi-status: pattern
+reference: "Bland JM, Kerry SM. Trials randomised in clusters. BMJ 1997;315:600. doi:10.1136/bmj.315.7108.600"
+---

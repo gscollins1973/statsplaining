@@ -1,0 +1,15 @@
+---
+title: "Sample size in cluster randomisation"
+number: 33
+author:
+  - name: "Sally M Kerry"
+  - name: "J Martin Bland"
+date: 1998-01-01
+description: "BMJ 1998;316:549"
+categories: ["Cluster trials"]
+bmj-volume: 316
+bmj-page: "549"
+doi: "10.1136/bmj.316.7130.549"
+doi-status: pattern
+reference: "Kerry SM, Bland JM. Sample size in cluster randomisation. BMJ 1998;316:549. doi:10.1136/bmj.316.7130.549"
+---

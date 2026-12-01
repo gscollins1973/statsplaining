@@ -1,0 +1,15 @@
+---
+title: "How to randomise"
+number: 41
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1999-01-01
+description: "BMJ 1999;319:703"
+categories: ["Randomised trials"]
+bmj-volume: 319
+bmj-page: "703"
+doi: "10.1136/bmj.319.7211.703"
+doi-status: pattern
+reference: "Altman DG, Bland JM. How to randomise. BMJ 1999;319:703. doi:10.1136/bmj.319.7211.703"
+---

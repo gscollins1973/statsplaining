@@ -1,0 +1,23 @@
+---
+title: "All Statistics Notes"
+description: "Every note in the series, newest first. Search by title or author, sort any column, or filter by topic."
+page-layout: full
+toc: false
+listing:
+  contents: notes
+  type: table
+  sort: ["number desc"]
+  fields: [number, title, author, date, categories]
+  field-display-names:
+    number: "No."
+    date: "Year"
+    categories: "Topics"
+  field-links: [title]
+  date-format: YYYY
+  sort-ui: [number, title, author, date]
+  filter-ui: [title, author, categories]
+  categories: true
+  page-size: 25
+  table-striped: false
+  table-hover: false
+---

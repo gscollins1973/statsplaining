@@ -1,0 +1,15 @@
+---
+title: "Parametric v non-parametric methods for data analysis"
+number: 54
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 2009-01-01
+description: "BMJ 2009;338:a3167"
+categories: ["Hypothesis tests and P values"]
+bmj-volume: 338
+bmj-page: "a3167"
+doi: "10.1136/bmj.a3167"
+doi-status: article-id
+reference: "Altman DG, Bland JM. Parametric v non-parametric methods for data analysis. BMJ 2009;338:a3167. doi:10.1136/bmj.a3167"
+---

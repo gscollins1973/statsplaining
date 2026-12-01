@@ -1,0 +1,15 @@
+---
+title: "The odds ratio"
+number: 42
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 2000-01-01
+description: "BMJ 2000;320:1468"
+categories: ["Effect measures and causal inference"]
+bmj-volume: 320
+bmj-page: "1468"
+doi: "10.1136/bmj.320.7247.1468"
+doi-status: pattern
+reference: "Bland JM, Altman DG. The odds ratio. BMJ 2000;320:1468. doi:10.1136/bmj.320.7247.1468"
+---

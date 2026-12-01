@@ -1,0 +1,15 @@
+---
+title: "Logarithms"
+number: 16
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;312:700"
+categories: ["Transformations"]
+bmj-volume: 312
+bmj-page: "700"
+doi: "10.1136/bmj.312.7032.700"
+doi-status: verified
+reference: "Bland JM, Altman DG. Logarithms. BMJ 1996;312:700. doi:10.1136/bmj.312.7032.700"
+---

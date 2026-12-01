@@ -1,0 +1,15 @@
+---
+title: "Uncertainty beyond sampling error"
+number: 63
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 2014-01-01
+description: "BMJ 2014;349:g7065"
+categories: ["Uncertainty and inference"]
+bmj-volume: 349
+bmj-page: "g7065"
+doi: "10.1136/bmj.g7065"
+doi-status: article-id
+reference: "Altman DG, Bland JM. Uncertainty beyond sampling error. BMJ 2014;349:g7065. doi:10.1136/bmj.g7065"
+---

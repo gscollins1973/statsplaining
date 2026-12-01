@@ -1,0 +1,15 @@
+---
+title: "Survival probabilities (the Kaplan-Meier method)"
+number: 38
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1998-01-01
+description: "BMJ 1998;317:1572"
+categories: ["Survival analysis"]
+bmj-volume: 317
+bmj-page: "1572"
+doi: "10.1136/bmj.317.7172.1572"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Survival probabilities (the Kaplan-Meier method). BMJ 1998;317:1572. doi:10.1136/bmj.317.7172.1572"
+---

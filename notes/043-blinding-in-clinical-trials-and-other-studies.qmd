@@ -1,0 +1,15 @@
+---
+title: "Blinding in clinical trials and other studies"
+number: 43
+author:
+  - name: "Simon J Day"
+  - name: "Douglas G Altman"
+date: 2000-01-01
+description: "BMJ 2000;321:504"
+categories: ["Randomised trials"]
+bmj-volume: 321
+bmj-page: "504"
+doi: "10.1136/bmj.321.7259.504"
+doi-status: pattern
+reference: "Day SJ, Altman DG. Blinding in clinical trials and other studies. BMJ 2000;321:504. doi:10.1136/bmj.321.7259.504"
+---

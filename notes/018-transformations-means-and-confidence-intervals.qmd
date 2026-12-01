@@ -1,0 +1,15 @@
+---
+title: "Transformations, means and confidence intervals"
+number: 18
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;312:1079"
+categories: ["Transformations"]
+bmj-volume: 312
+bmj-page: "1079"
+doi: "10.1136/bmj.312.7038.1079"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Transformations, means and confidence intervals. BMJ 1996;312:1079. doi:10.1136/bmj.312.7038.1079"
+---

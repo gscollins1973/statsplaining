@@ -1,0 +1,15 @@
+---
+title: "The use of transformations when comparing two means"
+number: 19
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;312:1153"
+categories: ["Transformations", "Hypothesis tests and P values"]
+bmj-volume: 312
+bmj-page: "1153"
+doi: "10.1136/bmj.312.7039.1153"
+doi-status: pattern
+reference: "Bland JM, Altman DG. The use of transformations when comparing two means. BMJ 1996;312:1153. doi:10.1136/bmj.312.7039.1153"
+---

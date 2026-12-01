@@ -1,0 +1,70 @@
+---
+title: "Previous authors"
+description: "Douglas G Altman and J Martin Bland began the BMJ Statistics Notes in 1994 and wrote most of the first 68."
+toc: false
+---
+
+Doug Altman and Martin Bland started the series in 1994, edited it together, and wrote most of its first 68 notes. In 1993 the BMJ asked Altman to write short statistical articles for its readers. Bland, then at St George's Hospital Medical School in London, joined him, and their first note appeared the following year. Bland and Altman have told the story themselves in [Drip-Feed Education: Statistics Notes in the British Medical Journal](https://www-users.york.ac.uk/~mb55/pubs/statnote9.pdf).
+
+::: {.person}
+::: {.monogram}
+DA
+:::
+::: {.person-body}
+## Douglas G Altman
+
+::: {.role}
+1948 to 2018. Professor of Statistics in Medicine, University of Oxford
+:::
+
+Doug Altman led the Cancer Research UK Medical Statistics Group from 1988, moved it to Oxford in 1995 and founded the Centre for Statistics in Medicine there. He became Professor of Statistics in Medicine in 1998.
+
+He spent his career pressing for better statistics in medical research. In 1982 he argued that the general standard of statistics in medical journals was poor, and he went on to champion reporting guidelines, beginning with CONSORT for randomised trials. In 2006 he co-founded the EQUATOR Network, which promotes transparent and accurate reporting of health research. His books include *Practical Statistics for Medical Research* (1991) and, as co-editor, *Statistics with Confidence*.
+
+He received the Royal Statistical Society's Bradford Hill Medal (1997) and the BMJ Lifetime Achievement Award (2015), and was a Fellow of the Academy of Medical Sciences. He died on 3 June 2018, aged 69.
+
+::: {.links}
+[Obituary in the BMJ, 2018](https://doi.org/10.1136/bmj.k2588)
+:::
+:::
+:::
+
+::: {.person}
+::: {.monogram}
+MB
+:::
+::: {.person-body}
+## J Martin Bland
+
+::: {.role}
+Emeritus Professor of Health Statistics, University of York
+:::
+
+Martin Bland studied at Imperial College London and completed a PhD in epidemiology at the University of London. He spent 27 years at St George's Hospital Medical School, latterly as Professor of Medical Statistics, before moving to the University of York as Professor of Health Statistics in 2003. He retired in 2015 and is now Emeritus Professor.
+
+With Doug Altman he developed the Bland–Altman method for comparing two ways of measuring the same thing; their 1986 paper in *The Lancet* is among the most cited papers ever published. His own research interests are the design and analysis of studies of clinical measurement and of cluster randomised trials, and he wrote the series' notes on cluster trials with Sally Kerry.
+
+He wrote *An Introduction to Medical Statistics* (Oxford University Press, now in its fourth edition) and, with Janet Peacock, *Statistical Questions in Evidence-based Medicine*. He has published more than 290 refereed articles, was named an ISI Highly Cited Researcher in 2007 and received an NIHR Senior Investigator award in 2008.
+
+::: {.links}
+[Martin Bland's website](https://www-users.york.ac.uk/~mb55/) \
+[His own list of the Statistics Notes](https://www-users.york.ac.uk/~mb55/pubs/pbstnote.htm)
+:::
+:::
+:::
+
+## Other contributors
+
+Altman and Bland kept editorial control of the series but invited colleagues to write notes with them. Nine other statisticians appear in the catalogue.
+
+::: {.guest-list}
+- **Sally M Kerry** wrote five notes with Martin Bland, on cluster randomised trials.
+- **John NS Matthews** wrote three notes with Doug Altman on interaction and heterogeneity of effects.
+- **Andrew J Vickers** wrote two notes with Altman, on baseline and follow-up measurements and on missing outcomes in trials.
+- **Mohammad Ali Mansournia** wrote two notes with Altman, on inverse probability weighting and population attributable fraction.
+- **Tim J Cole** wrote two notes with Altman on percentage differences.
+- **Simon J Day** wrote the note on blinding in clinical trials.
+- **Kenneth F Schulz** wrote the note on concealing treatment allocation.
+- **Jonathan J Deeks** wrote the fourth note on diagnostic tests, on likelihood ratios.
+- **Patrick Royston** wrote the note on the cost of dichotomising continuous variables.
+:::

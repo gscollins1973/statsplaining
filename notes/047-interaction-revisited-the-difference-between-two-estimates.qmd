@@ -1,0 +1,15 @@
+---
+title: "Interaction revisited: the difference between two estimates"
+number: 47
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 2003-01-01
+description: "BMJ 2003;326:219"
+categories: ["Interaction and subgroups"]
+bmj-volume: 326
+bmj-page: "219"
+doi: "10.1136/bmj.326.7382.219"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Interaction revisited: the difference between two estimates. BMJ 2003;326:219. doi:10.1136/bmj.326.7382.219"
+---

@@ -1,0 +1,15 @@
+---
+title: "Comparing several groups using analysis of variance"
+number: 20
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1996-01-01
+description: "BMJ 1996;312:1472"
+categories: ["Hypothesis tests and P values"]
+bmj-volume: 312
+bmj-page: "1472"
+doi: "10.1136/bmj.312.7044.1472"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Comparing several groups using analysis of variance. BMJ 1996;312:1472. doi:10.1136/bmj.312.7044.1472"
+---

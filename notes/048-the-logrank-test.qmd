@@ -1,0 +1,15 @@
+---
+title: "The logrank test"
+number: 48
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 2004-01-01
+description: "BMJ 2004;328:1073"
+categories: ["Survival analysis"]
+bmj-volume: 328
+bmj-page: "1073"
+doi: "10.1136/bmj.328.7447.1073"
+doi-status: pattern
+reference: "Bland JM, Altman DG. The logrank test. BMJ 2004;328:1073. doi:10.1136/bmj.328.7447.1073"
+---

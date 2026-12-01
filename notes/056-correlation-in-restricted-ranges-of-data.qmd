@@ -1,0 +1,15 @@
+---
+title: "Correlation in restricted ranges of data"
+number: 56
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 2011-01-01
+description: "BMJ 2011;342:d556"
+categories: ["Correlation and regression"]
+bmj-volume: 342
+bmj-page: "d556"
+doi: "10.1136/bmj.d556"
+doi-status: article-id
+reference: "Bland JM, Altman DG. Correlation in restricted ranges of data. BMJ 2011;342:d556. doi:10.1136/bmj.d556"
+---

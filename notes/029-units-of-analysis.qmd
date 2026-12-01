@@ -1,0 +1,15 @@
+---
+title: "Units of analysis"
+number: 29
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1997-01-01
+description: "BMJ 1997;314:1874"
+categories: ["Study design"]
+bmj-volume: 314
+bmj-page: "1874"
+doi: "10.1136/bmj.314.7098.1874"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Units of analysis. BMJ 1997;314:1874. doi:10.1136/bmj.314.7098.1874"
+---

@@ -1,0 +1,72 @@
+---
+pagetitle: "statsplaining: the BMJ Statistics Notes"
+page-layout: custom
+toc: false
+listing:
+  id: latest
+  contents: notes
+  type: grid
+  grid-columns: 3
+  sort: ["date desc", "number desc"]
+  max-items: 6
+  fields: [title, author, date, description]
+  date-format: YYYY
+---
+
+::: {.hero}
+::: {.wrap}
+::: {.hero-grid}
+
+::: {.hero-copy}
+# Short notes that explain statistics
+
+Since 1994 the BMJ Statistics Notes have explained one statistical idea at a time, in a page or two, for people who do and read research. statsplaining is the home of the series: every note catalogued in one place, and every new note from Gary Collins and Richard Riley added as it appears.
+
+::: {.cta-row}
+[Browse the notes](notes.qmd){.btn-solid}
+[Meet the authors](authors/current.qmd){.btn-line}
+:::
+:::
+
+::: {.hero-chart}
+{{< include _generated/chart.md >}}
+:::
+
+:::
+:::
+:::
+
+::: {.section}
+::: {.wrap}
+
+## Latest notes
+
+::: {#latest}
+:::
+
+[See every note in the catalogue](notes.qmd){.section-more}
+
+:::
+:::
+
+::: {.section}
+::: {.wrap}
+
+## Browse by topic
+
+{{< include _generated/topics.md >}}
+
+:::
+:::
+
+::: {.section}
+::: {.wrap}
+
+## The series restarts
+
+After a long pause, the Statistics Notes are starting again. Professors [Gary Collins and Richard Riley](authors/current.qmd) now lead the series and will each write new notes. They follow [Doug Altman and Martin Bland](authors/previous.qmd), who began it in 1994.
+
+{{< include _generated/new-notes.md >}}
+
+:::
+:::

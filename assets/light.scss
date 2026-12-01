@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+$body-bg: #F6F8FA;
+$body-color: #13202F;
+$link-color: #2250C0;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$primary: #2F5FD0;
+$font-family-sans-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$headings-font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 700;
+$headings-color: #0E1A29;
+$font-size-base: 1.075rem;
+$line-height-base: 1.62;
+$navbar-bg: #F6F8FA;
+$navbar-fg: #13202F;
+$navbar-hl: #2250C0;
+$footer-bg: #F6F8FA;
+$footer-fg: #566578;
+$border-radius: 6px;
+$code-bg: #EAF0F8;
+
+/*-- scss:rules --*/
+:root {
+  --paper: #F6F8FA;
+  --surface: #FFFFFF;
+  --ink: #13202F;
+  --muted: #566578;
+  --rule: #D8E0E8;
+  --grid: #E3EAF0;
+  --accent: #2F5FD0;
+  --accent-text: #2250C0;
+  --on-accent: #FFFFFF;
+  --bar: #3B66D6;
+  --new: #F2B705;
+  --new-ink: #3A2A00;
+  --chip-bg: #EAF0F8;
+}

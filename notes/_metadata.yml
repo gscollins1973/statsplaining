@@ -1,0 +1,8 @@
+# Applies to every page in notes/ (old and new).
+format:
+  html:
+    template-partials:
+      - ../assets/title-block.html
+    date-format: YYYY
+    title-block-banner: false
+    toc: false

@@ -1,0 +1,15 @@
+---
+title: "Interaction 1: Heterogeneity of effects"
+number: 24
+author:
+  - name: "Douglas G Altman"
+  - name: "John NS Matthews"
+date: 1996-01-01
+description: "BMJ 1996;313:486"
+categories: ["Interaction and subgroups"]
+bmj-volume: 313
+bmj-page: "486"
+doi: "10.1136/bmj.313.7055.486"
+doi-status: pattern
+reference: "Altman DG, Matthews JNS. Interaction 1: Heterogeneity of effects. BMJ 1996;313:486. doi:10.1136/bmj.313.7055.486"
+---

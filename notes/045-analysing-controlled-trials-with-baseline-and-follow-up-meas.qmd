@@ -1,0 +1,15 @@
+---
+title: "Analysing controlled trials with baseline and follow up measurements"
+number: 45
+author:
+  - name: "Andrew J Vickers"
+  - name: "Douglas G Altman"
+date: 2001-01-01
+description: "BMJ 2001;323:1123"
+categories: ["Randomised trials"]
+bmj-volume: 323
+bmj-page: "1123"
+doi: "10.1136/bmj.323.7321.1123"
+doi-status: pattern
+reference: "Vickers AJ, Altman DG. Analysing controlled trials with baseline and follow up measurements. BMJ 2001;323:1123. doi:10.1136/bmj.323.7321.1123"
+---

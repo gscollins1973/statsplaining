@@ -1,0 +1,15 @@
+---
+title: "Concealing treatment allocation in randomised trials"
+number: 44
+author:
+  - name: "Douglas G Altman"
+  - name: "Kenneth F Schulz"
+date: 2001-01-01
+description: "BMJ 2001;323:446"
+categories: ["Randomised trials"]
+bmj-volume: 323
+bmj-page: "446"
+doi: "10.1136/bmj.323.7310.446"
+doi-status: pattern
+reference: "Altman DG, Schulz KF. Concealing treatment allocation in randomised trials. BMJ 2001;323:446. doi:10.1136/bmj.323.7310.446"
+---

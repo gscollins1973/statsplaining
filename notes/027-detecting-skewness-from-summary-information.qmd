@@ -1,0 +1,15 @@
+---
+title: "Detecting skewness from summary information"
+number: 27
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1996-01-01
+description: "BMJ 1996;313:1200"
+categories: ["Foundations and description"]
+bmj-volume: 313
+bmj-page: "1200"
+doi: "10.1136/bmj.313.7066.1200"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Detecting skewness from summary information. BMJ 1996;313:1200. doi:10.1136/bmj.313.7066.1200"
+---

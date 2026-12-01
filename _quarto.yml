@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  # Rebuilds the home-page chart, topic list and "new notes" blocks in _generated/
+  # from the front matter of every page in notes/. Runs automatically on render.
+  pre-render: scripts/build_site_data.py
+  render:
+    - index.qmd
+    - notes.qmd
+    - about.qmd
+    - 404.qmd
+    - authors/*.qmd
+    - notes/*.qmd
+
+execute:
+  freeze: auto   # new notes with R/Python code only re-run when their source changes
+
+website:
+  title: "statsplaining"
+  description: "The BMJ Statistics Notes: short, practical explanations of the statistics behind medical research."
+  # site-url: https://your-domain.example      # set this before publishing (needed for sitemap and social cards)
+  favicon: assets/favicon.svg
+  open-graph: true
+  twitter-card: true
+  back-to-top-navigation: true
+  bread-crumbs: false
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    logo: assets/mark.svg
+    title: "statsplaining"
+    pinned: true
+    left:
+      - text: "Notes"
+        href: notes.qmd
+      - text: "Authors"
+        menu:
+          - text: "Current authors"
+            href: authors/current.qmd
+          - text: "Previous authors"
+            href: authors/previous.qmd
+      - text: "About"
+        href: about.qmd
+  page-footer:
+    border: false
+    left: |
+      statsplaining catalogues the BMJ Statistics Notes. Each note remains subject to the copyright terms of its publisher and authors.
+    right: |
+      Built with [Quarto](https://quarto.org).
+
+format:
+  html:
+    theme:
+      light: [assets/light.scss, assets/site.scss]
+      dark: [assets/dark.scss, assets/site.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    lang: en-GB
+    language:
+      listing-page-field-categories: "Topics"
+      listing-page-category-all: "All topics"
+      listing-page-filter: "Filter notes"
+      listing-page-order-by: "Sort by"
+      listing-page-order-by-number-desc: "Newest first"
+      listing-page-order-by-number-asc: "Oldest first"
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">

@@ -1,0 +1,15 @@
+---
+title: "Percentage differences, symmetry, and natural logarithms"
+number: 67
+author:
+  - name: "Tim J Cole"
+  - name: "Douglas G Altman"
+date: 2017-01-01
+description: "BMJ 2017;358:j3683"
+categories: ["Effect measures and causal inference", "Transformations"]
+bmj-volume: 358
+bmj-page: "j3683"
+doi: "10.1136/bmj.j3683"
+doi-status: article-id
+reference: "Cole TJ, Altman DG. Percentage differences, symmetry, and natural logarithms. BMJ 2017;358:j3683. doi:10.1136/bmj.j3683"
+---

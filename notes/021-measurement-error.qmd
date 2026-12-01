@@ -1,0 +1,15 @@
+---
+title: "Measurement error"
+number: 21
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;313:744"
+categories: ["Measurement and agreement"]
+bmj-volume: 313
+bmj-page: "744"
+doi: "10.1136/bmj.313.7059.744"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Measurement error. BMJ 1996;313:744. doi:10.1136/bmj.313.7059.744"
+---

@@ -1,0 +1,15 @@
+---
+title: "Treatment allocation by minimisation"
+number: 50
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 2005-01-01
+description: "BMJ 2005;330:843"
+categories: ["Randomised trials"]
+bmj-volume: 330
+bmj-page: "843"
+doi: "10.1136/bmj.330.7495.843"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Treatment allocation by minimisation. BMJ 2005;330:843. doi:10.1136/bmj.330.7495.843"
+---

@@ -1,0 +1,15 @@
+---
+title: "Measurement error and correlation coefficients"
+number: 22
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;313:41"
+categories: ["Measurement and agreement", "Correlation and regression"]
+bmj-volume: 313
+bmj-page: "41"
+doi: "10.1136/bmj.313.7048.41"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Measurement error and correlation coefficients. BMJ 1996;313:41. doi:10.1136/bmj.313.7048.41"
+---

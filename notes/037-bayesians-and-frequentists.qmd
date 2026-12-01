@@ -1,0 +1,15 @@
+---
+title: "Bayesians and frequentists"
+number: 37
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1998-01-01
+description: "BMJ 1998;317:1151"
+categories: ["Uncertainty and inference"]
+bmj-volume: 317
+bmj-page: "1151"
+doi: "10.1136/bmj.317.7166.1151"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Bayesians and frequentists. BMJ 1998;317:1151. doi:10.1136/bmj.317.7166.1151"
+---

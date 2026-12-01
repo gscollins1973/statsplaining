@@ -1,0 +1,15 @@
+---
+title: "Interaction 2: compare effect sizes not P values"
+number: 25
+author:
+  - name: "John NS Matthews"
+  - name: "Douglas G Altman"
+date: 1996-01-01
+description: "BMJ 1996;313:808"
+categories: ["Interaction and subgroups"]
+bmj-volume: 313
+bmj-page: "808"
+doi: "10.1136/bmj.313.7060.808"
+doi-status: pattern
+reference: "Matthews JNS, Altman DG. Interaction 2: compare effect sizes not P values. BMJ 1996;313:808. doi:10.1136/bmj.313.7060.808"
+---

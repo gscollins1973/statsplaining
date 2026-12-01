@@ -1,0 +1,17 @@
+---
+title: "Title of the note"
+number: 69
+author:
+  - name: "Gary S Collins"
+  - name: "Richard D Riley"
+date: 2027-01-15
+description: "One-sentence summary shown on cards and in search results."
+categories: ["Uncertainty and inference"]
+new-series: true
+# Add these once the note is published at the BMJ (the button and citation appear automatically):
+# doi: "10.1136/bmj-2027-000000"
+# reference: "Collins GS, Riley RD. Title of the note. BMJ 2027;xxx:xxx. doi:10.1136/bmj-2027-000000"
+---
+
+Write the note here in Markdown. Use `##` headings, `$x^2$` for maths, and figures or
+code chunks (R, Python) as in any Quarto document.

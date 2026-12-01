@@ -1,0 +1,15 @@
+---
+title: "Some examples of regression towards the mean"
+number: 7
+author:
+  - name: "J Martin Bland"
+  - name: "Douglas G Altman"
+date: 1994-01-01
+description: "BMJ 1994;309:780"
+categories: ["Correlation and regression"]
+bmj-volume: 309
+bmj-page: "780"
+doi: "10.1136/bmj.309.6957.780"
+doi-status: pattern
+reference: "Bland JM, Altman DG. Some examples of regression towards the mean. BMJ 1994;309:780. doi:10.1136/bmj.309.6957.780"
+---

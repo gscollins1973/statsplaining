@@ -1,0 +1,15 @@
+---
+title: "How to obtain the confidence interval from a P value"
+number: 58
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 2011-01-01
+description: "BMJ 2011;343:d2090"
+categories: ["Uncertainty and inference", "Hypothesis tests and P values"]
+bmj-volume: 343
+bmj-page: "d2090"
+doi: "10.1136/bmj.d2090"
+doi-status: article-id
+reference: "Altman DG, Bland JM. How to obtain the confidence interval from a P value. BMJ 2011;343:d2090. doi:10.1136/bmj.d2090"
+---

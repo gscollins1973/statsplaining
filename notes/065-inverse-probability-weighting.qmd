@@ -1,0 +1,15 @@
+---
+title: "Inverse probability weighting"
+number: 65
+author:
+  - name: "Mohammad Ali Mansournia"
+  - name: "Douglas G Altman"
+date: 2016-01-01
+description: "BMJ 2016;352:i189"
+categories: ["Effect measures and causal inference"]
+bmj-volume: 352
+bmj-page: "i189"
+doi: "10.1136/bmj.i189"
+doi-status: article-id
+reference: "Mansournia MA, Altman DG. Inverse probability weighting. BMJ 2016;352:i189. doi:10.1136/bmj.i189"
+---

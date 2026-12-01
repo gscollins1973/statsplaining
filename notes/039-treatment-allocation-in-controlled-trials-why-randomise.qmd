@@ -1,0 +1,15 @@
+---
+title: "Treatment allocation in controlled trials: why randomise?"
+number: 39
+author:
+  - name: "Douglas G Altman"
+  - name: "J Martin Bland"
+date: 1999-01-01
+description: "BMJ 1999;318:1209"
+categories: ["Randomised trials"]
+bmj-volume: 318
+bmj-page: "1209"
+doi: "10.1136/bmj.318.7192.1209"
+doi-status: pattern
+reference: "Altman DG, Bland JM. Treatment allocation in controlled trials: why randomise? BMJ 1999;318:1209. doi:10.1136/bmj.318.7192.1209"
+---

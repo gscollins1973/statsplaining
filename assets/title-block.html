@@ -1,0 +1,25 @@
+<header id="note-header" class="note-header">
+  <p class="note-crumb"><a href="../notes.html">All notes</a></p>
+  <div class="note-kicker">
+    $if(number)$<span class="note-no">Statistics Note $number$</span>$endif$
+    $if(new-series)$<span class="note-new">New series</span>$endif$
+  </div>
+  <h1 class="title">$title$</h1>
+  $if(by-author)$
+  <p class="note-authors">$for(by-author)$$it.name.literal$$sep$, $endfor$</p>
+  $endif$
+  $if(categories)$
+  <ul class="note-topics">
+    $for(categories)$<li><a class="chip" href="../notes.html#category=$it$">$it$</a></li>$endfor$
+  </ul>
+  $endif$
+  $if(doi)$
+  <p class="note-actions"><a class="btn-solid" href="https://doi.org/$doi$">Read this note at the BMJ</a></p>
+  $endif$
+  $if(reference)$
+  <div class="note-ref">
+    <div class="note-ref-label">How to cite</div>
+    <p>$reference$</p>
+  </div>
+  $endif$
+</header>
