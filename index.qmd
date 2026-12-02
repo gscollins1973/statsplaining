@@ -67,7 +67,7 @@ listing:
 :::
 
 ::: {.nihr-text}
-[**Gary Collins**](/authors.html#gary-collins) and [**Richard Riley**](/authors.html#richard-riley) lead the series from 2027. Both are **NIHR Senior Investigators**, and both are supported by the **NIHR Biomedical Research Centre: Birmingham**.
+[**Gary Collins**](/authors.html#gary-collins) and [**Richard Riley**](/authors.html#richard-riley) lead the series from 2027. Both are **NIHR Senior Investigators**, and both are supported by the **NIHR Biomedical Research Centre: Birmingham, United Kingdom**.
 
 [About the authors](authors.qmd)
 :::
