@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.9">
@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>The logrank test – statsplaining</title>
+<title>About statsplaining – statsplaining</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,28 +29,28 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<link href="../assets/img/favicon.svg" rel="icon" type="image/svg+xml">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-258aa1d8aefdcb3d2fc23dc0ebe15971.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b133f21fbdded20e02e571bd46c01f1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-258aa1d8aefdcb3d2fc23dc0ebe15971.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b45cd523bcf2219fc4180df57971efa4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,14 +77,13 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
-/* Type pairing switch: ?type=editorial | technical | warm (remembered in this browser). */
-(function(){var ok=["editorial","technical","warm"],p="editorial";try{var q=new URLSearchParams(location.search).get("type");if(q&&ok.indexOf(q)>-1)localStorage.setItem("sp-pairing",q);var s=localStorage.getItem("sp-pairing");if(s&&ok.indexOf(s)>-1)p=s}catch(e){}document.documentElement.setAttribute("data-pairing",p)})();
-</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 
 
-<link rel="stylesheet" href="../assets/css/fonts.css">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -274,7 +273,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">statsplaining</span>
     </a>
   </div>
@@ -284,16 +283,27 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../notes.html"> 
+    <a class="nav-link" href="./notes.html"> 
 <span class="menu-text">Notes</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../current-authors.html"> 
-<span class="menu-text">Current authors</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./authors.html">
+ <span class="dropdown-text">Current series</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./original-authors.html">
+ <span class="dropdown-text">Original series</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../original-authors.html"> 
-<span class="menu-text">Original authors</span></a>
+    <a class="nav-link active" href="./about.html" aria-current="page"> 
+<span class="menu-text">About</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -314,27 +324,42 @@ ul.task-list li input[type="checkbox"] {
 
 
 <header id="title-block-header" class="quarto-title-block default">
-  <div class="note-head">
-    <span class="note-no" role="img" aria-label="Statistics Note 48">48</span>
-    <h1 class="title">The logrank test</h1>
-    <p class="note-cite"><span class="by">Bland JM, Altman DG.</span> <span class="ref">BMJ 2004;328:1073</span></p>
-    <div class="note-actions">
-      <a class="btn-sp" href="https://doi.org/10.1136/bmj.328.7447.1073">Read this note in The BMJ</a>
-      <span class="ref">doi:10.1136/bmj.328.7447.1073</span>
-    </div>
-    <div class="note-topics">
-      <a href="../notes.html#category=Survival analysis">Survival analysis</a>
-    </div>
+<div class="quarto-title">
+<h1 class="title">About statsplaining</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
   </div>
+  
+
+
 </header>
 
 
+<p>The BMJ Statistics Notes series explains statistical concepts in a few pages, for readers who want to understand the methods behind the research they read. It began in 1994 with Doug Altman and Martin Bland, and ran to 68 notes.</p>
+<p>The series is being restarted, led by <a href="./authors.html">Gary Collins and Richard Riley</a>. statsplaining catalogues every note published so far and will carry the new ones.</p>
+<section id="how-the-catalogue-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-the-catalogue-works">How the catalogue works</h2>
+<p>Each entry links to the published article through its DOI. Notes can be filtered by topic, sorted by number, author or year, and searched from the box on the <a href="./notes.html">Notes</a> page or the search icon in the navigation bar.</p>
+</section>
+<section id="a-note-on-references" class="level2">
+<h2 class="anchored" data-anchor-id="a-note-on-references">A note on references</h2>
+<p>Some DOIs in the catalogue were assembled from journal URL patterns rather than checked against the publisher. Notes 1 and 53 are the least certain. If a link fails, search for the title on <a href="https://www.bmj.com">bmj.com</a>.</p>
+</section>
+<section id="contributing-a-new-note" class="level2">
+<h2 class="anchored" data-anchor-id="contributing-a-new-note">Contributing a new note</h2>
+<p>New notes are plain Quarto documents. See the project README for the short recipe.</p>
 
 
-
+</section>
 
 </main> <!-- /main -->
-<p class="note-back"><a href="../notes.html">Back to the catalogue</a></p>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -863,18 +888,19 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Statistics Notes are published in The BMJ. This site catalogues them and links to the originals.</p>
+<p>Statistics Notes were first published in The BMJ. This site catalogues them and links to the originals.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
-    </div>
+<p>The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care.</p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

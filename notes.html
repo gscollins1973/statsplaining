@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.9">
@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Notes – statsplaining</title>
+<title>The Statistics Notes – statsplaining</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -36,7 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -51,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-258aa1d8aefdcb3d2fc23dc0ebe15971.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b133f21fbdded20e02e571bd46c01f1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-258aa1d8aefdcb3d2fc23dc0ebe15971.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b45cd523bcf2219fc4180df57971efa4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,34 +82,62 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-catalogue .list');
+    const listingTargetEl = window.document.querySelector('#listing-notes-table .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-no','listing-title','listing-by','listing-year','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-no','listing-title','listing-author','listing-date','listing-citation','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-title","listing-by","listing-year","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-no","listing-citation","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-catalogue'] = new List('listing-catalogue', options);
+    window['quarto-listings']['listing-notes-table'] = new List('listing-notes-table', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
   </script>
-<script>
-/* Type pairing switch: ?type=editorial | technical | warm (remembered in this browser). */
-(function(){var ok=["editorial","technical","warm"],p="editorial";try{var q=new URLSearchParams(location.search).get("type");if(q&&ok.indexOf(q)>-1)localStorage.setItem("sp-pairing",q);var s=localStorage.getItem("sp-pairing");if(s&&ok.indexOf(s)>-1)p=s}catch(e){}document.documentElement.setAttribute("data-pairing",p)})();
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
 </script>
 
-
-<link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -313,13 +340,24 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./notes.html" aria-current="page"> 
 <span class="menu-text">Notes</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./current-authors.html"> 
-<span class="menu-text">Current authors</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./authors.html">
+ <span class="dropdown-text">Current series</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./original-authors.html">
+ <span class="dropdown-text">Original series</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./original-authors.html"> 
-<span class="menu-text">Original authors</span></a>
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -335,25 +373,37 @@ ul.task-list li input[type="checkbox"] {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(68)</span></div><div class="category" data-category="Q2x1c3RlciUyMHRyaWFscw==">Cluster trials <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q29tcGFyaW5nJTIwZ3JvdXBz">Comparing groups <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5">Confidence intervals and uncertainty <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u">Correlation and regression <span class="quarto-category-count">(7)</span></div><div class="category" data-category="RGVzY3JpYmluZyUyMGRhdGE=">Describing data <span class="quarto-category-count">(6)</span></div><div class="category" data-category="RGlhZ25vc3RpYyUyMHRlc3Rz">Diagnostic tests <span class="quarto-category-count">(4)</span></div><div class="category" data-category="RWZmZWN0JTIwbWVhc3VyZXM=">Effect measures <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXM=">Measurement and scales <span class="quarto-category-count">(5)</span></div><div class="category" data-category="TWlzc2luZyUyMGRhdGE=">Missing data <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UmFuZG9taXNlZCUyMHRyaWFscw==">Randomised trials <span class="quarto-category-count">(8)</span></div><div class="category" data-category="U2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz">Significance tests and P values <span class="quarto-category-count">(5)</span></div><div class="category" data-category="U3RhdGlzdGljYWwlMjBjb25jZXB0cw==">Statistical concepts <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U3R1ZHklMjBkZXNpZ24=">Study design <span class="quarto-category-count">(4)</span></div><div class="category" data-category="U3ViZ3JvdXBzJTIwYW5kJTIwaW50ZXJhY3Rpb24=">Subgroups and interaction <span class="quarto-category-count">(4)</span></div><div class="category" data-category="U3Vydml2YWwlMjBhbmFseXNpcw==">Survival analysis <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VHJhbnNmb3JtYXRpb25zJTIwYW5kJTIwbG9nYXJpdGhtcw==">Transformations and logarithms <span class="quarto-category-count">(6)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(68)</span></div><div class="category" data-category="Q2x1c3RlciUyMHRyaWFscw==">Cluster trials <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u">Correlation and regression <span class="quarto-category-count">(7)</span></div><div class="category" data-category="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz">Descriptive statistics <span class="quarto-category-count">(7)</span></div><div class="category" data-category="RGlhZ25vc3RpYyUyMHRlc3Rz">Diagnostic tests <span class="quarto-category-count">(4)</span></div><div class="category" data-category="RWZmZWN0JTIwbWVhc3VyZXM=">Effect measures <span class="quarto-category-count">(4)</span></div><div class="category" data-category="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==">Hypothesis tests and P values <span class="quarto-category-count">(5)</span></div><div class="category" data-category="SW50ZXJhY3Rpb24lMjBhbmQlMjBoZXRlcm9nZW5laXR5">Interaction and heterogeneity <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TWVhc3VyZW1lbnQ=">Measurement <span class="quarto-category-count">(5)</span></div><div class="category" data-category="TWlzc2luZyUyMGRhdGE=">Missing data <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UmFuZG9taXNlZCUyMHRyaWFscw==">Randomised trials <span class="quarto-category-count">(8)</span></div><div class="category" data-category="U3RhdGlzdGljYWwlMjBtZXRob2Rz">Statistical methods <span class="quarto-category-count">(7)</span></div><div class="category" data-category="U3R1ZHklMjBkZXNpZ24=">Study design <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U3Vydml2YWwlMjBhbmFseXNpcw==">Survival analysis <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VHJhbnNmb3JtYXRpb25z">Transformations <span class="quarto-category-count">(5)</span></div><div class="category" data-category="VW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxz">Uncertainty and confidence intervals <span class="quarto-category-count">(7)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
-  <div class="quarto-title">
-    <h1 class="title">Notes</h1>
+<div class="quarto-title">
+<h1 class="title">The Statistics Notes</h1>
+<p class="subtitle lead">Every note in the BMJ series, searchable by title, author, year or topic.</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
   </div>
+  
+
+
 </header>
 
 
-
-<p>Search by title, author, year or topic. Choose a category to narrow the list, or use Order By to sort. Each title opens a page for that note, with a link to the original in The BMJ.</p>
-<div id="listing-catalogue" class="quarto-listing quarto-listing-container-table">
+<p>Titles link to the original article via its DOI.</p>
+<div id="listing-notes-table" class="quarto-listing quarto-listing-container-table">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
     <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-catalogue-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-catalogue'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+    <select id="listing-notes-table-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-notes-table'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
       <option value="" disabled="" selected="" hidden="">Order By</option>
       <option value="index" data-direction="asc">Default</option>
       <option value="listing-no" data-direction="asc">
@@ -362,11 +412,14 @@ ul.task-list li input[type="checkbox"] {
       <option value="listing-title-sort" data-direction="asc">
         Title
       </option>
-      <option value="listing-by" data-direction="asc">
-        Authors
+      <option value="listing-author" data-direction="asc">
+        Author
       </option>
-      <option value="listing-year" data-direction="asc">
-        Year
+      <option value="listing-date-sort" data-direction="asc">
+        Year - Oldest
+      </option>
+      <option value="listing-date-sort" data-direction="desc">
+        Year - Newest
       </option>
     </select>
   </div>
@@ -388,33 +441,40 @@ ul.task-list li input[type="checkbox"] {
 </th>
 
 <th>
-<a class="sort" data-sort="listing-by" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Authors</a>
+<a class="sort" data-sort="listing-author" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Author</a>
 </th>
 
 <th>
-<a class="sort" data-sort="listing-year" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Year</a>
+<a class="sort" data-sort="listing-date-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Year</a>
 </th>
 
 <th>
-Topics
+Reference
+</th>
+
+<th>
+Categories
 </th>
 
 </tr>
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="RWZmZWN0JTIwbWVhc3VyZXM=" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Population attributable fraction" data-listing-filename-sort="note-068.qmd">
+<tr data-index="0" data-categories="RWZmZWN0JTIwbWVhc3VyZXM=" data-listing-date-sort="1514764800000" data-listing-title-sort="Population attributable fraction">
 <td>
 <span class="listing-no">68</span>
 </td>
 <td>
-<a href="./notes/note-068.html" class="title listing-title">Population attributable fraction</a>
+<a href="https://doi.org/10.1136/bmj.k757" class="title listing-title">Population attributable fraction</a>
 </td>
 <td>
-<span class="listing-by">Mansournia MA, Altman DG</span>
+<span class="listing-author">Mansournia MA, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2018</span>
+<span class="listing-date">2018</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2018;360:k757</span>
 </td>
 <td>
 <span class="listing-categories">Effect measures</span>
@@ -422,132 +482,153 @@ Topics
 
 </tr>
 
-<tr data-index="1" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMkNUcmFuc2Zvcm1hdGlvbnMlMjBhbmQlMjBsb2dhcml0aG1z" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Percentage differences, symmetry, and natural logarithms" data-listing-filename-sort="note-067.qmd">
+<tr data-index="1" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMkNUcmFuc2Zvcm1hdGlvbnM=" data-listing-date-sort="1483228800000" data-listing-title-sort="Percentage differences, symmetry, and natural logarithms">
 <td>
 <span class="listing-no">67</span>
 </td>
 <td>
-<a href="./notes/note-067.html" class="title listing-title">Percentage differences, symmetry, and natural logarithms</a>
+<a href="https://doi.org/10.1136/bmj.j3683" class="title listing-title">Percentage differences, symmetry, and natural logarithms</a>
 </td>
 <td>
-<span class="listing-by">Cole TJ, Altman DG</span>
+<span class="listing-author">Cole TJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2017</span>
+<span class="listing-date">2017</span>
 </td>
 <td>
-<span class="listing-categories">Effect measures, Transformations and logarithms</span>
+<span class="listing-citation">BMJ 2017;358:j3683</span>
+</td>
+<td>
+<span class="listing-categories">Effect measures, Transformations</span>
 </td>
 
 </tr>
 
-<tr data-index="2" data-categories="RWZmZWN0JTIwbWVhc3VyZXMlMkNUcmFuc2Zvcm1hdGlvbnMlMjBhbmQlMjBsb2dhcml0aG1z" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="What is a percentage difference?" data-listing-filename-sort="note-066.qmd">
+<tr data-index="2" data-categories="RWZmZWN0JTIwbWVhc3VyZXM=" data-listing-date-sort="1483228800000" data-listing-title-sort="What is a percentage difference?">
 <td>
 <span class="listing-no">66</span>
 </td>
 <td>
-<a href="./notes/note-066.html" class="title listing-title">What is a percentage difference?</a>
+<a href="https://doi.org/10.1136/bmj.j3663" class="title listing-title">What is a percentage difference?</a>
 </td>
 <td>
-<span class="listing-by">Cole TJ, Altman DG</span>
+<span class="listing-author">Cole TJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2017</span>
+<span class="listing-date">2017</span>
 </td>
 <td>
-<span class="listing-categories">Effect measures, Transformations and logarithms</span>
+<span class="listing-citation">BMJ 2017;358:j3663</span>
+</td>
+<td>
+<span class="listing-categories">Effect measures</span>
 </td>
 
 </tr>
 
-<tr data-index="3" data-categories="TWlzc2luZyUyMGRhdGElMkNTdHVkeSUyMGRlc2lnbg==" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Inverse probability weighting" data-listing-filename-sort="note-065.qmd">
+<tr data-index="3" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="1451606400000" data-listing-title-sort="Inverse probability weighting">
 <td>
 <span class="listing-no">65</span>
 </td>
 <td>
-<a href="./notes/note-065.html" class="title listing-title">Inverse probability weighting</a>
+<a href="https://doi.org/10.1136/bmj.i189" class="title listing-title">Inverse probability weighting</a>
 </td>
 <td>
-<span class="listing-by">Mansournia MA, Altman DG</span>
+<span class="listing-author">Mansournia MA, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2016</span>
+<span class="listing-date">2016</span>
 </td>
 <td>
-<span class="listing-categories">Missing data, Study design</span>
+<span class="listing-citation">BMJ 2016;352:i189</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="4" data-categories="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bootstrap resampling methods" data-listing-filename-sort="note-064.qmd">
+<tr data-index="4" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="1420070400000" data-listing-title-sort="Bootstrap resampling methods">
 <td>
 <span class="listing-no">64</span>
 </td>
 <td>
-<a href="./notes/note-064.html" class="title listing-title">Bootstrap resampling methods</a>
+<a href="https://doi.org/10.1136/bmj.h2622" class="title listing-title">Bootstrap resampling methods</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2015</span>
+<span class="listing-date">2015</span>
 </td>
 <td>
-<span class="listing-categories">Confidence intervals and uncertainty</span>
+<span class="listing-citation">BMJ 2015;350:h2622</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="5" data-categories="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty beyond sampling error" data-listing-filename-sort="note-063.qmd">
+<tr data-index="5" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxz" data-listing-date-sort="1388534400000" data-listing-title-sort="Uncertainty beyond sampling error">
 <td>
 <span class="listing-no">63</span>
 </td>
 <td>
-<a href="./notes/note-063.html" class="title listing-title">Uncertainty beyond sampling error</a>
+<a href="https://doi.org/10.1136/bmj.g7065" class="title listing-title">Uncertainty beyond sampling error</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2014</span>
+<span class="listing-date">2014</span>
 </td>
 <td>
-<span class="listing-categories">Confidence intervals and uncertainty</span>
+<span class="listing-citation">BMJ 2014;349:g7065</span>
+</td>
+<td>
+<span class="listing-categories">Uncertainty and confidence intervals</span>
 </td>
 
 </tr>
 
-<tr data-index="6" data-categories="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Uncertainty and sampling error" data-listing-filename-sort="note-062.qmd">
+<tr data-index="6" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxz" data-listing-date-sort="1388534400000" data-listing-title-sort="Uncertainty and sampling error">
 <td>
 <span class="listing-no">62</span>
 </td>
 <td>
-<a href="./notes/note-062.html" class="title listing-title">Uncertainty and sampling error</a>
+<a href="https://doi.org/10.1136/bmj.g7064" class="title listing-title">Uncertainty and sampling error</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2014</span>
+<span class="listing-date">2014</span>
 </td>
 <td>
-<span class="listing-categories">Confidence intervals and uncertainty</span>
+<span class="listing-citation">BMJ 2014;349:g7064</span>
+</td>
+<td>
+<span class="listing-categories">Uncertainty and confidence intervals</span>
 </td>
 
 </tr>
 
-<tr data-index="7" data-categories="TWlzc2luZyUyMGRhdGElMkNSYW5kb21pc2VkJTIwdHJpYWxz" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing outcomes in randomised trials" data-listing-filename-sort="note-061.qmd">
+<tr data-index="7" data-categories="TWlzc2luZyUyMGRhdGElMkNSYW5kb21pc2VkJTIwdHJpYWxz" data-listing-date-sort="1356998400000" data-listing-title-sort="Missing outcomes in randomised trials">
 <td>
 <span class="listing-no">61</span>
 </td>
 <td>
-<a href="./notes/note-061.html" class="title listing-title">Missing outcomes in randomised trials</a>
+<a href="https://doi.org/10.1136/bmj.f3438" class="title listing-title">Missing outcomes in randomised trials</a>
 </td>
 <td>
-<span class="listing-by">Vickers AJ, Altman DG</span>
+<span class="listing-author">Vickers AJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2013</span>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2013;346:f3438</span>
 </td>
 <td>
 <span class="listing-categories">Missing data, Randomised trials</span>
@@ -555,94 +636,109 @@ Topics
 
 </tr>
 
-<tr data-index="8" data-categories="U3RhdGlzdGljYWwlMjBjb25jZXB0cw==" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Brackets (parentheses) in formulas" data-listing-filename-sort="note-060.qmd">
+<tr data-index="8" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="1293840000000" data-listing-title-sort="Brackets (parentheses) in formulas">
 <td>
 <span class="listing-no">60</span>
 </td>
 <td>
-<a href="./notes/note-060.html" class="title listing-title">Brackets (parentheses) in formulas</a>
+<a href="https://doi.org/10.1136/bmj.d570" class="title listing-title">Brackets (parentheses) in formulas</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2011</span>
+<span class="listing-date">2011</span>
 </td>
 <td>
-<span class="listing-categories">Statistical concepts</span>
+<span class="listing-citation">BMJ 2011;343:d570</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="9" data-categories="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5JTJDU2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the P value from a confidence interval" data-listing-filename-sort="note-059.qmd">
+<tr data-index="9" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxzJTJDSHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1293840000000" data-listing-title-sort="How to obtain the P value from a confidence interval">
 <td>
 <span class="listing-no">59</span>
 </td>
 <td>
-<a href="./notes/note-059.html" class="title listing-title">How to obtain the P value from a confidence interval</a>
+<a href="https://doi.org/10.1136/bmj.d2304" class="title listing-title">How to obtain the P value from a confidence interval</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2011</span>
+<span class="listing-date">2011</span>
 </td>
 <td>
-<span class="listing-categories">Confidence intervals and uncertainty, Significance tests and P values</span>
+<span class="listing-citation">BMJ 2011;343:d2304</span>
+</td>
+<td>
+<span class="listing-categories">Uncertainty and confidence intervals, Hypothesis tests and P values</span>
 </td>
 
 </tr>
 
-<tr data-index="10" data-categories="Q29uZmlkZW5jZSUyMGludGVydmFscyUyMGFuZCUyMHVuY2VydGFpbnR5JTJDU2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to obtain the confidence interval from a P value" data-listing-filename-sort="note-058.qmd">
+<tr data-index="10" data-categories="VW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxzJTJDSHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="1293840000000" data-listing-title-sort="How to obtain the confidence interval from a P value">
 <td>
 <span class="listing-no">58</span>
 </td>
 <td>
-<a href="./notes/note-058.html" class="title listing-title">How to obtain the confidence interval from a P value</a>
+<a href="https://doi.org/10.1136/bmj.d2090" class="title listing-title">How to obtain the confidence interval from a P value</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2011</span>
+<span class="listing-date">2011</span>
 </td>
 <td>
-<span class="listing-categories">Confidence intervals and uncertainty, Significance tests and P values</span>
+<span class="listing-citation">BMJ 2011;343:d2090</span>
+</td>
+<td>
+<span class="listing-categories">Uncertainty and confidence intervals, Hypothesis tests and P values</span>
 </td>
 
 </tr>
 
-<tr data-index="11" data-categories="UmFuZG9taXNlZCUyMHRyaWFscyUyQ0NvbXBhcmluZyUyMGdyb3Vwcw==" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparisons within randomised groups can be very misleading" data-listing-filename-sort="note-057.qmd">
+<tr data-index="11" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="1293840000000" data-listing-title-sort="Comparisons within randomised groups can be very misleading">
 <td>
 <span class="listing-no">57</span>
 </td>
 <td>
-<a href="./notes/note-057.html" class="title listing-title">Comparisons within randomised groups can be very misleading</a>
+<a href="https://doi.org/10.1136/bmj.d561" class="title listing-title">Comparisons within randomised groups can be very misleading</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2011</span>
+<span class="listing-date">2011</span>
 </td>
 <td>
-<span class="listing-categories">Randomised trials, Comparing groups</span>
+<span class="listing-citation">BMJ 2011;342:d561</span>
+</td>
+<td>
+<span class="listing-categories">Randomised trials</span>
 </td>
 
 </tr>
 
-<tr data-index="12" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498806" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation in restricted ranges of data" data-listing-filename-sort="note-056.qmd">
+<tr data-index="12" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="1293840000000" data-listing-title-sort="Correlation in restricted ranges of data">
 <td>
 <span class="listing-no">56</span>
 </td>
 <td>
-<a href="./notes/note-056.html" class="title listing-title">Correlation in restricted ranges of data</a>
+<a href="https://doi.org/10.1136/bmj.d556" class="title listing-title">Correlation in restricted ranges of data</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2011</span>
+<span class="listing-date">2011</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2011;342:d556</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -650,56 +746,65 @@ Topics
 
 </tr>
 
-<tr data-index="13" data-categories="Q29tcGFyaW5nJTIwZ3JvdXBz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of continuous data from small samples" data-listing-filename-sort="note-055.qmd">
+<tr data-index="13" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="1230768000000" data-listing-title-sort="Analysis of continuous data from small samples">
 <td>
 <span class="listing-no">55</span>
 </td>
 <td>
-<a href="./notes/note-055.html" class="title listing-title">Analysis of continuous data from small samples</a>
+<a href="https://doi.org/10.1136/bmj.a3166" class="title listing-title">Analysis of continuous data from small samples</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2009</span>
+<span class="listing-date">2009</span>
 </td>
 <td>
-<span class="listing-categories">Comparing groups</span>
+<span class="listing-citation">BMJ 2009;338:a3166</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="14" data-categories="Q29tcGFyaW5nJTIwZ3JvdXBz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Parametric v non-parametric methods for data analysis" data-listing-filename-sort="note-054.qmd">
+<tr data-index="14" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="1230768000000" data-listing-title-sort="Parametric v non-parametric methods for data analysis">
 <td>
 <span class="listing-no">54</span>
 </td>
 <td>
-<a href="./notes/note-054.html" class="title listing-title">Parametric v non-parametric methods for data analysis</a>
+<a href="https://doi.org/10.1136/bmj.a3167" class="title listing-title">Parametric v non-parametric methods for data analysis</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2009</span>
+<span class="listing-date">2009</span>
 </td>
 <td>
-<span class="listing-categories">Comparing groups</span>
+<span class="listing-citation">BMJ 2009;338:a3167</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="15" data-categories="TWlzc2luZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Missing data" data-listing-filename-sort="note-053.qmd">
+<tr data-index="15" data-categories="TWlzc2luZyUyMGRhdGE=" data-listing-date-sort="1167609600000" data-listing-title-sort="Missing data">
 <td>
 <span class="listing-no">53</span>
 </td>
 <td>
-<a href="./notes/note-053.html" class="title listing-title">Missing data</a>
+<a href="https://doi.org/10.1136/bmj.38977.682025.2C" class="title listing-title">Missing data</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2007</span>
+<span class="listing-date">2007</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2007;334:424</span>
 </td>
 <td>
 <span class="listing-categories">Missing data</span>
@@ -707,56 +812,65 @@ Topics
 
 </tr>
 
-<tr data-index="16" data-categories="RGVzY3JpYmluZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The cost of dichotomising continuous variables" data-listing-filename-sort="note-052.qmd">
+<tr data-index="16" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="1136073600000" data-listing-title-sort="The cost of dichotomising continuous variables">
 <td>
 <span class="listing-no">52</span>
 </td>
 <td>
-<a href="./notes/note-052.html" class="title listing-title">The cost of dichotomising continuous variables</a>
+<a href="https://doi.org/10.1136/bmj.332.7549.1080" class="title listing-title">The cost of dichotomising continuous variables</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Royston P</span>
+<span class="listing-author">Altman DG, Royston P</span>
 </td>
 <td>
-<span class="listing-year">2006</span>
+<span class="listing-date">2006</span>
 </td>
 <td>
-<span class="listing-categories">Describing data</span>
+<span class="listing-citation">BMJ 2006;332:1080</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="17" data-categories="RGVzY3JpYmluZyUyMGRhdGElMkNDb25maWRlbmNlJTIwaW50ZXJ2YWxzJTIwYW5kJTIwdW5jZXJ0YWludHk=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Standard deviations and standard errors" data-listing-filename-sort="note-051.qmd">
+<tr data-index="17" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNzJTJDVW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxz" data-listing-date-sort="1104537600000" data-listing-title-sort="Standard deviations and standard errors">
 <td>
 <span class="listing-no">51</span>
 </td>
 <td>
-<a href="./notes/note-051.html" class="title listing-title">Standard deviations and standard errors</a>
+<a href="https://doi.org/10.1136/bmj.331.7521.903" class="title listing-title">Standard deviations and standard errors</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2005</span>
+<span class="listing-date">2005</span>
 </td>
 <td>
-<span class="listing-categories">Describing data, Confidence intervals and uncertainty</span>
+<span class="listing-citation">BMJ 2005;331:903</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics, Uncertainty and confidence intervals</span>
 </td>
 
 </tr>
 
-<tr data-index="18" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation by minimisation" data-listing-filename-sort="note-050.qmd">
+<tr data-index="18" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="1104537600000" data-listing-title-sort="Treatment allocation by minimisation">
 <td>
 <span class="listing-no">50</span>
 </td>
 <td>
-<a href="./notes/note-050.html" class="title listing-title">Treatment allocation by minimisation</a>
+<a href="https://doi.org/10.1136/bmj.330.7495.843" class="title listing-title">Treatment allocation by minimisation</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2005</span>
+<span class="listing-date">2005</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2005;330:843</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -764,18 +878,21 @@ Topics
 
 </tr>
 
-<tr data-index="19" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 4: likelihood ratios" data-listing-filename-sort="note-049.qmd">
+<tr data-index="19" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="1072915200000" data-listing-title-sort="Diagnostic tests 4: likelihood ratios">
 <td>
 <span class="listing-no">49</span>
 </td>
 <td>
-<a href="./notes/note-049.html" class="title listing-title">Diagnostic tests 4: likelihood ratios</a>
+<a href="https://doi.org/10.1136/bmj.329.7458.168" class="title listing-title">Diagnostic tests 4: likelihood ratios</a>
 </td>
 <td>
-<span class="listing-by">Deeks JJ, Altman DG</span>
+<span class="listing-author">Deeks JJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2004</span>
+<span class="listing-date">2004</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2004;329:168</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -783,18 +900,21 @@ Topics
 
 </tr>
 
-<tr data-index="20" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The logrank test" data-listing-filename-sort="note-048.qmd">
+<tr data-index="20" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="1072915200000" data-listing-title-sort="The logrank test">
 <td>
 <span class="listing-no">48</span>
 </td>
 <td>
-<a href="./notes/note-048.html" class="title listing-title">The logrank test</a>
+<a href="https://doi.org/10.1136/bmj.328.7447.1073" class="title listing-title">The logrank test</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2004</span>
+<span class="listing-date">2004</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2004;328:1073</span>
 </td>
 <td>
 <span class="listing-categories">Survival analysis</span>
@@ -802,56 +922,65 @@ Topics
 
 </tr>
 
-<tr data-index="21" data-categories="U3ViZ3JvdXBzJTIwYW5kJTIwaW50ZXJhY3Rpb24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction revisited: the difference between two estimates" data-listing-filename-sort="note-047.qmd">
+<tr data-index="21" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBoZXRlcm9nZW5laXR5" data-listing-date-sort="1041379200000" data-listing-title-sort="Interaction revisited: the difference between two estimates">
 <td>
 <span class="listing-no">47</span>
 </td>
 <td>
-<a href="./notes/note-047.html" class="title listing-title">Interaction revisited: the difference between two estimates</a>
+<a href="https://doi.org/10.1136/bmj.326.7382.219" class="title listing-title">Interaction revisited: the difference between two estimates</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">2003</span>
+<span class="listing-date">2003</span>
 </td>
 <td>
-<span class="listing-categories">Subgroups and interaction</span>
+<span class="listing-citation">BMJ 2003;326:219</span>
+</td>
+<td>
+<span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
 </tr>
 
-<tr data-index="22" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXM=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Validating scales and indexes" data-listing-filename-sort="note-046.qmd">
+<tr data-index="22" data-categories="TWVhc3VyZW1lbnQ=" data-listing-date-sort="1009843200000" data-listing-title-sort="Validating scales and indexes">
 <td>
 <span class="listing-no">46</span>
 </td>
 <td>
-<a href="./notes/note-046.html" class="title listing-title">Validating scales and indexes</a>
+<a href="https://doi.org/10.1136/bmj.324.7337.606" class="title listing-title">Validating scales and indexes</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2002</span>
+<span class="listing-date">2002</span>
 </td>
 <td>
-<span class="listing-categories">Measurement and scales</span>
+<span class="listing-citation">BMJ 2002;324:606</span>
+</td>
+<td>
+<span class="listing-categories">Measurement</span>
 </td>
 
 </tr>
 
-<tr data-index="23" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysing controlled trials with baseline and follow up measurements" data-listing-filename-sort="note-045.qmd">
+<tr data-index="23" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-title-sort="Analysing controlled trials with baseline and follow up measurements">
 <td>
 <span class="listing-no">45</span>
 </td>
 <td>
-<a href="./notes/note-045.html" class="title listing-title">Analysing controlled trials with baseline and follow up measurements</a>
+<a href="https://doi.org/10.1136/bmj.323.7321.1123" class="title listing-title">Analysing controlled trials with baseline and follow up measurements</a>
 </td>
 <td>
-<span class="listing-by">Vickers AJ, Altman DG</span>
+<span class="listing-author">Vickers AJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2001</span>
+<span class="listing-date">2001</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2001;323:1123</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -859,18 +988,21 @@ Topics
 
 </tr>
 
-<tr data-index="24" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Concealing treatment allocation in randomised trials" data-listing-filename-sort="note-044.qmd">
+<tr data-index="24" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="978307200000" data-listing-title-sort="Concealing treatment allocation in randomised trials">
 <td>
 <span class="listing-no">44</span>
 </td>
 <td>
-<a href="./notes/note-044.html" class="title listing-title">Concealing treatment allocation in randomised trials</a>
+<a href="https://doi.org/10.1136/bmj.323.7310.446" class="title listing-title">Concealing treatment allocation in randomised trials</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Schulz KF</span>
+<span class="listing-author">Altman DG, Schulz KF</span>
 </td>
 <td>
-<span class="listing-year">2001</span>
+<span class="listing-date">2001</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2001;323:446</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -878,18 +1010,21 @@ Topics
 
 </tr>
 
-<tr data-index="25" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Blinding in clinical trials and other studies" data-listing-filename-sort="note-043.qmd">
+<tr data-index="25" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="946684800000" data-listing-title-sort="Blinding in clinical trials and other studies">
 <td>
 <span class="listing-no">43</span>
 </td>
 <td>
-<a href="./notes/note-043.html" class="title listing-title">Blinding in clinical trials and other studies</a>
+<a href="https://doi.org/10.1136/bmj.321.7259.504" class="title listing-title">Blinding in clinical trials and other studies</a>
 </td>
 <td>
-<span class="listing-by">Day SJ, Altman DG</span>
+<span class="listing-author">Day SJ, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2000</span>
+<span class="listing-date">2000</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2000;321:504</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -897,18 +1032,21 @@ Topics
 
 </tr>
 
-<tr data-index="26" data-categories="RWZmZWN0JTIwbWVhc3VyZXM=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The odds ratio" data-listing-filename-sort="note-042.qmd">
+<tr data-index="26" data-categories="RWZmZWN0JTIwbWVhc3VyZXM=" data-listing-date-sort="946684800000" data-listing-title-sort="The odds ratio">
 <td>
 <span class="listing-no">42</span>
 </td>
 <td>
-<a href="./notes/note-042.html" class="title listing-title">The odds ratio</a>
+<a href="https://doi.org/10.1136/bmj.320.7247.1468" class="title listing-title">The odds ratio</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">2000</span>
+<span class="listing-date">2000</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 2000;320:1468</span>
 </td>
 <td>
 <span class="listing-categories">Effect measures</span>
@@ -916,18 +1054,21 @@ Topics
 
 </tr>
 
-<tr data-index="27" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="How to randomise" data-listing-filename-sort="note-041.qmd">
+<tr data-index="27" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-title-sort="How to randomise">
 <td>
 <span class="listing-no">41</span>
 </td>
 <td>
-<a href="./notes/note-041.html" class="title listing-title">How to randomise</a>
+<a href="https://doi.org/10.1136/bmj.319.7211.703" class="title listing-title">How to randomise</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1999</span>
+<span class="listing-date">1999</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1999;319:703</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -935,37 +1076,43 @@ Topics
 
 </tr>
 
-<tr data-index="28" data-categories="U3RhdGlzdGljYWwlMjBjb25jZXB0cw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Variables and parameters" data-listing-filename-sort="note-040.qmd">
+<tr data-index="28" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="915148800000" data-listing-title-sort="Variables and parameters">
 <td>
 <span class="listing-no">40</span>
 </td>
 <td>
-<a href="./notes/note-040.html" class="title listing-title">Variables and parameters</a>
+<a href="https://doi.org/10.1136/bmj.318.7199.1667" class="title listing-title">Variables and parameters</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1999</span>
+<span class="listing-date">1999</span>
 </td>
 <td>
-<span class="listing-categories">Statistical concepts</span>
+<span class="listing-citation">BMJ 1999;318:1667</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="29" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Treatment allocation in controlled trials: why randomise?" data-listing-filename-sort="note-039.qmd">
+<tr data-index="29" data-categories="UmFuZG9taXNlZCUyMHRyaWFscw==" data-listing-date-sort="915148800000" data-listing-title-sort="Treatment allocation in controlled trials: why randomise?">
 <td>
 <span class="listing-no">39</span>
 </td>
 <td>
-<a href="./notes/note-039.html" class="title listing-title">Treatment allocation in controlled trials: why randomise?</a>
+<a href="https://doi.org/10.1136/bmj.318.7192.1209" class="title listing-title">Treatment allocation in controlled trials: why randomise?</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1999</span>
+<span class="listing-date">1999</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1999;318:1209</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -973,18 +1120,21 @@ Topics
 
 </tr>
 
-<tr data-index="30" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Survival probabilities (the Kaplan-Meier method)" data-listing-filename-sort="note-038.qmd">
+<tr data-index="30" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-title-sort="Survival probabilities (the Kaplan-Meier method)">
 <td>
 <span class="listing-no">38</span>
 </td>
 <td>
-<a href="./notes/note-038.html" class="title listing-title">Survival probabilities (the Kaplan-Meier method)</a>
+<a href="https://doi.org/10.1136/bmj.317.7172.1572" class="title listing-title">Survival probabilities (the Kaplan-Meier method)</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;317:1572</span>
 </td>
 <td>
 <span class="listing-categories">Survival analysis</span>
@@ -992,37 +1142,43 @@ Topics
 
 </tr>
 
-<tr data-index="31" data-categories="U3RhdGlzdGljYWwlMjBjb25jZXB0cw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Bayesians and frequentists" data-listing-filename-sort="note-037.qmd">
+<tr data-index="31" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="883612800000" data-listing-title-sort="Bayesians and frequentists">
 <td>
 <span class="listing-no">37</span>
 </td>
 <td>
-<a href="./notes/note-037.html" class="title listing-title">Bayesians and frequentists</a>
+<a href="https://doi.org/10.1136/bmj.317.7166.1151" class="title listing-title">Bayesians and frequentists</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
 </td>
 <td>
-<span class="listing-categories">Statistical concepts</span>
+<span class="listing-citation">BMJ 1998;317:1151</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="32" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Time to event (survival) data" data-listing-filename-sort="note-036.qmd">
+<tr data-index="32" data-categories="U3Vydml2YWwlMjBhbmFseXNpcw==" data-listing-date-sort="883612800000" data-listing-title-sort="Time to event (survival) data">
 <td>
 <span class="listing-no">36</span>
 </td>
 <td>
-<a href="./notes/note-036.html" class="title listing-title">Time to event (survival) data</a>
+<a href="https://doi.org/10.1136/bmj.317.7156.468" class="title listing-title">Time to event (survival) data</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;317:468</span>
 </td>
 <td>
 <span class="listing-categories">Survival analysis</span>
@@ -1030,18 +1186,21 @@ Topics
 
 </tr>
 
-<tr data-index="33" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Generalisation and extrapolation" data-listing-filename-sort="note-035.qmd">
+<tr data-index="33" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="883612800000" data-listing-title-sort="Generalisation and extrapolation">
 <td>
 <span class="listing-no">35</span>
 </td>
 <td>
-<a href="./notes/note-035.html" class="title listing-title">Generalisation and extrapolation</a>
+<a href="https://doi.org/10.1136/bmj.317.7155.409" class="title listing-title">Generalisation and extrapolation</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;317:409</span>
 </td>
 <td>
 <span class="listing-categories">Study design</span>
@@ -1049,18 +1208,21 @@ Topics
 
 </tr>
 
-<tr data-index="34" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The intra-cluster correlation coefficient in cluster randomisation" data-listing-filename-sort="note-034.qmd">
+<tr data-index="34" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-title-sort="The intra-cluster correlation coefficient in cluster randomisation">
 <td>
 <span class="listing-no">34</span>
 </td>
 <td>
-<a href="./notes/note-034.html" class="title listing-title">The intra-cluster correlation coefficient in cluster randomisation</a>
+<a href="https://doi.org/10.1136/bmj.316.7142.1455" class="title listing-title">The intra-cluster correlation coefficient in cluster randomisation</a>
 </td>
 <td>
-<span class="listing-by">Kerry SM, Bland JM</span>
+<span class="listing-author">Kerry SM, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;316:1455</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1068,18 +1230,21 @@ Topics
 
 </tr>
 
-<tr data-index="35" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Sample size in cluster randomisation" data-listing-filename-sort="note-033.qmd">
+<tr data-index="35" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-title-sort="Sample size in cluster randomisation">
 <td>
 <span class="listing-no">33</span>
 </td>
 <td>
-<a href="./notes/note-033.html" class="title listing-title">Sample size in cluster randomisation</a>
+<a href="https://doi.org/10.1136/bmj.316.7130.549" class="title listing-title">Sample size in cluster randomisation</a>
 </td>
 <td>
-<span class="listing-by">Kerry SM, Bland JM</span>
+<span class="listing-author">Kerry SM, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;316:549</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1087,37 +1252,43 @@ Topics
 
 </tr>
 
-<tr data-index="36" data-categories="Q2x1c3RlciUyMHRyaWFscyUyQ0NvbXBhcmluZyUyMGdyb3Vwcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Weighted comparison of means" data-listing-filename-sort="note-032.qmd">
+<tr data-index="36" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-title-sort="Weighted comparison of means">
 <td>
 <span class="listing-no">32</span>
 </td>
 <td>
-<a href="./notes/note-032.html" class="title listing-title">Weighted comparison of means</a>
+<a href="https://doi.org/10.1136/bmj.316.7125.129" class="title listing-title">Weighted comparison of means</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Kerry SM</span>
+<span class="listing-author">Bland JM, Kerry SM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
 </td>
 <td>
-<span class="listing-categories">Cluster trials, Comparing groups</span>
+<span class="listing-citation">BMJ 1998;316:129</span>
+</td>
+<td>
+<span class="listing-categories">Cluster trials</span>
 </td>
 
 </tr>
 
-<tr data-index="37" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Analysis of a trial randomised in clusters" data-listing-filename-sort="note-031.qmd">
+<tr data-index="37" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="883612800000" data-listing-title-sort="Analysis of a trial randomised in clusters">
 <td>
 <span class="listing-no">31</span>
 </td>
 <td>
-<a href="./notes/note-031.html" class="title listing-title">Analysis of a trial randomised in clusters</a>
+<a href="https://doi.org/10.1136/bmj.316.7124.54" class="title listing-title">Analysis of a trial randomised in clusters</a>
 </td>
 <td>
-<span class="listing-by">Kerry SM, Bland JM</span>
+<span class="listing-author">Kerry SM, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1998</span>
+<span class="listing-date">1998</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1998;316:54</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1125,18 +1296,21 @@ Topics
 
 </tr>
 
-<tr data-index="38" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Trials randomised in clusters" data-listing-filename-sort="note-030.qmd">
+<tr data-index="38" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="852076800000" data-listing-title-sort="Trials randomised in clusters">
 <td>
 <span class="listing-no">30</span>
 </td>
 <td>
-<a href="./notes/note-030.html" class="title listing-title">Trials randomised in clusters</a>
+<a href="https://doi.org/10.1136/bmj.315.7108.600" class="title listing-title">Trials randomised in clusters</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Kerry SM</span>
+<span class="listing-author">Bland JM, Kerry SM</span>
 </td>
 <td>
-<span class="listing-year">1997</span>
+<span class="listing-date">1997</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1997;315:600</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1144,341 +1318,395 @@ Topics
 
 </tr>
 
-<tr data-index="39" data-categories="Q2x1c3RlciUyMHRyaWFscyUyQ1N0dWR5JTIwZGVzaWdu" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Units of analysis" data-listing-filename-sort="note-029.qmd">
+<tr data-index="39" data-categories="Q2x1c3RlciUyMHRyaWFscw==" data-listing-date-sort="852076800000" data-listing-title-sort="Units of analysis">
 <td>
 <span class="listing-no">29</span>
 </td>
 <td>
-<a href="./notes/note-029.html" class="title listing-title">Units of analysis</a>
+<a href="https://doi.org/10.1136/bmj.314.7098.1874" class="title listing-title">Units of analysis</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1997</span>
+<span class="listing-date">1997</span>
 </td>
 <td>
-<span class="listing-categories">Cluster trials, Study design</span>
+<span class="listing-citation">BMJ 1997;314:1874</span>
+</td>
+<td>
+<span class="listing-categories">Cluster trials</span>
 </td>
 
 </tr>
 
-<tr data-index="40" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXM=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Cronbach's alpha" data-listing-filename-sort="note-028.qmd">
+<tr data-index="40" data-categories="TWVhc3VyZW1lbnQ=" data-listing-date-sort="852076800000" data-listing-title-sort="Cronbach's alpha">
 <td>
 <span class="listing-no">28</span>
 </td>
 <td>
-<a href="./notes/note-028.html" class="title listing-title">Cronbach’s alpha</a>
+<a href="https://doi.org/10.1136/bmj.314.7080.572" class="title listing-title">Cronbach’s alpha</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1997</span>
+<span class="listing-date">1997</span>
 </td>
 <td>
-<span class="listing-categories">Measurement and scales</span>
+<span class="listing-citation">BMJ 1997;314:572</span>
+</td>
+<td>
+<span class="listing-categories">Measurement</span>
 </td>
 
 </tr>
 
-<tr data-index="41" data-categories="RGVzY3JpYmluZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Detecting skewness from summary information" data-listing-filename-sort="note-027.qmd">
+<tr data-index="41" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="820454400000" data-listing-title-sort="Detecting skewness from summary information">
 <td>
 <span class="listing-no">27</span>
 </td>
 <td>
-<a href="./notes/note-027.html" class="title listing-title">Detecting skewness from summary information</a>
+<a href="https://doi.org/10.1136/bmj.313.7066.1200" class="title listing-title">Detecting skewness from summary information</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Describing data</span>
+<span class="listing-citation">BMJ 1996;313:1200</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="42" data-categories="U3ViZ3JvdXBzJTIwYW5kJTIwaW50ZXJhY3Rpb24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 3: How to examine heterogeneity" data-listing-filename-sort="note-026.qmd">
+<tr data-index="42" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBoZXRlcm9nZW5laXR5" data-listing-date-sort="820454400000" data-listing-title-sort="Interaction 3: How to examine heterogeneity">
 <td>
 <span class="listing-no">26</span>
 </td>
 <td>
-<a href="./notes/note-026.html" class="title listing-title">Interaction 3: How to examine heterogeneity</a>
+<a href="https://doi.org/10.1136/bmj.313.7061.862" class="title listing-title">Interaction 3: How to examine heterogeneity</a>
 </td>
 <td>
-<span class="listing-by">Matthews JNS, Altman DG</span>
+<span class="listing-author">Matthews JNS, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Subgroups and interaction</span>
+<span class="listing-citation">BMJ 1996;313:862</span>
+</td>
+<td>
+<span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
 </tr>
 
-<tr data-index="43" data-categories="U3ViZ3JvdXBzJTIwYW5kJTIwaW50ZXJhY3Rpb24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 2: compare effect sizes not P values" data-listing-filename-sort="note-025.qmd">
+<tr data-index="43" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBoZXRlcm9nZW5laXR5" data-listing-date-sort="820454400000" data-listing-title-sort="Interaction 2: compare effect sizes not P values">
 <td>
 <span class="listing-no">25</span>
 </td>
 <td>
-<a href="./notes/note-025.html" class="title listing-title">Interaction 2: compare effect sizes not P values</a>
+<a href="https://doi.org/10.1136/bmj.313.7060.808" class="title listing-title">Interaction 2: compare effect sizes not P values</a>
 </td>
 <td>
-<span class="listing-by">Matthews JNS, Altman DG</span>
+<span class="listing-author">Matthews JNS, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Subgroups and interaction</span>
+<span class="listing-citation">BMJ 1996;313:808</span>
+</td>
+<td>
+<span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
 </tr>
 
-<tr data-index="44" data-categories="U3ViZ3JvdXBzJTIwYW5kJTIwaW50ZXJhY3Rpb24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Interaction 1: Heterogeneity of effects" data-listing-filename-sort="note-024.qmd">
+<tr data-index="44" data-categories="SW50ZXJhY3Rpb24lMjBhbmQlMjBoZXRlcm9nZW5laXR5" data-listing-date-sort="820454400000" data-listing-title-sort="Interaction 1: Heterogeneity of effects">
 <td>
 <span class="listing-no">24</span>
 </td>
 <td>
-<a href="./notes/note-024.html" class="title listing-title">Interaction 1: Heterogeneity of effects</a>
+<a href="https://doi.org/10.1136/bmj.313.7055.486" class="title listing-title">Interaction 1: Heterogeneity of effects</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Matthews JNS</span>
+<span class="listing-author">Altman DG, Matthews JNS</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Subgroups and interaction</span>
+<span class="listing-citation">BMJ 1996;313:486</span>
+</td>
+<td>
+<span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
 </tr>
 
-<tr data-index="45" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXM=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error proportional to the mean" data-listing-filename-sort="note-023.qmd">
+<tr data-index="45" data-categories="TWVhc3VyZW1lbnQ=" data-listing-date-sort="820454400000" data-listing-title-sort="Measurement error proportional to the mean">
 <td>
 <span class="listing-no">23</span>
 </td>
 <td>
-<a href="./notes/note-023.html" class="title listing-title">Measurement error proportional to the mean</a>
+<a href="https://doi.org/10.1136/bmj.313.7049.106" class="title listing-title">Measurement error proportional to the mean</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Measurement and scales</span>
+<span class="listing-citation">BMJ 1996;313:106</span>
+</td>
+<td>
+<span class="listing-categories">Measurement</span>
 </td>
 
 </tr>
 
-<tr data-index="46" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXMlMkNDb3JyZWxhdGlvbiUyMGFuZCUyMHJlZ3Jlc3Npb24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error and correlation coefficients" data-listing-filename-sort="note-022.qmd">
+<tr data-index="46" data-categories="TWVhc3VyZW1lbnQlMkNDb3JyZWxhdGlvbiUyMGFuZCUyMHJlZ3Jlc3Npb24=" data-listing-date-sort="820454400000" data-listing-title-sort="Measurement error and correlation coefficients">
 <td>
 <span class="listing-no">22</span>
 </td>
 <td>
-<a href="./notes/note-022.html" class="title listing-title">Measurement error and correlation coefficients</a>
+<a href="https://doi.org/10.1136/bmj.313.7048.41" class="title listing-title">Measurement error and correlation coefficients</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Measurement and scales, Correlation and regression</span>
+<span class="listing-citation">BMJ 1996;313:41</span>
+</td>
+<td>
+<span class="listing-categories">Measurement, Correlation and regression</span>
 </td>
 
 </tr>
 
-<tr data-index="47" data-categories="TWVhc3VyZW1lbnQlMjBhbmQlMjBzY2FsZXM=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Measurement error" data-listing-filename-sort="note-021.qmd">
+<tr data-index="47" data-categories="TWVhc3VyZW1lbnQ=" data-listing-date-sort="820454400000" data-listing-title-sort="Measurement error">
 <td>
 <span class="listing-no">21</span>
 </td>
 <td>
-<a href="./notes/note-021.html" class="title listing-title">Measurement error</a>
+<a href="https://doi.org/10.1136/bmj.313.7059.744" class="title listing-title">Measurement error</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Measurement and scales</span>
+<span class="listing-citation">BMJ 1996;313:744</span>
+</td>
+<td>
+<span class="listing-categories">Measurement</span>
 </td>
 
 </tr>
 
-<tr data-index="48" data-categories="Q29tcGFyaW5nJTIwZ3JvdXBz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Comparing several groups using analysis of variance" data-listing-filename-sort="note-020.qmd">
+<tr data-index="48" data-categories="U3RhdGlzdGljYWwlMjBtZXRob2Rz" data-listing-date-sort="820454400000" data-listing-title-sort="Comparing several groups using analysis of variance">
 <td>
 <span class="listing-no">20</span>
 </td>
 <td>
-<a href="./notes/note-020.html" class="title listing-title">Comparing several groups using analysis of variance</a>
+<a href="https://doi.org/10.1136/bmj.312.7044.1472" class="title listing-title">Comparing several groups using analysis of variance</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Comparing groups</span>
+<span class="listing-citation">BMJ 1996;312:1472</span>
+</td>
+<td>
+<span class="listing-categories">Statistical methods</span>
 </td>
 
 </tr>
 
-<tr data-index="49" data-categories="VHJhbnNmb3JtYXRpb25zJTIwYW5kJTIwbG9nYXJpdGhtcyUyQ0NvbXBhcmluZyUyMGdyb3Vwcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The use of transformations when comparing two means" data-listing-filename-sort="note-019.qmd">
+<tr data-index="49" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-title-sort="The use of transformations when comparing two means">
 <td>
 <span class="listing-no">19</span>
 </td>
 <td>
-<a href="./notes/note-019.html" class="title listing-title">The use of transformations when comparing two means</a>
+<a href="https://doi.org/10.1136/bmj.312.7039.1153" class="title listing-title">The use of transformations when comparing two means</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Transformations and logarithms, Comparing groups</span>
+<span class="listing-citation">BMJ 1996;312:1153</span>
+</td>
+<td>
+<span class="listing-categories">Transformations</span>
 </td>
 
 </tr>
 
-<tr data-index="50" data-categories="VHJhbnNmb3JtYXRpb25zJTIwYW5kJTIwbG9nYXJpdGhtcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transformations, means and confidence intervals" data-listing-filename-sort="note-018.qmd">
+<tr data-index="50" data-categories="VHJhbnNmb3JtYXRpb25zJTJDVW5jZXJ0YWludHklMjBhbmQlMjBjb25maWRlbmNlJTIwaW50ZXJ2YWxz" data-listing-date-sort="820454400000" data-listing-title-sort="Transformations, means and confidence intervals">
 <td>
 <span class="listing-no">18</span>
 </td>
 <td>
-<a href="./notes/note-018.html" class="title listing-title">Transformations, means and confidence intervals</a>
+<a href="https://doi.org/10.1136/bmj.312.7038.1079" class="title listing-title">Transformations, means and confidence intervals</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Transformations and logarithms</span>
+<span class="listing-citation">BMJ 1996;312:1079</span>
+</td>
+<td>
+<span class="listing-categories">Transformations, Uncertainty and confidence intervals</span>
 </td>
 
 </tr>
 
-<tr data-index="51" data-categories="VHJhbnNmb3JtYXRpb25zJTIwYW5kJTIwbG9nYXJpdGhtcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Transforming data" data-listing-filename-sort="note-017.qmd">
+<tr data-index="51" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-title-sort="Transforming data">
 <td>
 <span class="listing-no">17</span>
 </td>
 <td>
-<a href="./notes/note-017.html" class="title listing-title">Transforming data</a>
+<a href="https://doi.org/10.1136/bmj.312.7033.770" class="title listing-title">Transforming data</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Transformations and logarithms</span>
+<span class="listing-citation">BMJ 1996;312:770</span>
+</td>
+<td>
+<span class="listing-categories">Transformations</span>
 </td>
 
 </tr>
 
-<tr data-index="52" data-categories="VHJhbnNmb3JtYXRpb25zJTIwYW5kJTIwbG9nYXJpdGhtcw==" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Logarithms" data-listing-filename-sort="note-016.qmd">
+<tr data-index="52" data-categories="VHJhbnNmb3JtYXRpb25z" data-listing-date-sort="820454400000" data-listing-title-sort="Logarithms">
 <td>
 <span class="listing-no">16</span>
 </td>
 <td>
-<a href="./notes/note-016.html" class="title listing-title">Logarithms</a>
+<a href="https://doi.org/10.1136/bmj.312.7032.700" class="title listing-title">Logarithms</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Transformations and logarithms</span>
+<span class="listing-citation">BMJ 1996;312:700</span>
+</td>
+<td>
+<span class="listing-categories">Transformations</span>
 </td>
 
 </tr>
 
-<tr data-index="53" data-categories="RGVzY3JpYmluZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Presentation of numerical data" data-listing-filename-sort="note-015.qmd">
+<tr data-index="53" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="820454400000" data-listing-title-sort="Presentation of numerical data">
 <td>
 <span class="listing-no">15</span>
 </td>
 <td>
-<a href="./notes/note-015.html" class="title listing-title">Presentation of numerical data</a>
+<a href="https://doi.org/10.1136/bmj.312.7030.572" class="title listing-title">Presentation of numerical data</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1996</span>
+<span class="listing-date">1996</span>
 </td>
 <td>
-<span class="listing-categories">Describing data</span>
+<span class="listing-citation">BMJ 1996;312:572</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="54" data-categories="U2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Multiple significance tests: the Bonferroni method" data-listing-filename-sort="note-014.qmd">
+<tr data-index="54" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="788918400000" data-listing-title-sort="Multiple significance tests: the Bonferroni method">
 <td>
 <span class="listing-no">14</span>
 </td>
 <td>
-<a href="./notes/note-014.html" class="title listing-title">Multiple significance tests: the Bonferroni method</a>
+<a href="https://doi.org/10.1136/bmj.310.6973.170" class="title listing-title">Multiple significance tests: the Bonferroni method</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1995</span>
+<span class="listing-date">1995</span>
 </td>
 <td>
-<span class="listing-categories">Significance tests and P values</span>
+<span class="listing-citation">BMJ 1995;310:170</span>
+</td>
+<td>
+<span class="listing-categories">Hypothesis tests and P values</span>
 </td>
 
 </tr>
 
-<tr data-index="55" data-categories="U2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Absence of evidence is not evidence of absence" data-listing-filename-sort="note-013.qmd">
+<tr data-index="55" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcyUyQ1VuY2VydGFpbnR5JTIwYW5kJTIwY29uZmlkZW5jZSUyMGludGVydmFscw==" data-listing-date-sort="788918400000" data-listing-title-sort="Absence of evidence is not evidence of absence">
 <td>
 <span class="listing-no">13</span>
 </td>
 <td>
-<a href="./notes/note-013.html" class="title listing-title">Absence of evidence is not evidence of absence</a>
+<a href="https://doi.org/10.1136/bmj.311.7003.485" class="title listing-title">Absence of evidence is not evidence of absence</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1995</span>
+<span class="listing-date">1995</span>
 </td>
 <td>
-<span class="listing-categories">Significance tests and P values</span>
+<span class="listing-citation">BMJ 1995;311:485</span>
+</td>
+<td>
+<span class="listing-categories">Hypothesis tests and P values, Uncertainty and confidence intervals</span>
 </td>
 
 </tr>
 
-<tr data-index="56" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects" data-listing-filename-sort="note-012.qmd">
+<tr data-index="56" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects">
 <td>
 <span class="listing-no">12</span>
 </td>
 <td>
-<a href="./notes/note-012.html" class="title listing-title">Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects</a>
+<a href="https://doi.org/10.1136/bmj.310.6980.633" class="title listing-title">Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1995</span>
+<span class="listing-date">1995</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1995;310:633</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1486,18 +1714,21 @@ Topics
 
 </tr>
 
-<tr data-index="57" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects" data-listing-filename-sort="note-011.qmd">
+<tr data-index="57" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="788918400000" data-listing-title-sort="Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects">
 <td>
 <span class="listing-no">11</span>
 </td>
 <td>
-<a href="./notes/note-011.html" class="title listing-title">Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects</a>
+<a href="https://doi.org/10.1136/bmj.310.6977.446" class="title listing-title">Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1995</span>
+<span class="listing-date">1995</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1995;310:446</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1505,37 +1736,43 @@ Topics
 
 </tr>
 
-<tr data-index="58" data-categories="RGVzY3JpYmluZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="The normal distribution" data-listing-filename-sort="note-010.qmd">
+<tr data-index="58" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="788918400000" data-listing-title-sort="The normal distribution">
 <td>
 <span class="listing-no">10</span>
 </td>
 <td>
-<a href="./notes/note-010.html" class="title listing-title">The normal distribution</a>
+<a href="https://doi.org/10.1136/bmj.310.6975.298" class="title listing-title">The normal distribution</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1995</span>
+<span class="listing-date">1995</span>
 </td>
 <td>
-<span class="listing-categories">Describing data</span>
+<span class="listing-citation">BMJ 1995;310:298</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="59" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Matching" data-listing-filename-sort="note-009.qmd">
+<tr data-index="59" data-categories="U3R1ZHklMjBkZXNpZ24=" data-listing-date-sort="757382400000" data-listing-title-sort="Matching">
 <td>
 <span class="listing-no">9</span>
 </td>
 <td>
-<a href="./notes/note-009.html" class="title listing-title">Matching</a>
+<a href="https://doi.org/10.1136/bmj.309.6962.1128" class="title listing-title">Matching</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;309:1128</span>
 </td>
 <td>
 <span class="listing-categories">Study design</span>
@@ -1543,37 +1780,43 @@ Topics
 
 </tr>
 
-<tr data-index="60" data-categories="RGVzY3JpYmluZyUyMGRhdGE=" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Quartiles, quintiles, centiles, and other quantiles" data-listing-filename-sort="note-008.qmd">
+<tr data-index="60" data-categories="RGVzY3JpcHRpdmUlMjBzdGF0aXN0aWNz" data-listing-date-sort="757382400000" data-listing-title-sort="Quartiles, quintiles, centiles, and other quantiles">
 <td>
 <span class="listing-no">8</span>
 </td>
 <td>
-<a href="./notes/note-008.html" class="title listing-title">Quartiles, quintiles, centiles, and other quantiles</a>
+<a href="https://doi.org/10.1136/bmj.309.6960.996" class="title listing-title">Quartiles, quintiles, centiles, and other quantiles</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
 </td>
 <td>
-<span class="listing-categories">Describing data</span>
+<span class="listing-citation">BMJ 1994;309:996</span>
+</td>
+<td>
+<span class="listing-categories">Descriptive statistics</span>
 </td>
 
 </tr>
 
-<tr data-index="61" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Some examples of regression towards the mean" data-listing-filename-sort="note-007.qmd">
+<tr data-index="61" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-title-sort="Some examples of regression towards the mean">
 <td>
 <span class="listing-no">7</span>
 </td>
 <td>
-<a href="./notes/note-007.html" class="title listing-title">Some examples of regression towards the mean</a>
+<a href="https://doi.org/10.1136/bmj.309.6957.780" class="title listing-title">Some examples of regression towards the mean</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;309:780</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1581,37 +1824,43 @@ Topics
 
 </tr>
 
-<tr data-index="62" data-categories="U2lnbmlmaWNhbmNlJTIwdGVzdHMlMjBhbmQlMjBQJTIwdmFsdWVz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="One- and two-sided tests of significance" data-listing-filename-sort="note-006.qmd">
+<tr data-index="62" data-categories="SHlwb3RoZXNpcyUyMHRlc3RzJTIwYW5kJTIwUCUyMHZhbHVlcw==" data-listing-date-sort="757382400000" data-listing-title-sort="One- and two-sided tests of significance">
 <td>
 <span class="listing-no">6</span>
 </td>
 <td>
-<a href="./notes/note-006.html" class="title listing-title">One- and two-sided tests of significance</a>
+<a href="https://doi.org/10.1136/bmj.309.6949.248" class="title listing-title">One- and two-sided tests of significance</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
 </td>
 <td>
-<span class="listing-categories">Significance tests and P values</span>
+<span class="listing-citation">BMJ 1994;309:248</span>
+</td>
+<td>
+<span class="listing-categories">Hypothesis tests and P values</span>
 </td>
 
 </tr>
 
-<tr data-index="63" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 3: receiver operating characteristic plots" data-listing-filename-sort="note-005.qmd">
+<tr data-index="63" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-title-sort="Diagnostic tests 3: receiver operating characteristic plots">
 <td>
 <span class="listing-no">5</span>
 </td>
 <td>
-<a href="./notes/note-005.html" class="title listing-title">Diagnostic tests 3: receiver operating characteristic plots</a>
+<a href="https://doi.org/10.1136/bmj.309.6948.188" class="title listing-title">Diagnostic tests 3: receiver operating characteristic plots</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;309:188</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -1619,18 +1868,21 @@ Topics
 
 </tr>
 
-<tr data-index="64" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 2: predictive values" data-listing-filename-sort="note-004.qmd">
+<tr data-index="64" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-title-sort="Diagnostic tests 2: predictive values">
 <td>
 <span class="listing-no">4</span>
 </td>
 <td>
-<a href="./notes/note-004.html" class="title listing-title">Diagnostic tests 2: predictive values</a>
+<a href="https://doi.org/10.1136/bmj.309.6947.102" class="title listing-title">Diagnostic tests 2: predictive values</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;309:102</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -1638,18 +1890,21 @@ Topics
 
 </tr>
 
-<tr data-index="65" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Diagnostic tests 1: sensitivity and specificity" data-listing-filename-sort="note-003.qmd">
+<tr data-index="65" data-categories="RGlhZ25vc3RpYyUyMHRlc3Rz" data-listing-date-sort="757382400000" data-listing-title-sort="Diagnostic tests 1: sensitivity and specificity">
 <td>
 <span class="listing-no">3</span>
 </td>
 <td>
-<a href="./notes/note-003.html" class="title listing-title">Diagnostic tests 1: sensitivity and specificity</a>
+<a href="https://doi.org/10.1136/bmj.308.6943.1552" class="title listing-title">Diagnostic tests 1: sensitivity and specificity</a>
 </td>
 <td>
-<span class="listing-by">Altman DG, Bland JM</span>
+<span class="listing-author">Altman DG, Bland JM</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;308:1552</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -1657,18 +1912,21 @@ Topics
 
 </tr>
 
-<tr data-index="66" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Regression towards the mean" data-listing-filename-sort="note-002.qmd">
+<tr data-index="66" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-title-sort="Regression towards the mean">
 <td>
 <span class="listing-no">2</span>
 </td>
 <td>
-<a href="./notes/note-002.html" class="title listing-title">Regression towards the mean</a>
+<a href="https://doi.org/10.1136/bmj.308.6942.1499" class="title listing-title">Regression towards the mean</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;308:1499</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1676,18 +1934,21 @@ Topics
 
 </tr>
 
-<tr data-index="67" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-file-modified-sort="1796197498805" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Correlation, regression and repeated data" data-listing-filename-sort="note-001.qmd">
+<tr data-index="67" data-categories="Q29ycmVsYXRpb24lMjBhbmQlMjByZWdyZXNzaW9u" data-listing-date-sort="757382400000" data-listing-title-sort="Correlation, regression and repeated data">
 <td>
 <span class="listing-no">1</span>
 </td>
 <td>
-<a href="./notes/note-001.html" class="title listing-title">Correlation, regression and repeated data</a>
+<a href="https://doi.org/10.1136/bmj.308.6932.896" class="title listing-title">Correlation, regression and repeated data</a>
 </td>
 <td>
-<span class="listing-by">Bland JM, Altman DG</span>
+<span class="listing-author">Bland JM, Altman DG</span>
 </td>
 <td>
-<span class="listing-year">1994</span>
+<span class="listing-date">1994</span>
+</td>
+<td>
+<span class="listing-citation">BMJ 1994;308:896</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -2232,18 +2493,19 @@ Topics
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Statistics Notes are published in The BMJ. This site catalogues them and links to the originals.</p>
+<p>Statistics Notes were first published in The BMJ. This site catalogues them and links to the originals.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
-    </div>
+<p>The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care.</p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
