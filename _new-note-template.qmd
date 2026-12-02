@@ -1,0 +1,11 @@
+---
+title: "Title of the new note"
+author: "Collins GS, Riley RD"
+date: "2026-01-01"
+no: 69
+citation: "BMJ 2026;000:x000"
+categories: ["Missing data"]
+description: "One-sentence summary."
+---
+
+Write the note here in Markdown. Equations, figures and code chunks all work.

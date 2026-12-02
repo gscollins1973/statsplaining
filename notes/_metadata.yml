@@ -1,3 +1,0 @@
-format:
-  html:
-    include-after-body: ../_partials/note-after.html

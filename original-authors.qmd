@@ -1,52 +1,36 @@
 ---
-title: "Original authors"
-subtitle: "Douglas Altman and Martin Bland wrote the Statistics Notes from 1994."
+title: "The original authors"
+subtitle: "The Statistics Notes of 1994 to 2018"
 ---
 
-Altman and Bland began the series with [Correlation, regression and repeated data](notes/note-001.html) in 1994. Between them they wrote almost all of the 68 original notes: Altman is an author of 63 and Bland of 55.
+The first Statistics Note appeared in The BMJ in 1994. Doug Altman and Martin Bland wrote almost all of the 68 notes in the original series, in some cases with co-authors including Sally Kerry, John Matthews, Andrew Vickers and Jon Deeks.
 
-```{=html}
-<section class="person">
-  <div class="photo"><div class="initials" aria-hidden="true">DGA</div></div>
-  <div class="bio">
-    <h2>Douglas G Altman</h2>
-    <p class="role">1948 to 2018. Professor of Statistics in Medicine, University of Oxford</p>
-    <p>Doug Altman founded the Centre for Statistics in Medicine and the Cancer Research UK Medical Statistics Group in Oxford, and became Professor of Statistics in Medicine in 1998. He co-founded the EQUATOR Network, which works to improve the reliability and reporting of health research, and was a member of the CONSORT Group from 1999.</p>
-    <p>His textbook <em>Practical Statistics for Medical Research</em> (1991) is a standard reference. He received the BMJ Lifetime Achievement Award in 2015. His collaboration with Martin Bland produced around 100 joint publications.</p>
-    <dl>
-      <dt>Obituary</dt><dd><a href="https://doi.org/10.1136/bmj.k2588">BMJ 2018;361:k2588</a></dd>
-    </dl>
-  </div>
-</section>
+:::: {.profile}
+::: {.mono}
+DA
+:::
 
-<section class="person">
-  <div class="photo"><div class="initials" aria-hidden="true">JMB</div></div>
-  <div class="bio">
-    <h2>J Martin Bland</h2>
-    <p class="role">Emeritus Professor of Health Statistics, University of York</p>
-    <p>Martin Bland was Professor of Health Statistics at the University of York from 2003 and became Emeritus Professor in 2015. Before that he spent 27 years at St George's Hospital Medical School, University of London.</p>
-    <p>His work centres on medical measurement, including method comparison and measurement error, and on the design and analysis of cluster randomised trials. With Altman he developed the Bland–Altman plot for assessing agreement between two methods of measurement. He wrote <em>An Introduction to Medical Statistics</em> and co-wrote <em>Statistical Questions in Evidence-Based Medicine</em>, both published by Oxford University Press. He was awarded an NIHR Senior Investigator award in 2008.</p>
-    <dl>
-      <dt>Profile</dt><dd><a href="https://york.ac.uk/healthsciences/our-staff/honoraryemeritus/martin-bland">University of York staff page</a></dd>
-    </dl>
-  </div>
-</section>
-```
+::: {}
+## Douglas G Altman {.unnumbered}
 
-## Other authors in the original series
+<p class="role">Professor of Statistics in Medicine, University of Oxford (1948 to 2018)</p>
 
-Several notes were written with colleagues. Counts show how many of the 68 notes each person co-wrote, including those with Altman or Bland.
+Doug Altman founded the Centre for Statistics in Medicine at Oxford and was a founder of the EQUATOR Network, which promotes transparent reporting of health research. He was a leading voice behind the CONSORT reporting guidelines for randomised trials, and an author on 63 of the 68 Statistics Notes. He died in 2018, and his influence on how medical research is conducted and reported remains very large.
+:::
+::::
 
-```{=html}
-<ul class="coauthors">
-  <li>Kerry SM <span class="n">5</span></li>
-  <li>Matthews JNS <span class="n">3</span></li>
-  <li>Vickers AJ <span class="n">2</span></li>
-  <li>Mansournia MA <span class="n">2</span></li>
-  <li>Cole TJ <span class="n">2</span></li>
-  <li>Day SJ <span class="n">1</span></li>
-  <li>Deeks JJ <span class="n">1</span></li>
-  <li>Royston P <span class="n">1</span></li>
-  <li>Schulz KF <span class="n">1</span></li>
-</ul>
-```
+:::: {.profile}
+::: {.mono}
+MB
+:::
+
+::: {}
+## J Martin Bland {.unnumbered}
+
+<p class="role">Professor of Health Statistics, University of York</p>
+
+Martin Bland is known for his work on measurement agreement, repeated measures and cluster randomised trials, and for the textbook *An Introduction to Medical Statistics*. With Doug Altman he developed the Bland-Altman method for assessing agreement between two methods of measurement. He is an author on 55 of the 68 Statistics Notes.
+:::
+::::
+
+[Browse all of the original notes](notes.qmd)

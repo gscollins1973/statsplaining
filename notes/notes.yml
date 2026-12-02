@@ -1,0 +1,478 @@
+# Statistics Notes catalogue. To add a historic entry, append an item below.
+# New notes written in Quarto go in notes/new/ and are picked up automatically.
+- title: "Correlation, regression and repeated data"
+  author: "Bland JM, Altman DG"
+  date: "1994-01-01"
+  no: 1
+  citation: "BMJ 1994;308:896"
+  path: "https://doi.org/10.1136/bmj.308.6932.896"
+  categories: ["Correlation and regression"]
+- title: "Regression towards the mean"
+  author: "Bland JM, Altman DG"
+  date: "1994-01-01"
+  no: 2
+  citation: "BMJ 1994;308:1499"
+  path: "https://doi.org/10.1136/bmj.308.6942.1499"
+  categories: ["Correlation and regression"]
+- title: "Diagnostic tests 1: sensitivity and specificity"
+  author: "Altman DG, Bland JM"
+  date: "1994-01-01"
+  no: 3
+  citation: "BMJ 1994;308:1552"
+  path: "https://doi.org/10.1136/bmj.308.6943.1552"
+  categories: ["Diagnostic tests"]
+- title: "Diagnostic tests 2: predictive values"
+  author: "Altman DG, Bland JM"
+  date: "1994-01-01"
+  no: 4
+  citation: "BMJ 1994;309:102"
+  path: "https://doi.org/10.1136/bmj.309.6947.102"
+  categories: ["Diagnostic tests"]
+- title: "Diagnostic tests 3: receiver operating characteristic plots"
+  author: "Altman DG, Bland JM"
+  date: "1994-01-01"
+  no: 5
+  citation: "BMJ 1994;309:188"
+  path: "https://doi.org/10.1136/bmj.309.6948.188"
+  categories: ["Diagnostic tests"]
+- title: "One- and two-sided tests of significance"
+  author: "Bland JM, Altman DG"
+  date: "1994-01-01"
+  no: 6
+  citation: "BMJ 1994;309:248"
+  path: "https://doi.org/10.1136/bmj.309.6949.248"
+  categories: ["Hypothesis tests and P values"]
+- title: "Some examples of regression towards the mean"
+  author: "Bland JM, Altman DG"
+  date: "1994-01-01"
+  no: 7
+  citation: "BMJ 1994;309:780"
+  path: "https://doi.org/10.1136/bmj.309.6957.780"
+  categories: ["Correlation and regression"]
+- title: "Quartiles, quintiles, centiles, and other quantiles"
+  author: "Altman DG, Bland JM"
+  date: "1994-01-01"
+  no: 8
+  citation: "BMJ 1994;309:996"
+  path: "https://doi.org/10.1136/bmj.309.6960.996"
+  categories: ["Descriptive statistics"]
+- title: "Matching"
+  author: "Bland JM, Altman DG"
+  date: "1994-01-01"
+  no: 9
+  citation: "BMJ 1994;309:1128"
+  path: "https://doi.org/10.1136/bmj.309.6962.1128"
+  categories: ["Study design"]
+- title: "The normal distribution"
+  author: "Altman DG, Bland JM"
+  date: "1995-01-01"
+  no: 10
+  citation: "BMJ 1995;310:298"
+  path: "https://doi.org/10.1136/bmj.310.6975.298"
+  categories: ["Descriptive statistics"]
+- title: "Calculating correlation coefficients with repeated observations: Part 1, correlation within subjects"
+  author: "Bland JM, Altman DG"
+  date: "1995-01-01"
+  no: 11
+  citation: "BMJ 1995;310:446"
+  path: "https://doi.org/10.1136/bmj.310.6977.446"
+  categories: ["Correlation and regression"]
+- title: "Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects"
+  author: "Bland JM, Altman DG"
+  date: "1995-01-01"
+  no: 12
+  citation: "BMJ 1995;310:633"
+  path: "https://doi.org/10.1136/bmj.310.6980.633"
+  categories: ["Correlation and regression"]
+- title: "Absence of evidence is not evidence of absence"
+  author: "Altman DG, Bland JM"
+  date: "1995-01-01"
+  no: 13
+  citation: "BMJ 1995;311:485"
+  path: "https://doi.org/10.1136/bmj.311.7003.485"
+  categories: ["Hypothesis tests and P values", "Uncertainty and confidence intervals"]
+- title: "Multiple significance tests: the Bonferroni method"
+  author: "Bland JM, Altman DG"
+  date: "1995-01-01"
+  no: 14
+  citation: "BMJ 1995;310:170"
+  path: "https://doi.org/10.1136/bmj.310.6973.170"
+  categories: ["Hypothesis tests and P values"]
+- title: "Presentation of numerical data"
+  author: "Altman DG, Bland JM"
+  date: "1996-01-01"
+  no: 15
+  citation: "BMJ 1996;312:572"
+  path: "https://doi.org/10.1136/bmj.312.7030.572"
+  categories: ["Descriptive statistics"]
+- title: "Logarithms"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 16
+  citation: "BMJ 1996;312:700"
+  path: "https://doi.org/10.1136/bmj.312.7032.700"
+  categories: ["Transformations"]
+- title: "Transforming data"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 17
+  citation: "BMJ 1996;312:770"
+  path: "https://doi.org/10.1136/bmj.312.7033.770"
+  categories: ["Transformations"]
+- title: "Transformations, means and confidence intervals"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 18
+  citation: "BMJ 1996;312:1079"
+  path: "https://doi.org/10.1136/bmj.312.7038.1079"
+  categories: ["Transformations", "Uncertainty and confidence intervals"]
+- title: "The use of transformations when comparing two means"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 19
+  citation: "BMJ 1996;312:1153"
+  path: "https://doi.org/10.1136/bmj.312.7039.1153"
+  categories: ["Transformations"]
+- title: "Comparing several groups using analysis of variance"
+  author: "Altman DG, Bland JM"
+  date: "1996-01-01"
+  no: 20
+  citation: "BMJ 1996;312:1472"
+  path: "https://doi.org/10.1136/bmj.312.7044.1472"
+  categories: ["Statistical methods"]
+- title: "Measurement error"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 21
+  citation: "BMJ 1996;313:744"
+  path: "https://doi.org/10.1136/bmj.313.7059.744"
+  categories: ["Measurement"]
+- title: "Measurement error and correlation coefficients"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 22
+  citation: "BMJ 1996;313:41"
+  path: "https://doi.org/10.1136/bmj.313.7048.41"
+  categories: ["Measurement", "Correlation and regression"]
+- title: "Measurement error proportional to the mean"
+  author: "Bland JM, Altman DG"
+  date: "1996-01-01"
+  no: 23
+  citation: "BMJ 1996;313:106"
+  path: "https://doi.org/10.1136/bmj.313.7049.106"
+  categories: ["Measurement"]
+- title: "Interaction 1: Heterogeneity of effects"
+  author: "Altman DG, Matthews JNS"
+  date: "1996-01-01"
+  no: 24
+  citation: "BMJ 1996;313:486"
+  path: "https://doi.org/10.1136/bmj.313.7055.486"
+  categories: ["Interaction and heterogeneity"]
+- title: "Interaction 2: compare effect sizes not P values"
+  author: "Matthews JNS, Altman DG"
+  date: "1996-01-01"
+  no: 25
+  citation: "BMJ 1996;313:808"
+  path: "https://doi.org/10.1136/bmj.313.7060.808"
+  categories: ["Interaction and heterogeneity"]
+- title: "Interaction 3: How to examine heterogeneity"
+  author: "Matthews JNS, Altman DG"
+  date: "1996-01-01"
+  no: 26
+  citation: "BMJ 1996;313:862"
+  path: "https://doi.org/10.1136/bmj.313.7061.862"
+  categories: ["Interaction and heterogeneity"]
+- title: "Detecting skewness from summary information"
+  author: "Altman DG, Bland JM"
+  date: "1996-01-01"
+  no: 27
+  citation: "BMJ 1996;313:1200"
+  path: "https://doi.org/10.1136/bmj.313.7066.1200"
+  categories: ["Descriptive statistics"]
+- title: "Cronbach's alpha"
+  author: "Bland JM, Altman DG"
+  date: "1997-01-01"
+  no: 28
+  citation: "BMJ 1997;314:572"
+  path: "https://doi.org/10.1136/bmj.314.7080.572"
+  categories: ["Measurement"]
+- title: "Units of analysis"
+  author: "Altman DG, Bland JM"
+  date: "1997-01-01"
+  no: 29
+  citation: "BMJ 1997;314:1874"
+  path: "https://doi.org/10.1136/bmj.314.7098.1874"
+  categories: ["Cluster trials"]
+- title: "Trials randomised in clusters"
+  author: "Bland JM, Kerry SM"
+  date: "1997-01-01"
+  no: 30
+  citation: "BMJ 1997;315:600"
+  path: "https://doi.org/10.1136/bmj.315.7108.600"
+  categories: ["Cluster trials"]
+- title: "Analysis of a trial randomised in clusters"
+  author: "Kerry SM, Bland JM"
+  date: "1998-01-01"
+  no: 31
+  citation: "BMJ 1998;316:54"
+  path: "https://doi.org/10.1136/bmj.316.7124.54"
+  categories: ["Cluster trials"]
+- title: "Weighted comparison of means"
+  author: "Bland JM, Kerry SM"
+  date: "1998-01-01"
+  no: 32
+  citation: "BMJ 1998;316:129"
+  path: "https://doi.org/10.1136/bmj.316.7125.129"
+  categories: ["Cluster trials"]
+- title: "Sample size in cluster randomisation"
+  author: "Kerry SM, Bland JM"
+  date: "1998-01-01"
+  no: 33
+  citation: "BMJ 1998;316:549"
+  path: "https://doi.org/10.1136/bmj.316.7130.549"
+  categories: ["Cluster trials"]
+- title: "The intra-cluster correlation coefficient in cluster randomisation"
+  author: "Kerry SM, Bland JM"
+  date: "1998-01-01"
+  no: 34
+  citation: "BMJ 1998;316:1455"
+  path: "https://doi.org/10.1136/bmj.316.7142.1455"
+  categories: ["Cluster trials"]
+- title: "Generalisation and extrapolation"
+  author: "Altman DG, Bland JM"
+  date: "1998-01-01"
+  no: 35
+  citation: "BMJ 1998;317:409"
+  path: "https://doi.org/10.1136/bmj.317.7155.409"
+  categories: ["Study design"]
+- title: "Time to event (survival) data"
+  author: "Altman DG, Bland JM"
+  date: "1998-01-01"
+  no: 36
+  citation: "BMJ 1998;317:468"
+  path: "https://doi.org/10.1136/bmj.317.7156.468"
+  categories: ["Survival analysis"]
+- title: "Bayesians and frequentists"
+  author: "Bland JM, Altman DG"
+  date: "1998-01-01"
+  no: 37
+  citation: "BMJ 1998;317:1151"
+  path: "https://doi.org/10.1136/bmj.317.7166.1151"
+  categories: ["Statistical methods"]
+- title: "Survival probabilities (the Kaplan-Meier method)"
+  author: "Bland JM, Altman DG"
+  date: "1998-01-01"
+  no: 38
+  citation: "BMJ 1998;317:1572"
+  path: "https://doi.org/10.1136/bmj.317.7172.1572"
+  categories: ["Survival analysis"]
+- title: "Treatment allocation in controlled trials: why randomise?"
+  author: "Altman DG, Bland JM"
+  date: "1999-01-01"
+  no: 39
+  citation: "BMJ 1999;318:1209"
+  path: "https://doi.org/10.1136/bmj.318.7192.1209"
+  categories: ["Randomised trials"]
+- title: "Variables and parameters"
+  author: "Altman DG, Bland JM"
+  date: "1999-01-01"
+  no: 40
+  citation: "BMJ 1999;318:1667"
+  path: "https://doi.org/10.1136/bmj.318.7199.1667"
+  categories: ["Descriptive statistics"]
+- title: "How to randomise"
+  author: "Altman DG, Bland JM"
+  date: "1999-01-01"
+  no: 41
+  citation: "BMJ 1999;319:703"
+  path: "https://doi.org/10.1136/bmj.319.7211.703"
+  categories: ["Randomised trials"]
+- title: "The odds ratio"
+  author: "Bland JM, Altman DG"
+  date: "2000-01-01"
+  no: 42
+  citation: "BMJ 2000;320:1468"
+  path: "https://doi.org/10.1136/bmj.320.7247.1468"
+  categories: ["Effect measures"]
+- title: "Blinding in clinical trials and other studies"
+  author: "Day SJ, Altman DG"
+  date: "2000-01-01"
+  no: 43
+  citation: "BMJ 2000;321:504"
+  path: "https://doi.org/10.1136/bmj.321.7259.504"
+  categories: ["Randomised trials"]
+- title: "Concealing treatment allocation in randomised trials"
+  author: "Altman DG, Schulz KF"
+  date: "2001-01-01"
+  no: 44
+  citation: "BMJ 2001;323:446"
+  path: "https://doi.org/10.1136/bmj.323.7310.446"
+  categories: ["Randomised trials"]
+- title: "Analysing controlled trials with baseline and follow up measurements"
+  author: "Vickers AJ, Altman DG"
+  date: "2001-01-01"
+  no: 45
+  citation: "BMJ 2001;323:1123"
+  path: "https://doi.org/10.1136/bmj.323.7321.1123"
+  categories: ["Randomised trials"]
+- title: "Validating scales and indexes"
+  author: "Bland JM, Altman DG"
+  date: "2002-01-01"
+  no: 46
+  citation: "BMJ 2002;324:606"
+  path: "https://doi.org/10.1136/bmj.324.7337.606"
+  categories: ["Measurement"]
+- title: "Interaction revisited: the difference between two estimates"
+  author: "Altman DG, Bland JM"
+  date: "2003-01-01"
+  no: 47
+  citation: "BMJ 2003;326:219"
+  path: "https://doi.org/10.1136/bmj.326.7382.219"
+  categories: ["Interaction and heterogeneity"]
+- title: "The logrank test"
+  author: "Bland JM, Altman DG"
+  date: "2004-01-01"
+  no: 48
+  citation: "BMJ 2004;328:1073"
+  path: "https://doi.org/10.1136/bmj.328.7447.1073"
+  categories: ["Survival analysis"]
+- title: "Diagnostic tests 4: likelihood ratios"
+  author: "Deeks JJ, Altman DG"
+  date: "2004-01-01"
+  no: 49
+  citation: "BMJ 2004;329:168"
+  path: "https://doi.org/10.1136/bmj.329.7458.168"
+  categories: ["Diagnostic tests"]
+- title: "Treatment allocation by minimisation"
+  author: "Altman DG, Bland JM"
+  date: "2005-01-01"
+  no: 50
+  citation: "BMJ 2005;330:843"
+  path: "https://doi.org/10.1136/bmj.330.7495.843"
+  categories: ["Randomised trials"]
+- title: "Standard deviations and standard errors"
+  author: "Altman DG, Bland JM"
+  date: "2005-01-01"
+  no: 51
+  citation: "BMJ 2005;331:903"
+  path: "https://doi.org/10.1136/bmj.331.7521.903"
+  categories: ["Descriptive statistics", "Uncertainty and confidence intervals"]
+- title: "The cost of dichotomising continuous variables"
+  author: "Altman DG, Royston P"
+  date: "2006-01-01"
+  no: 52
+  citation: "BMJ 2006;332:1080"
+  path: "https://doi.org/10.1136/bmj.332.7549.1080"
+  categories: ["Statistical methods"]
+- title: "Missing data"
+  author: "Altman DG, Bland JM"
+  date: "2007-01-01"
+  no: 53
+  citation: "BMJ 2007;334:424"
+  path: "https://doi.org/10.1136/bmj.38977.682025.2C"
+  categories: ["Missing data"]
+- title: "Parametric v non-parametric methods for data analysis"
+  author: "Altman DG, Bland JM"
+  date: "2009-01-01"
+  no: 54
+  citation: "BMJ 2009;338:a3167"
+  path: "https://doi.org/10.1136/bmj.a3167"
+  categories: ["Statistical methods"]
+- title: "Analysis of continuous data from small samples"
+  author: "Bland JM, Altman DG"
+  date: "2009-01-01"
+  no: 55
+  citation: "BMJ 2009;338:a3166"
+  path: "https://doi.org/10.1136/bmj.a3166"
+  categories: ["Statistical methods"]
+- title: "Correlation in restricted ranges of data"
+  author: "Bland JM, Altman DG"
+  date: "2011-01-01"
+  no: 56
+  citation: "BMJ 2011;342:d556"
+  path: "https://doi.org/10.1136/bmj.d556"
+  categories: ["Correlation and regression"]
+- title: "Comparisons within randomised groups can be very misleading"
+  author: "Bland JM, Altman DG"
+  date: "2011-01-01"
+  no: 57
+  citation: "BMJ 2011;342:d561"
+  path: "https://doi.org/10.1136/bmj.d561"
+  categories: ["Randomised trials"]
+- title: "How to obtain the confidence interval from a P value"
+  author: "Altman DG, Bland JM"
+  date: "2011-01-01"
+  no: 58
+  citation: "BMJ 2011;343:d2090"
+  path: "https://doi.org/10.1136/bmj.d2090"
+  categories: ["Uncertainty and confidence intervals", "Hypothesis tests and P values"]
+- title: "How to obtain the P value from a confidence interval"
+  author: "Altman DG, Bland JM"
+  date: "2011-01-01"
+  no: 59
+  citation: "BMJ 2011;343:d2304"
+  path: "https://doi.org/10.1136/bmj.d2304"
+  categories: ["Uncertainty and confidence intervals", "Hypothesis tests and P values"]
+- title: "Brackets (parentheses) in formulas"
+  author: "Altman DG, Bland JM"
+  date: "2011-01-01"
+  no: 60
+  citation: "BMJ 2011;343:d570"
+  path: "https://doi.org/10.1136/bmj.d570"
+  categories: ["Descriptive statistics"]
+- title: "Missing outcomes in randomised trials"
+  author: "Vickers AJ, Altman DG"
+  date: "2013-01-01"
+  no: 61
+  citation: "BMJ 2013;346:f3438"
+  path: "https://doi.org/10.1136/bmj.f3438"
+  categories: ["Missing data", "Randomised trials"]
+- title: "Uncertainty and sampling error"
+  author: "Altman DG, Bland JM"
+  date: "2014-01-01"
+  no: 62
+  citation: "BMJ 2014;349:g7064"
+  path: "https://doi.org/10.1136/bmj.g7064"
+  categories: ["Uncertainty and confidence intervals"]
+- title: "Uncertainty beyond sampling error"
+  author: "Altman DG, Bland JM"
+  date: "2014-01-01"
+  no: 63
+  citation: "BMJ 2014;349:g7065"
+  path: "https://doi.org/10.1136/bmj.g7065"
+  categories: ["Uncertainty and confidence intervals"]
+- title: "Bootstrap resampling methods"
+  author: "Bland JM, Altman DG"
+  date: "2015-01-01"
+  no: 64
+  citation: "BMJ 2015;350:h2622"
+  path: "https://doi.org/10.1136/bmj.h2622"
+  categories: ["Statistical methods"]
+- title: "Inverse probability weighting"
+  author: "Mansournia MA, Altman DG"
+  date: "2016-01-01"
+  no: 65
+  citation: "BMJ 2016;352:i189"
+  path: "https://doi.org/10.1136/bmj.i189"
+  categories: ["Statistical methods"]
+- title: "What is a percentage difference?"
+  author: "Cole TJ, Altman DG"
+  date: "2017-01-01"
+  no: 66
+  citation: "BMJ 2017;358:j3663"
+  path: "https://doi.org/10.1136/bmj.j3663"
+  categories: ["Effect measures"]
+- title: "Percentage differences, symmetry, and natural logarithms"
+  author: "Cole TJ, Altman DG"
+  date: "2017-01-01"
+  no: 67
+  citation: "BMJ 2017;358:j3683"
+  path: "https://doi.org/10.1136/bmj.j3683"
+  categories: ["Effect measures", "Transformations"]
+- title: "Population attributable fraction"
+  author: "Mansournia MA, Altman DG"
+  date: "2018-01-01"
+  no: 68
+  citation: "BMJ 2018;360:k757"
+  path: "https://doi.org/10.1136/bmj.k757"
+  categories: ["Effect measures"]

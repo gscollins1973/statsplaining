@@ -1,25 +1,28 @@
 ---
-title: "Notes"
+title: "The Statistics Notes"
+subtitle: "Every note in the BMJ series, searchable by title, author, year or topic."
 page-layout: full
-html-math-method: plain
 listing:
-  id: catalogue
-  contents: notes
+  id: notes-table
+  contents:
+    - notes/notes.yml
+    - notes/new/*.qmd
   type: table
   sort: "no desc"
-  page-size: 100
-  categories: true
-  fields: [no, title, by, year, categories]
+  fields: [no, title, author, date, citation, categories]
   field-display-names:
     no: "No."
-    by: "Authors"
-    year: "Year"
-    categories: "Topics"
-  sort-ui: [no, title, by, year]
-  filter-ui: [title, by, year, categories]
+    citation: "Reference"
+    date: "Year"
+  date-format: "YYYY"
+  sort-ui: [no, title, author, date]
+  filter-ui: true
+  categories: true
+  page-size: 100
+  max-description-length: 0
 ---
 
-Search by title, author, year or topic. Choose a category to narrow the list, or use Order By to sort. Each title opens a page for that note, with a link to the original in The BMJ.
+Titles link to the original article via its DOI.
 
-::: {#catalogue}
+::: {#notes-table}
 :::

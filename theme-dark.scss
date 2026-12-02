@@ -1,22 +1,25 @@
 /*-- scss:defaults --*/
-$body-bg: #0D1412;
-$body-color: #E4EDEA;
-$link-color: #55D3BE;
-$link-hover-color: #8CE6D5;
-$border-color: #2A3A36;
-$navbar-bg: #0D1412;
-$navbar-fg: #E4EDEA;
-$navbar-hl: #55D3BE;
-$code-bg: #16211E;
-$code-color: #E4EDEA;
-$input-bg: #121B18;
-$input-border-color: #3A4E48;
-$table-border-color: #2A3A36;
-$font-family-sans-serif: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+$body-bg: #0F141B;
+$body-color: #E8EDF3;
+$link-color: #8CA0FF;
+$primary: #8CA0FF;
+$font-family-sans-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$headings-font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-size-root: 17.5px;
+$line-height-base: 1.65;
+$navbar-bg: #0F141B;
+$navbar-fg: #E8EDF3;
+$footer-bg: #0F141B;
+$footer-fg: #9AA7B6;
 
 /*-- scss:rules --*/
-:root{
-  --paper:#0D1412; --surface:#16211E; --ink:#E4EDEA; --muted:#9DB2AC;
-  --rule:#2A3A36; --accent:#55D3BE; --accent-ink:#06201C; --mark:#FF8DB4;
-  --grid:#1D2B27;
+:root {
+  --sp-bg:#0F141B;
+  --sp-surface:#171E27;
+  --sp-ink:#E8EDF3;
+  --sp-muted:#9AA7B6;
+  --sp-line:#2A3441;
+  --sp-accent:#8CA0FF;
+  --sp-accent-soft:#1E2742;
+  --sp-pooled:#F2B544;
 }

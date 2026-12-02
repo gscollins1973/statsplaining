@@ -1,45 +1,45 @@
 project:
   type: website
-  resources:
-    - assets/fonts/*.woff2
-    - assets/js/*.js
-
-lang: en-GB
+  output-dir: docs
 
 website:
   title: "statsplaining"
-  description: "A searchable catalogue of the BMJ Statistics Notes: short, plain-language explanations of statistical ideas for medical readers."
-  favicon: assets/img/favicon.svg
+  description: "BMJ Statistics Notes: short, readable explanations of statistical concepts."
+  favicon: assets/favicon.svg
+  page-navigation: false
   search:
     location: navbar
     type: overlay
   navbar:
-    title: statsplaining
+    background: light
     pinned: true
     left:
       - text: "Notes"
         href: notes.qmd
-      - text: "Current authors"
-        href: current-authors.qmd
-      - text: "Original authors"
-        href: original-authors.qmd
+      - text: "Authors"
+        menu:
+          - text: "Current series"
+            href: authors.qmd
+          - text: "Original series"
+            href: original-authors.qmd
+      - text: "About"
+        href: about.qmd
   page-footer:
     border: false
-    left: "Statistics Notes are published in The BMJ. This site catalogues them and links to the originals."
+    left: "Statistics Notes were first published in The BMJ. This site catalogues them and links to the originals."
+    right: "The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care."
 
 format:
   html:
     theme:
-      light: theme-light.scss
-      dark: theme-dark.scss
+      light: [default, theme-light.scss]
+      dark: [default, theme-dark.scss]
+    css: styles.css
     respect-user-color-scheme: true
-    css:
-      - assets/css/fonts.css
-      - assets/css/site.css
-    include-in-header: _partials/head.html
-    template-partials:
-      - _partials/title-block.html
     toc: false
-    smooth-scroll: false
-    link-external-icon: false
-    link-external-newwindow: false
+    smooth-scroll: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">

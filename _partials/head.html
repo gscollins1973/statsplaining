@@ -1,4 +1,0 @@
-<script>
-/* Type pairing switch: ?type=editorial | technical | warm (remembered in this browser). */
-(function(){var ok=["editorial","technical","warm"],p="editorial";try{var q=new URLSearchParams(location.search).get("type");if(q&&ok.indexOf(q)>-1)localStorage.setItem("sp-pairing",q);var s=localStorage.getItem("sp-pairing");if(s&&ok.indexOf(s)>-1)p=s}catch(e){}document.documentElement.setAttribute("data-pairing",p)})();
-</script>
