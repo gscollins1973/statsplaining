@@ -29,7 +29,7 @@ MB
 
 <p class="role">Professor of Health Statistics, University of York</p>
 
-[Martin Bland](https://en.wikipedia.org/wiki/Martin_Bland) is known for his work on measurement agreement, repeated measures and cluster randomised trials, and for the textbook *An Introduction to Medical Statistics*. With Doug Altman he developed the [Bland-Altman](https://en.wikipedia.org/wiki/Bland%E2%80%93Altman_plot) method for assessing agreement between two methods of measurement. He is an author on 55 of the 68 Statistics Notes.
+[Martin Bland](https://en.wikipedia.org/wiki/Martin_Bland) is known for his work on measurement agreement, repeated measures and cluster randomised trials, and for the textbook [*An Introduction to Medical Statistics*](https://global.oup.com/academic/product/introduction-to-medical-statistics-9780199589920?cc=br&lang=en&). With Doug Altman he developed the [Bland-Altman](https://en.wikipedia.org/wiki/Bland%E2%80%93Altman_plot) method for assessing agreement between two methods of measurement. He is an author on 55 of the 68 Statistics Notes.
 :::
 ::::
 
