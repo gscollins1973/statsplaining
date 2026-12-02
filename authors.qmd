@@ -11,7 +11,7 @@ subtitle: "Leading the Statistics Notes series in 2027"
 
 <p class="role">
 
-Professor of Medical Statistics and 125th Anniversary Chair, University of Birmingham
+Professor of Medical Statistics and [125th Anniversary Chair](https://www.birmingham.ac.uk/research/125th-anniversary-fellows-and-chairs), University of Birmingham
 
 </p>
 
