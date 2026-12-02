@@ -15,7 +15,7 @@ DA
 
 <p class="role">Professor of Statistics in Medicine, University of Oxford (1948 to 2018)</p>
 
-Doug Altman founded the Centre for Statistics in Medicine at Oxford and was a founder of the EQUATOR Network, which promotes transparent reporting of health research. He was a leading voice behind the CONSORT reporting guidelines for randomised trials, and an author on 63 of the 68 Statistics Notes. He died in 2018, and his influence on how medical research is conducted and reported remains very large.
+[Doug Altman](https://en.wikipedia.org/wiki/Doug_Altman) founded the Centre for Statistics in Medicine at Oxford and was a founder of the EQUATOR Network, which promotes transparent reporting of health research. He was a leading voice behind the CONSORT reporting guidelines for randomised trials, and an author on 63 of the 68 Statistics Notes. He died in 2018, and his influence on how medical research is conducted and reported remains [very large](http://doi.org/10.1136/bmj.r2616).
 :::
 ::::
 
@@ -29,7 +29,7 @@ MB
 
 <p class="role">Professor of Health Statistics, University of York</p>
 
-Martin Bland is known for his work on measurement agreement, repeated measures and cluster randomised trials, and for the textbook *An Introduction to Medical Statistics*. With Doug Altman he developed the Bland-Altman method for assessing agreement between two methods of measurement. He is an author on 55 of the 68 Statistics Notes.
+[Martin Bland](https://en.wikipedia.org/wiki/Martin_Bland) is known for his work on measurement agreement, repeated measures and cluster randomised trials, and for the textbook *An Introduction to Medical Statistics*. With Doug Altman he developed the Bland-Altman method for assessing agreement between two methods of measurement. He is an author on 55 of the 68 Statistics Notes.
 :::
 ::::
 
