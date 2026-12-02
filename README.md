@@ -1,6 +1,7 @@
 # statsplaining
+# Site created and maintained by Gary Collins
 
-A Quarto website (no Python, R or Node needed) cataloguing the BMJ Statistics Notes.
+A Quarto website (no Python, R or Node needed) cataloguing the BMJ Statistics Notes (being restarted in 2027 by Gary Collins and Richard Riley).
 
 Render: `quarto render` (output in `docs/`). Preview: `quarto preview`.
 
