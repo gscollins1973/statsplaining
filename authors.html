@@ -345,7 +345,37 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="gary-collins" class="profile">
+<style>
+  html { scroll-behavior: smooth; }
+  h2 { scroll-margin-top: 1.5rem; }
+
+  .author-nav {
+    position: fixed;
+    top: 7rem;
+    right: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-left: 2px solid #ccc;
+    font-size: 0.9rem;
+    z-index: 10;
+  }
+  .author-nav strong { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .author-nav a { text-decoration: none; }
+
+  /* On narrow screens, show it inline instead of fixed */
+  @media (max-width: 991px) {
+    .author-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 1rem; border-left: none; padding: 0 0 1rem 0; }
+  }
+</style>
+
+<nav class="author-nav" aria-label="Authors">
+  <strong>Authors</strong>
+  <a href="#gary-collins">Gary Collins</a>
+  <a href="#richard-riley">Richard Riley</a>
+</nav>
+<div class="profile">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="assets/gary-collins.jpg" class="img-fluid figure-img" alt="Portrait of Professor Gary Collins"></p>
@@ -365,7 +395,7 @@ Find him on <a href="https://www.linkedin.com/in/gary-collins-4101a443/">LinkedI
 <a href="https://equator-network.org">EQUATOR Network</a></p>
 </section>
 </div>
-<div id="richard-riley" class="profile">
+<div class="profile">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="assets/richard-riley.jpg" class="img-fluid figure-img" alt="Portrait of Professor Richard Riley"></p>
