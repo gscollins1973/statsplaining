@@ -65,17 +65,17 @@ notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a>
 [Randomised trials](notes.html#category=Randomised%20trials) [Cluster
 trials](notes.html#category=Cluster%20trials) [Diagnostic
 tests](notes.html#category=Diagnostic%20tests) [Survival
-analysis](notes.html#category=Survival%20analysis)
-[Measurement](notes.html#category=Measurement) [Correlation and
+analysis](notes.html#category=Survival%20analysis) [Uncertainty and
+confidence
+intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
+[Missing data](notes.html#category=Missing%20data) [Correlation and
 regression](notes.html#category=Correlation%20and%20regression) [Hypothesis
 tests and P
-values](notes.html#category=Hypothesis%20tests%20and%20P%20values)
-[Uncertainty and confidence
-intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
-[Missing data](notes.html#category=Missing%20data) [Effect
+values](notes.html#category=Hypothesis%20tests%20and%20P%20values) [Effect
 measures](notes.html#category=Effect%20measures) [Interaction and
 heterogeneity](notes.html#category=Interaction%20and%20heterogeneity)
 [Transformations](notes.html#category=Transformations)
+[Measurement](notes.html#category=Measurement)
 :::
 
 ::::: {.nihr .with-faces}
