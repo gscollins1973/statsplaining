@@ -18,23 +18,37 @@ listing:
   max-description-length: 0
 ---
 
-:::: {.hero}
-::: {.hero-text}
-# statsplaining: statistical ideas, explained clearly {.unnumbered}
+:::::: hero
+:::: hero-text
+# Statistical ideas, explained clearly {.unnumbered}
 
-<p class="lede">The home of the BMJ Statistics Notes.</p>
+<p class="lede">
 
-<p class="support">Announced in the BMJ(INSERT LINK), the series is being restarted in 2027, led by Professors [Gary Collins](authors.qmd#gary-collins) and [Richard Riley](authors.qmd#richard-riley). Alongside the new notes you can browse and search all 68 from the original series by Doug Altman and Martin Bland.</p>
+The home of the BMJ Statistics Notes.
 
-<div class="btn-row"><a class="btn-sp primary" href="notes.html">Browse the notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a></div>
+</p>
+
+<p class="support">
+
+Announced in the BMJ(INSERT LINK), the series is being restarted in 2027,
+led by Professors [Gary Collins](authors.qmd#gary-collins) and [Richard
+Riley](authors.qmd#richard-riley). Alongside the new notes you can browse
+and search all 68 from the original series by Doug Altman and Martin Bland.
+
+</p>
+
+::: btn-row
+<a class="btn-sp primary" href="notes.html">Browse the
+notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a>
 :::
+::::
 
-::: {.hero-figure}
+::: hero-figure
 ```{=html}
 {{< include _forest.html >}}
 ```
 :::
-::::
+::::::
 
 ## Latest notes
 
@@ -45,30 +59,36 @@ listing:
 
 ## Browse by topic
 
-::: {.chips}
-[Randomised trials](notes.html#category=Randomised%20trials)
-[Cluster trials](notes.html#category=Cluster%20trials)
-[Diagnostic tests](notes.html#category=Diagnostic%20tests)
-[Survival analysis](notes.html#category=Survival%20analysis)
-[Measurement](notes.html#category=Measurement)
-[Correlation and regression](notes.html#category=Correlation%20and%20regression)
-[Hypothesis tests and P values](notes.html#category=Hypothesis%20tests%20and%20P%20values)
-[Uncertainty and confidence intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
-[Missing data](notes.html#category=Missing%20data)
-[Effect measures](notes.html#category=Effect%20measures)
-[Interaction and heterogeneity](notes.html#category=Interaction%20and%20heterogeneity)
+::: chips
+[Randomised trials](notes.html#category=Randomised%20trials) [Cluster
+trials](notes.html#category=Cluster%20trials) [Diagnostic
+tests](notes.html#category=Diagnostic%20tests) [Survival
+analysis](notes.html#category=Survival%20analysis)
+[Measurement](notes.html#category=Measurement) [Correlation and
+regression](notes.html#category=Correlation%20and%20regression) [Hypothesis
+tests and P
+values](notes.html#category=Hypothesis%20tests%20and%20P%20values)
+[Uncertainty and confidence
+intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
+[Missing data](notes.html#category=Missing%20data) [Effect
+measures](notes.html#category=Effect%20measures) [Interaction and
+heterogeneity](notes.html#category=Interaction%20and%20heterogeneity)
 [Transformations](notes.html#category=Transformations)
 :::
 
-:::: {.nihr .with-faces}
-::: {.faces}
-[![Professor Gary Collins](assets/gary-collins.jpg)](authors.qmd#gary-collins)
-[![Professor Richard Riley](assets/richard-riley.jpg)](authors.qmd#richard-riley)
+::::: {.nihr .with-faces}
+::: faces
+[![Professor Gary
+Collins](assets/gary-collins.jpg)](authors.qmd#gary-collins) [![Professor
+Richard Riley](assets/richard-riley.jpg)](authors.qmd#richard-riley)
 :::
 
-::: {.nihr-text}
-[**Gary Collins**](/authors.html#gary-collins) and [**Richard Riley**](/authors.html#richard-riley) are **NIHR Senior Investigators** and lead the series from 2027. This website is funded by their NIHR Senior Investigator award.\
+::: nihr-text
+[**Gary Collins**](/authors.html#gary-collins) and [**Richard
+Riley**](/authors.html#richard-riley) are **NIHR Senior Investigators** and
+lead the series from 2027. This website is funded by their NIHR Senior
+Investigator award.\
 
 [About the authors](authors.qmd)
 :::
-::::
+:::::
