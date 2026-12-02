@@ -24,7 +24,7 @@ listing:
 
 <p class="lede">
 
-The home of the BMJ Statistics Notes.
+### The home of the BMJ Statistics Notes
 
 </p>
 
