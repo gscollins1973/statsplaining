@@ -33,6 +33,6 @@ Martin Bland is known for his work on measurement agreement, repeated measures a
 :::
 ::::
 
-Other contributors to the original series include John Matthews (3), Sally Kerry (5), Simon Day (1), Kenneth Schulz (1), Andrew Vickers (2), Jonathan Deeks (1), Mohammad Mansournia (2) and Tim Cole (2).
+Other guest contributors to the original series include John Matthews (3), Sally Kerry (5), Simon Day (1), Kenneth Schulz (1), Andrew Vickers (2), Jonathan Deeks (1), Mohammad Mansournia (2) and Tim Cole (2).
 
 [Browse all of the original notes](notes.qmd)
