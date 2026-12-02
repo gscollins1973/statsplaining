@@ -1,67 +1,58 @@
 # statsplaining
 
-A Quarto website cataloguing the BMJ Statistics Notes (68 archive notes, 1994 to 2018) and hosting new notes from Gary Collins and Richard Riley.
-
-## Run it
+A Quarto website that catalogues the BMJ Statistics Notes. It needs **only Quarto** (version 1.5 or later). There is no Python, R, Node or JavaScript build step, and fonts are self-hosted.
 
 ```bash
-pip install pyyaml        # used by the pre-render script
-quarto preview            # live preview
-quarto render             # builds _site/
+quarto preview     # live preview while you edit
+quarto render      # builds the site into _site/
 ```
 
-Needs [Quarto](https://quarto.org) 1.4 or later and Python 3.
+## What is where
 
-## Structure
-
-| Path | What it is |
+| Path | Purpose |
 |---|---|
-| `index.qmd`, `notes.qmd`, `about.qmd` | Home, catalogue (sortable, filterable table), About |
-| `authors/current.qmd`, `authors/previous.qmd` | Collins and Riley; Altman and Bland (plus other contributors) |
-| `notes/NNN-slug.qmd` | One page per note. **This folder is the catalogue.** |
-| `notes/_template.qmd` | Front-matter template for a new note |
-| `assets/` | Theme (`light.scss`, `dark.scss`, `site.scss`), logo, note header template |
-| `_generated/` | Chart, topic list and "new notes" blocks. Rebuilt automatically; commit them |
-| `scripts/` | Importer, new-note scaffold, DOI checker, pre-render step |
-| `data/bmj_statistics_notes.csv` | The original dataset |
+| `index.qmd` | Home page: headline, animated forest plot, new-series statement, topics, latest notes |
+| `notes.qmd` | The catalogue: search, sort, topic filter |
+| `notes/note-001.qmd` … | One page per note. 68 original notes are included |
+| `current-authors.qmd`, `original-authors.qmd` | Author pages |
+| `_templates/note.qmd` | Template for a new note (not rendered) |
+| `new-note.sh` | Creates the next numbered note |
+| `theme-light.scss`, `theme-dark.scss` | Colour tokens. Dark mode toggle is automatic |
+| `assets/css/site.css`, `assets/css/fonts.css` | Layout and type. See `TYPOGRAPHY.md` |
+| `assets/js/forest.js` | The forest plot (simulated data, pooled result computed in the script) |
+| `_partials/title-block.html` | Layout of the top of each note page |
 
 ## Adding a new note
 
 ```bash
-python scripts/new_note.py "Title of the note" --authors collins riley \
-    --topics "Uncertainty and inference" --date 2027-01-15
+./new-note.sh "Title of the note" "Collins GS, Riley RD" "Missing data, Study design"
 ```
 
-This creates `notes/069-title-of-the-note.qmd` with the next number. Write the note in the body (Markdown, maths, figures, R or Python chunks all work), then `quarto preview`.
+This creates the next `notes/note-0NN.qmd` with the right number and year. Write the note below the front matter in Markdown (LaTeX maths works with `$...$`). It appears in the catalogue, in the "Latest" list on the home page and in site search automatically. Without the script, copy `_templates/note.qmd` into `notes/`.
 
-Or copy `notes/_template.qmd` by hand. Required front matter: `title`, `number`, `author`, `date`, `categories`, and `new-series: true`. When the note is published at the BMJ, add `doi` and `reference` and the "Read this note at the BMJ" button and citation appear.
+Front matter fields:
 
-Saving the file is enough: the catalogue, home page "Latest notes", topic counts, search index and the notes-per-year chart (new notes appear in amber) all update on the next render. A new topic appears as soon as one note uses it.
+| Field | Meaning |
+|---|---|
+| `title`, `by`, `year` | Shown in the catalogue and on the note page |
+| `no` | Series number. Must be unique; the script picks the next one |
+| `categories` | Topics. Use existing names so filters stay tidy |
+| `volume`, `page`, `doi` | Optional. When set, the page shows the BMJ citation and a "Read this note in The BMJ" button |
+| `description` | Optional one- or two-sentence summary shown under the title |
+| `series` | `original` or `restarted` (kept for future filtering) |
 
-## Editing existing content
+If you add a new topic, also add it to the "Browse by topic" list in `index.qmd` (that list is written by hand so it can be styled).
 
-* A note's metadata: edit its front matter in `notes/`.
-* Author biographies: `authors/current.qmd` and `authors/previous.qmd`.
-* Relaunch year shown on the chart: `RELAUNCH_YEAR` in `scripts/build_site_data.py`.
-* Colours and type: `assets/light.scss`, `assets/dark.scss`, `assets/site.scss`.
+## Publishing
 
-## Check the DOIs
+`.github/workflows/publish.yml` publishes to GitHub Pages on every push to `main`. Create the repository, push, then in Settings > Pages choose the `gh-pages` branch. Any static host works with the contents of `_site/`.
 
-The DOIs in the CSV came from three sources, recorded as `doi-status` in each note: `verified` (1 note), `pattern` or `article-id` (built from BMJ URL or article ID conventions) and `to-verify` (recalled; notes 1 and 53). Run once with internet access:
+## Things to check before launch
 
-```bash
-python scripts/check_dois.py
-```
-
-It compares each DOI's Crossref title with the note title and lists problems. The build also prints which notes are still `to-verify`.
-
-## Publish
-
-* **GitHub Pages:** push to `main`; `.github/workflows/publish.yml` builds and publishes to the `gh-pages` branch (enable Pages from that branch in repo settings).
-* **Anywhere else (Netlify, Cloudflare Pages, your own server):** run `quarto render` and upload `_site/`.
-
-Set `site-url` in `_quarto.yml` first.
-
-## Rights
-
-Archive pages carry citation details and a DOI link only; the BMJ articles are not reproduced. Check the BMJ's reuse terms and the authors' agreement before hosting any article text, and decide a licence for new notes written for this site.
+1. **DOIs.** They come from your CSV. Notes 1 and 53 were marked "recalled" there, and their pages show a "not confirmed" message until you remove `doi-verify: true` from their front matter. The 50 marked "URL pattern" and 15 marked "article ID" are worth a spot check.
+2. **Topics.** I assigned each note one or more topics from its title. Please have the editors review them in the `categories` field of each note.
+3. **Permissions.** The site lists titles, authors and citations and links to the BMJ. Nothing from the notes' text is reproduced. Confirm with the BMJ whether you need a statement about the use of the series name or branding.
+4. **NIHR wording and logos.** The front page uses the standard disclaimer for NIHR-supported work and the name "NIHR Birmingham Biomedical Research Centre". Add logos only with the centre's brand guidance.
+5. **Forest plot.** It uses simulated data and says so in its caption. Replace the `data` array in `assets/js/forest.js` if you want a real meta-analysis.
+6. **Dark mode.** The toggle follows the device setting by default and remembers a manual choice.
+7. **Biographies** were checked against university and NIHR pages in December 2026. Original authors have no photographs; add them to `assets/img/` and replace the initials block in `original-authors.qmd`.

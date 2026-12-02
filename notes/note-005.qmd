@@ -1,0 +1,11 @@
+---
+title: "Diagnostic tests 3: receiver operating characteristic plots"
+no: 5
+by: "Altman DG, Bland JM"
+year: 1994
+volume: "309"
+page: "188"
+doi: "10.1136/bmj.309.6948.188"
+series: original
+categories: ["Diagnostic tests"]
+---

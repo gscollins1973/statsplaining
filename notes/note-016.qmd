@@ -1,0 +1,11 @@
+---
+title: "Logarithms"
+no: 16
+by: "Bland JM, Altman DG"
+year: 1996
+volume: "312"
+page: "700"
+doi: "10.1136/bmj.312.7032.700"
+series: original
+categories: ["Transformations and logarithms"]
+---

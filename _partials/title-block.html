@@ -1,0 +1,39 @@
+$if(no)$
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="note-head">
+    <span class="note-no" role="img" aria-label="Statistics Note $no$">$no$</span>
+    <h1 class="title">$title$</h1>
+    <p class="note-cite"><span class="by">$by$.</span> $if(volume)$<span class="ref">BMJ $year$;$volume$:$page$</span>$else$<span class="ref">$year$</span>$endif$</p>
+$if(description)$
+    <p class="lede">$description$</p>
+$endif$
+$if(doi)$
+    <div class="note-actions">
+      <a class="btn-sp" href="https://doi.org/$doi$">Read this note in The BMJ</a>
+      <span class="ref">doi:$doi$</span>
+    </div>
+$endif$
+$if(doi-verify)$
+    <p class="note-flag">This DOI has not been confirmed yet. If the link does not open the right note, search the title on bmj.com.</p>
+$endif$
+$if(categories)$
+    <div class="note-topics">
+$for(categories)$
+      <a href="../notes.html#category=$categories$">$categories$</a>
+$endfor$
+    </div>
+$endif$
+  </div>
+</header>
+$else$
+$if(title)$
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="quarto-title">
+    <h1 class="title">$title$</h1>
+  </div>
+$if(subtitle)$
+  <p class="subtitle lead">$subtitle$</p>
+$endif$
+</header>
+$endif$
+$endif$

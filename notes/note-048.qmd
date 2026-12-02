@@ -1,0 +1,11 @@
+---
+title: "The logrank test"
+no: 48
+by: "Bland JM, Altman DG"
+year: 2004
+volume: "328"
+page: "1073"
+doi: "10.1136/bmj.328.7447.1073"
+series: original
+categories: ["Survival analysis"]
+---

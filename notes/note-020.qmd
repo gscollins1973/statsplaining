@@ -1,0 +1,11 @@
+---
+title: "Comparing several groups using analysis of variance"
+no: 20
+by: "Altman DG, Bland JM"
+year: 1996
+volume: "312"
+page: "1472"
+doi: "10.1136/bmj.312.7044.1472"
+series: original
+categories: ["Comparing groups"]
+---

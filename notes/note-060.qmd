@@ -1,0 +1,11 @@
+---
+title: "Brackets (parentheses) in formulas"
+no: 60
+by: "Altman DG, Bland JM"
+year: 2011
+volume: "343"
+page: "d570"
+doi: "10.1136/bmj.d570"
+series: original
+categories: ["Statistical concepts"]
+---

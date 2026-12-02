@@ -1,0 +1,11 @@
+---
+title: "Generalisation and extrapolation"
+no: 35
+by: "Altman DG, Bland JM"
+year: 1998
+volume: "317"
+page: "409"
+doi: "10.1136/bmj.317.7155.409"
+series: original
+categories: ["Study design"]
+---

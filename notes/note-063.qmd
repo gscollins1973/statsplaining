@@ -1,0 +1,11 @@
+---
+title: "Uncertainty beyond sampling error"
+no: 63
+by: "Altman DG, Bland JM"
+year: 2014
+volume: "349"
+page: "g7065"
+doi: "10.1136/bmj.g7065"
+series: original
+categories: ["Confidence intervals and uncertainty"]
+---

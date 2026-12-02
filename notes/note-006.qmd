@@ -1,0 +1,11 @@
+---
+title: "One- and two-sided tests of significance"
+no: 6
+by: "Bland JM, Altman DG"
+year: 1994
+volume: "309"
+page: "248"
+doi: "10.1136/bmj.309.6949.248"
+series: original
+categories: ["Significance tests and P values"]
+---

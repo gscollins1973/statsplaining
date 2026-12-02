@@ -1,6 +1,0 @@
----
-title: "Page not found"
-toc: false
----
-
-That page does not exist or has moved. Try the [full catalogue of notes](notes.qmd), or use the search box at the top of the page.

@@ -1,0 +1,11 @@
+---
+title: "How to obtain the P value from a confidence interval"
+no: 59
+by: "Altman DG, Bland JM"
+year: 2011
+volume: "343"
+page: "d2304"
+doi: "10.1136/bmj.d2304"
+series: original
+categories: ["Confidence intervals and uncertainty", "Significance tests and P values"]
+---

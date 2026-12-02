@@ -1,0 +1,11 @@
+---
+title: "Interaction 1: Heterogeneity of effects"
+no: 24
+by: "Altman DG, Matthews JNS"
+year: 1996
+volume: "313"
+page: "486"
+doi: "10.1136/bmj.313.7055.486"
+series: original
+categories: ["Subgroups and interaction"]
+---

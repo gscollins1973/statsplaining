@@ -1,23 +1,25 @@
 ---
-title: "All Statistics Notes"
-description: "Every note in the series, newest first. Search by title or author, sort any column, or filter by topic."
+title: "Notes"
 page-layout: full
-toc: false
+html-math-method: plain
 listing:
+  id: catalogue
   contents: notes
   type: table
-  sort: ["number desc"]
-  fields: [number, title, author, date, categories]
-  field-display-names:
-    number: "No."
-    date: "Year"
-    categories: "Topics"
-  field-links: [title]
-  date-format: YYYY
-  sort-ui: [number, title, author, date]
-  filter-ui: [title, author, categories]
+  sort: "no desc"
+  page-size: 100
   categories: true
-  page-size: 25
-  table-striped: false
-  table-hover: false
+  fields: [no, title, by, year, categories]
+  field-display-names:
+    no: "No."
+    by: "Authors"
+    year: "Year"
+    categories: "Topics"
+  sort-ui: [no, title, by, year]
+  filter-ui: [title, by, year, categories]
 ---
+
+Search by title, author, year or topic. Choose a category to narrow the list, or use Order By to sort. Each title opens a page for that note, with a link to the original in The BMJ.
+
+::: {#catalogue}
+:::

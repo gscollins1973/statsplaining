@@ -1,0 +1,11 @@
+---
+title: "Cronbach's alpha"
+no: 28
+by: "Bland JM, Altman DG"
+year: 1997
+volume: "314"
+page: "572"
+doi: "10.1136/bmj.314.7080.572"
+series: original
+categories: ["Measurement and scales"]
+---

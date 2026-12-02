@@ -1,0 +1,11 @@
+---
+title: "Interaction 2: compare effect sizes not P values"
+no: 25
+by: "Matthews JNS, Altman DG"
+year: 1996
+volume: "313"
+page: "808"
+doi: "10.1136/bmj.313.7060.808"
+series: original
+categories: ["Subgroups and interaction"]
+---

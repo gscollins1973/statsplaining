@@ -1,0 +1,11 @@
+---
+title: "Inverse probability weighting"
+no: 65
+by: "Mansournia MA, Altman DG"
+year: 2016
+volume: "352"
+page: "i189"
+doi: "10.1136/bmj.i189"
+series: original
+categories: ["Missing data", "Study design"]
+---

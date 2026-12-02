@@ -1,0 +1,11 @@
+---
+title: "Measurement error proportional to the mean"
+no: 23
+by: "Bland JM, Altman DG"
+year: 1996
+volume: "313"
+page: "106"
+doi: "10.1136/bmj.313.7049.106"
+series: original
+categories: ["Measurement and scales"]
+---

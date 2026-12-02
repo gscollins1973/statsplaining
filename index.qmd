@@ -1,72 +1,98 @@
 ---
 pagetitle: "statsplaining: the BMJ Statistics Notes"
 page-layout: custom
-toc: false
+html-math-method: plain
 listing:
   id: latest
   contents: notes
-  type: grid
-  grid-columns: 3
-  sort: ["date desc", "number desc"]
+  type: table
   max-items: 6
-  fields: [title, author, date, description]
-  date-format: YYYY
+  page-size: 100
+  sort-ui: false
+  filter-ui: false
+  sort: "no desc"
+  fields: [no, title, by, year]
+  field-display-names:
+    no: "No."
+    by: "Authors"
+    year: "Year"
 ---
 
-::: {.hero}
-::: {.wrap}
-::: {.hero-grid}
+```{=html}
+<div class="wrap">
+  <section class="hero" aria-labelledby="home-title">
+    <div>
+      <h1 id="home-title">Statistical ideas, explained for people who read medical papers.</h1>
+      <p class="lede">The Statistics Notes are short articles first published in The BMJ. This site catalogues every note so you can find it, search it and cite it. The series is being restarted, and new notes will be added here.</p>
+      <div class="actions">
+        <a class="btn-sp" href="notes.html">Browse the catalogue</a>
+        <a class="btn-sp quiet" href="#new-series">About the new series</a>
+      </div>
+    </div>
 
-::: {.hero-copy}
-# Short notes that explain statistics
+    <figure class="forest" id="forest">
+      <div class="plot" aria-live="off"></div>
+      <figcaption class="cap">
+        <span class="summary"></span>
+        <button type="button" class="replay">Replay</button>
+      </figcaption>
+    </figure>
+  </section>
+</div>
 
-Since 1994 the BMJ Statistics Notes have explained one statistical idea at a time, in a page or two, for people who do and read research. statsplaining is the home of the series: every note catalogued in one place, and every new note from Gary Collins and Richard Riley added as it appears.
+<div class="wrap">
+  <section class="band series" id="new-series" aria-labelledby="series-title">
+    <div class="portraits">
+      <figure>
+        <img src="assets/img/gary-collins.jpg" width="320" height="320" alt="Portrait of Gary Collins" loading="lazy">
+        <figcaption>Gary Collins<span>University of Birmingham</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/richard-riley.jpg" width="230" height="230" alt="Portrait of Richard Riley" loading="lazy">
+        <figcaption>Richard Riley<span>University of Birmingham</span></figcaption>
+      </figure>
+    </div>
+    <div>
+      <h2 id="series-title">A restarted series, led by Gary Collins and Richard Riley</h2>
+      <p>The last of the original notes appeared in 2018. The series is now being restarted under Professors Gary Collins and Richard Riley, who will commission and write new notes on the statistical ideas medical readers meet most often.</p>
+      <p>Both are NIHR Senior Investigators, and both are supported by the NIHR Birmingham Biomedical Research Centre.</p>
+      <p><a href="current-authors.html">About Collins and Riley</a>. The original notes were written by <a href="original-authors.html">Douglas Altman and Martin Bland</a>.</p>
+      <p class="fine">The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care.</p>
+    </div>
+  </section>
 
-::: {.cta-row}
-[Browse the notes](notes.qmd){.btn-solid}
-[Meet the authors](authors/current.qmd){.btn-line}
-:::
-:::
+  <section class="band" aria-labelledby="topics-title">
+    <h2 id="topics-title">Browse by topic</h2>
+    <ul class="topics">
+      <li><a href="notes.html#category=Correlation and regression">Correlation and regression</a></li>
+      <li><a href="notes.html#category=Diagnostic tests">Diagnostic tests</a></li>
+      <li><a href="notes.html#category=Significance tests and P values">Significance tests and P values</a></li>
+      <li><a href="notes.html#category=Confidence intervals and uncertainty">Confidence intervals and uncertainty</a></li>
+      <li><a href="notes.html#category=Describing data">Describing data</a></li>
+      <li><a href="notes.html#category=Transformations and logarithms">Transformations and logarithms</a></li>
+      <li><a href="notes.html#category=Measurement and scales">Measurement and scales</a></li>
+      <li><a href="notes.html#category=Randomised trials">Randomised trials</a></li>
+      <li><a href="notes.html#category=Cluster trials">Cluster trials</a></li>
+      <li><a href="notes.html#category=Survival analysis">Survival analysis</a></li>
+      <li><a href="notes.html#category=Subgroups and interaction">Subgroups and interaction</a></li>
+      <li><a href="notes.html#category=Comparing groups">Comparing groups</a></li>
+      <li><a href="notes.html#category=Effect measures">Effect measures</a></li>
+      <li><a href="notes.html#category=Missing data">Missing data</a></li>
+      <li><a href="notes.html#category=Study design">Study design</a></li>
+      <li><a href="notes.html#category=Statistical concepts">Statistical concepts</a></li>
+    </ul>
+  </section>
 
-::: {.hero-chart}
-{{< include _generated/chart.md >}}
-:::
-
-:::
-:::
-:::
-
-::: {.section}
-::: {.wrap}
-
-## Latest notes
+  <section class="band" aria-labelledby="latest-title">
+    <h2 id="latest-title">Latest in the catalogue</h2>
+```
 
 ::: {#latest}
 :::
 
-[See every note in the catalogue](notes.qmd){.section-more}
-
-:::
-:::
-
-::: {.section}
-::: {.wrap}
-
-## Browse by topic
-
-{{< include _generated/topics.md >}}
-
-:::
-:::
-
-::: {.section}
-::: {.wrap}
-
-## The series restarts
-
-After a long pause, the Statistics Notes are starting again. Professors [Gary Collins and Richard Riley](authors/current.qmd) now lead the series and will each write new notes. They follow [Doug Altman and Martin Bland](authors/previous.qmd), who began it in 1994.
-
-{{< include _generated/new-notes.md >}}
-
-:::
-:::
+```{=html}
+    <p style="margin-top:1.25rem"><a href="notes.html">See all notes</a></p>
+  </section>
+</div>
+<script src="assets/js/forest.js"></script>
+```

@@ -1,0 +1,11 @@
+---
+title: "Population attributable fraction"
+no: 68
+by: "Mansournia MA, Altman DG"
+year: 2018
+volume: "360"
+page: "k757"
+doi: "10.1136/bmj.k757"
+series: original
+categories: ["Effect measures"]
+---

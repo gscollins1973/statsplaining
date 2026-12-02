@@ -1,0 +1,11 @@
+---
+title: "Blinding in clinical trials and other studies"
+no: 43
+by: "Day SJ, Altman DG"
+year: 2000
+volume: "321"
+page: "504"
+doi: "10.1136/bmj.321.7259.504"
+series: original
+categories: ["Randomised trials"]
+---

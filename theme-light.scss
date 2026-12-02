@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$body-bg: #F6F8F7;
+$body-color: #13201E;
+$link-color: #0A6B66;
+$link-hover-color: #08504C;
+$border-color: #C5D2CE;
+$navbar-bg: #F6F8F7;
+$navbar-fg: #13201E;
+$navbar-hl: #0A6B66;
+$code-bg: #E8EFEC;
+$code-color: #13201E;
+$input-bg: #FFFFFF;
+$input-border-color: #9DB0AA;
+$table-border-color: #C5D2CE;
+$font-family-sans-serif: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+:root{
+  --paper:#F6F8F7; --surface:#E8EFEC; --ink:#13201E; --muted:#4F6460;
+  --rule:#C5D2CE; --accent:#0A6B66; --accent-ink:#FFFFFF; --mark:#B3195B;
+  --grid:#DCE5E2;
+}

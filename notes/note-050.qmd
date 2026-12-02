@@ -1,0 +1,11 @@
+---
+title: "Treatment allocation by minimisation"
+no: 50
+by: "Altman DG, Bland JM"
+year: 2005
+volume: "330"
+page: "843"
+doi: "10.1136/bmj.330.7495.843"
+series: original
+categories: ["Randomised trials"]
+---

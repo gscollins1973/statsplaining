@@ -1,0 +1,11 @@
+---
+title: "Sample size in cluster randomisation"
+no: 33
+by: "Kerry SM, Bland JM"
+year: 1998
+volume: "316"
+page: "549"
+doi: "10.1136/bmj.316.7130.549"
+series: original
+categories: ["Cluster trials"]
+---

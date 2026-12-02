@@ -1,0 +1,11 @@
+---
+title: "Missing outcomes in randomised trials"
+no: 61
+by: "Vickers AJ, Altman DG"
+year: 2013
+volume: "346"
+page: "f3438"
+doi: "10.1136/bmj.f3438"
+series: original
+categories: ["Missing data", "Randomised trials"]
+---

@@ -1,0 +1,11 @@
+---
+title: "Diagnostic tests 1: sensitivity and specificity"
+no: 3
+by: "Altman DG, Bland JM"
+year: 1994
+volume: "308"
+page: "1552"
+doi: "10.1136/bmj.308.6943.1552"
+series: original
+categories: ["Diagnostic tests"]
+---

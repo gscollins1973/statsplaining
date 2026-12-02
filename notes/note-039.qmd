@@ -1,0 +1,11 @@
+---
+title: "Treatment allocation in controlled trials: why randomise?"
+no: 39
+by: "Altman DG, Bland JM"
+year: 1999
+volume: "318"
+page: "1209"
+doi: "10.1136/bmj.318.7192.1209"
+series: original
+categories: ["Randomised trials"]
+---
