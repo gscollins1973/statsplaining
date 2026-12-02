@@ -5,13 +5,45 @@ toc: true
 toc-location: right
 toc-title: "Authors"
 toc-depth: 2
+smooth-scroll: true
 ---
+```{=html}
+<style>
+  html { scroll-behavior: smooth; }
+  h2 { scroll-margin-top: 1.5rem; }
 
-:::: {#gary-collins .profile}
+  .author-nav {
+    position: fixed;
+    top: 7rem;
+    right: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-left: 2px solid #ccc;
+    font-size: 0.9rem;
+    z-index: 10;
+  }
+  .author-nav strong { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .author-nav a { text-decoration: none; }
+
+  /* On narrow screens, show it inline instead of fixed */
+  @media (max-width: 991px) {
+    .author-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 1rem; border-left: none; padding: 0 0 1rem 0; }
+  }
+</style>
+
+<nav class="author-nav" aria-label="Authors">
+  <strong>Authors</strong>
+  <a href="#gary-collins">Gary Collins</a>
+  <a href="#richard-riley">Richard Riley</a>
+</nav>
+```
+:::: {.profile}
 ![Professor Gary Collins](assets/gary-collins.jpg){fig-alt="Portrait of Professor Gary Collins"}
 
 ::: {}
-## Gary Collins {.unnumbered}
+## Gary Collins {#gary-collins .unnumbered}
 
 <p class="role">
 
@@ -30,11 +62,11 @@ Find him on [LinkedIn](https://www.linkedin.com/in/gary-collins-4101a443/)\
 :::
 ::::
 
-:::: {#richard-riley .profile}
+:::: {.profile}
 ![Professor Richard Riley](assets/richard-riley.jpg){fig-alt="Portrait of Professor Richard Riley"}
 
 ::: {}
-## Richard Riley {.unnumbered}
+## Richard Riley {#richard-riley .unnumbered}
 
 <p class="role">
 
