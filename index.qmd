@@ -30,7 +30,7 @@ The home of the BMJ Statistics Notes.
 
 <p class="support">
 
-Announced in the BMJ (\<INSERT LINK to XMAS paper\>), the series is being
+Announced in the BMJ (\<LINK to XMAS paper\>), the series is being
 restarted in 2027, led by Professors [Gary
 Collins](authors.qmd#gary-collins) and [Richard
 Riley](authors.qmd#richard-riley). Alongside the new notes you can browse
