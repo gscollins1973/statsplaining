@@ -20,9 +20,8 @@ listing:
 
 :::: {.hero}
 ::: {.hero-text}
-# statsplaining {.unnumbered}
+# statsplaining: statistical ideas, explained clearly {.unnumbered}
 
-<p class="lede">Statistical ideas, explained clearly</p>
 <p class="lede">The home of the BMJ Statistics Notes series</p>
 
 <p class="support">Announced in the BMJ(INSERT LINK), the series is being restarted in 2027, led by Professors [Gary Collins](authors.qmd#gary-collins) and [Richard Riley](authors.qmd#richard-riley). Alongside the new notes you can browse and search all 68 from the original series by Doug Altman and Martin Bland.</p>
