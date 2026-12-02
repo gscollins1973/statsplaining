@@ -33,6 +33,6 @@ MB
 :::
 ::::
 
-Other guest contributors to the original series include [John Matthews](https://scholar.google.co.uk/citations?user=nkBaSzYAAAAJ&hl=en) (3), [Sally Kerry](https://scholar.google.com/citations?user=aBVxfPkAAAAJ&hl=en) (5), Simon Day (1), [Kenneth Schulz](https://scholar.google.com/citations?user=VzVzBB4AAAAJ&hl=en) (1), Andrew Vickers (2), [Jonathan Deeks](https://scholar.google.com/citations?user=sUk0OFYAAAAJ&hl=en) (1), [Mohammad Mansournia](https://scholar.google.com/citations?user=benYRosAAAAJ&hl=en) (2) and [Tim Cole](https://scholar.google.com/citations?hl=en&user=1P_yQocAAAAJ) (2).
+Other guest contributors to the original series include [John Matthews](https://scholar.google.co.uk/citations?user=nkBaSzYAAAAJ&hl=en) (3), [Sally Kerry](https://scholar.google.com/citations?user=aBVxfPkAAAAJ&hl=en) (5), Simon Day (1), [Kenneth Schulz](https://scholar.google.com/citations?user=VzVzBB4AAAAJ&hl=en) (1), [Andrew Vickers](https://scholar.google.com/citations?user=T4mKBPMAAAAJ&hl=en) (2), [Jonathan Deeks](https://scholar.google.com/citations?user=sUk0OFYAAAAJ&hl=en) (1), [Mohammad Mansournia](https://scholar.google.com/citations?user=benYRosAAAAJ&hl=en) (2) and [Tim Cole](https://scholar.google.com/citations?hl=en&user=1P_yQocAAAAJ) (2).
 
 [Browse all of the original notes](notes.qmd)
