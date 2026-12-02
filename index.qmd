@@ -89,7 +89,7 @@ Richard Riley](assets/richard-riley.jpg)](authors.qmd#richard-riley)
 [**Gary Collins**](/authors.html#gary-collins) and [**Richard
 Riley**](/authors.html#richard-riley) are **NIHR Senior Investigators** and
 lead the series from 2027. This website is funded by their NIHR Senior
-Investigator award.\
+Investigator awards\
 
 [About the authors](authors.qmd)
 :::
