@@ -1,0 +1,34 @@
+---
+pagetitle: "Page not found | statsplaining"
+page-layout: full
+toc: false
+title-block-style: none
+search: false
+---
+
+:::: {.hero}
+::: {.hero-text}
+# 404 {.unnumbered}
+
+<p class="lede">Page not found. This one looks like an outlier.</p>
+
+<p class="support">The page you were looking for may have moved, been renamed, or never existed. Even so, there are 68 notes from the original BMJ Statistics Notes series, plus new ones on the way, waiting for you.</p>
+
+<div class="btn-row"><a class="btn-sp primary" href="/index.html">Back to home</a><a class="btn-sp ghost" href="/notes.html">Browse the notes</a></div>
+:::
+::::
+
+## Try a topic instead
+
+::: {.chips}
+[Randomised trials](/notes.html#category=Randomised%20trials)
+[Diagnostic tests](/notes.html#category=Diagnostic%20tests)
+[Survival analysis](/notes.html#category=Survival%20analysis)
+[Measurement](/notes.html#category=Measurement)
+[Correlation and regression](/notes.html#category=Correlation%20and%20regression)
+[Hypothesis tests and P values](/notes.html#category=Hypothesis%20tests%20and%20P%20values)
+[Uncertainty and confidence intervals](/notes.html#category=Uncertainty%20and%20confidence%20intervals)
+[Missing data](/notes.html#category=Missing%20data)
+:::
+
+[See all notes](/notes.html){.see-all}
