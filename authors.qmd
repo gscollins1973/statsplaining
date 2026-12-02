@@ -1,6 +1,10 @@
 ---
 title: "The current authors"
 subtitle: "Leading the Statistics Notes series in 2027"
+toc: true
+toc-location: right
+toc-title: "Authors"
+toc-depth: 2
 ---
 
 :::: {#gary-collins .profile}

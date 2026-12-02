@@ -14,7 +14,7 @@ website:
     background: light
     pinned: true
     left:
-      - text: "Notes"
+      - text: "Articles"
         href: notes.qmd
       - text: "Authors"
         menu:
