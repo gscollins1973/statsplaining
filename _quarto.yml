@@ -2,9 +2,14 @@ project:
   type: website
   output-dir: docs
 
+lang: en-GB
+
 website:
   title: "statsplaining"
-  description: "BMJ Statistics Notes: short, readable explanations of statistical concepts."
+  site-url: "https://statsplaining.com"
+  description: "The BMJ Statistics Notes: statistical ideas explained clearly."
+  open-graph: true
+  twitter-card: true
   favicon: assets/favicon.svg
   page-navigation: false
   search:
@@ -38,6 +43,7 @@ format:
     respect-user-color-scheme: true
     toc: false
     smooth-scroll: true
+    canonical-url: true
     include-in-header:
       text: |
         <link rel="preconnect" href="https://fonts.googleapis.com">
