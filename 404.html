@@ -472,7 +472,7 @@ The page you were looking for may have moved, been renamed, or never existed. Ev
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/www\.statsplaining\.com");
+        var filterRegex = new RegExp("https:\/\/statsplaining\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
