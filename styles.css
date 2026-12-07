@@ -108,7 +108,7 @@ a.see-all{display:inline-block;margin-top:.5rem;font-family:var(--sp-sans);font-
 .navbar > .navbar-container,
 #quarto-content > main.content {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1360px;
   margin-inline: auto;
   padding-inline: 1.5rem;
 }
