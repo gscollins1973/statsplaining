@@ -13,7 +13,7 @@ website:
   navbar:
     background: light
     pinned: true
-    left:
+    right:
       - text: "Articles"
         href: notes.qmd
       - text: "Authors"
