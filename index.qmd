@@ -67,8 +67,7 @@ tests](notes.html#category=Diagnostic%20tests) [Survival
 analysis](notes.html#category=Survival%20analysis) [Uncertainty and
 confidence
 intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
-[Missing data](notes.html#category=Missing%20data) [Correlation &
-regression](notes.html#category=Correlation%20&%20regression) [Hypothesis
+[Missing data](notes.html#category=Missing%20data) [Correlation and regression](notes.html#category=Correlation%20and%20regression) [Hypothesis
 tests and P
 values](notes.html#category=Hypothesis%20tests%20and%20P%20values) [Effect
 measures](notes.html#category=Effect%20measures) [Interaction and
