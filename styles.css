@@ -103,7 +103,30 @@ a.see-all{display:inline-block;margin-top:.5rem;font-family:var(--sp-sans);font-
 @media(max-width:600px){.nihr.with-faces{grid-template-columns:1fr}}
 
 /* Wide pages: use the space, but cap line width of the grid */
-main.content.column-page{max-width:1200px;width:100%;margin-inline:auto;padding-inline:1.5rem}
+/* main.content.column-page{max-width:1200px;width:100%;margin-inline:auto;padding-inline:1.5rem} */
+/* Header and wide pages share the same width and side padding */
+.navbar > .navbar-container,
+#quarto-content > main.content.column-page {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* Centre the content on the window, as the header is */
+#quarto-content > main.content.column-page {
+  grid-column: screen-start / screen-end;
+}
+
+/* Remove extra space at the outer edges of the header */
+.navbar .navbar-brand {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.navbar #quarto-search {
+  margin-right: 0;
+}
 .nihr.with-faces .faces,.nihr.with-faces .faces>p{display:flex;flex-direction:row;flex-wrap:nowrap;gap:.9rem;margin:0}
 .nihr.with-faces .faces>p{align-items:flex-start}
 .nihr.with-faces .faces a{display:block;flex:0 0 auto}
