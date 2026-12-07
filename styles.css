@@ -106,7 +106,7 @@ a.see-all{display:inline-block;margin-top:.5rem;font-family:var(--sp-sans);font-
 /* main.content.column-page{max-width:1200px;width:100%;margin-inline:auto;padding-inline:1.5rem} */
 /* Header and wide pages share the same width and side padding */
 .navbar > .navbar-container,
-#quarto-content > main.content.column-page {
+#quarto-content > main.content {
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
@@ -114,7 +114,7 @@ a.see-all{display:inline-block;margin-top:.5rem;font-family:var(--sp-sans);font-
 }
 
 /* Centre the content on the window, as the header is */
-#quarto-content > main.content.column-page {
+#quarto-content > main.content {
   grid-column: screen-start / screen-end;
 }
 
