@@ -93,3 +93,19 @@ Investigator awards\
 [About the authors](authors.qmd)
 :::
 :::::
+
+```{=html}
+<script>
+window.addEventListener("click", function (event) {
+  const label = event.target.closest(".listing-category");
+  if (!label) return;
+
+  // Stop the card's DOI link and Quarto's in-page filter
+  event.preventDefault();
+  event.stopImmediatePropagation();
+
+  window.location.href =
+    "notes.html#category=" + encodeURIComponent(label.textContent.trim());
+}, true);
+</script>
+```

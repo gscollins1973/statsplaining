@@ -355,21 +355,25 @@ ul.task-list li input[type="checkbox"] {
 
 
 <style>
-  html { scroll-behavior: smooth; }
-  h2 { scroll-margin-top: 1.5rem; }
-
+  h2 { scroll-margin-top: 5rem; }
   .author-nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
+    flex-direction: column;
+    gap: 0.4rem;
     font-size: 0.9rem;
   }
-  .author-nav strong { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
-  .author-nav a { text-decoration: none; }
-
-  /* On narrow screens, show it inline instead of fixed */
-  @media (max-width: 991px) {
-    .author-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 1rem; border-left: none; padding: 0 0 1rem 0; }
+  @media (min-width: 992px) {
+    body #quarto-content > main.content {
+      padding-right: 220px !important;
+    }
+    .author-nav {
+      position: fixed;
+      top: 7rem;
+      right: max(1.5rem, calc((100% - 1360px) / 2 + 1.5rem));
+      width: 170px;
+      padding-left: 1rem;
+      border-left: 2px solid var(--sp-line);
+    }
   }
 </style>
 
