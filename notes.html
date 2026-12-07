@@ -398,6 +398,33 @@ window.Quarto = {
 </header>
 
 
+<style>
+@media (min-width: 992px) {
+  body #quarto-content {
+    display: flex !important;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  body #quarto-content > main.content {
+    order: 1;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto !important;
+    max-width: none !important;
+    padding-inline: 0 !important;
+  }
+  body #quarto-content > #quarto-margin-sidebar {
+    order: 2;
+    flex: 0 0 220px;
+    position: static !important;
+    width: 220px !important;
+  }
+}
+</style>
 <p>Titles link to the original article via its DOI.</p>
 <div id="listing-notes-table" class="quarto-listing quarto-listing-container-table">
 <div class="listing-actions-group">
