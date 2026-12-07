@@ -28,9 +28,9 @@ listing:
   body #quarto-content {
     display: flex !important;
     align-items: flex-start;
-    gap: 2rem;
+    gap: 1.25rem;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1360px;
     margin-inline: auto;
     padding-inline: 1.5rem;
   }
@@ -44,9 +44,9 @@ listing:
   }
   body #quarto-content > #quarto-margin-sidebar {
     order: 2;
-    flex: 0 0 220px;
+    flex: 0 0 180px;
     position: static !important;
-    width: 220px !important;
+    width: 180px !important;
   }
 }
 </style>
