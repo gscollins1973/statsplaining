@@ -130,3 +130,8 @@ a.see-all{display:inline-block;margin-top:.5rem;font-family:var(--sp-sans);font-
 .nihr.with-faces .faces,.nihr.with-faces .faces>p{display:flex;flex-direction:row;flex-wrap:nowrap;gap:.9rem;margin:0}
 .nihr.with-faces .faces>p{align-items:flex-start}
 .nihr.with-faces .faces a{display:block;flex:0 0 auto}
+
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
