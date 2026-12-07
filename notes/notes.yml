@@ -6,14 +6,14 @@
   no: 1
   citation: "BMJ 1994;308:896"
   path: "https://doi.org/10.1136/bmj.308.6932.896"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Regression towards the mean"
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 2
   citation: "BMJ 1994;308:1499"
   path: "https://doi.org/10.1136/bmj.308.6942.1499"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Diagnostic tests 1: sensitivity and specificity"
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
@@ -48,7 +48,7 @@
   no: 7
   citation: "BMJ 1994;309:780"
   path: "https://doi.org/10.1136/bmj.309.6957.780"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Quartiles, quintiles, centiles, and other quantiles"
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
@@ -76,14 +76,14 @@
   no: 11
   citation: "BMJ 1995;310:446"
   path: "https://doi.org/10.1136/bmj.310.6977.446"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Calculating correlation coefficients with repeated observations: Part 2, correlation between subjects"
   author: "Bland JM, Altman DG"
   date: "1995-01-01"
   no: 12
   citation: "BMJ 1995;310:633"
   path: "https://doi.org/10.1136/bmj.310.6980.633"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Absence of evidence is not evidence of absence"
   author: "Altman DG, Bland JM"
   date: "1995-01-01"
@@ -153,7 +153,7 @@
   no: 22
   citation: "BMJ 1996;313:41"
   path: "https://doi.org/10.1136/bmj.313.7048.41"
-  categories: ["Measurement", "Correlation and regression"]
+  categories: ["Measurement", "Correlation & regression"]
 - title: "Measurement error proportional to the mean"
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
@@ -391,7 +391,7 @@
   no: 56
   citation: "BMJ 2011;342:d556"
   path: "https://doi.org/10.1136/bmj.d556"
-  categories: ["Correlation and regression"]
+  categories: ["Correlation & regression"]
 - title: "Comparisons within randomised groups can be very misleading"
   author: "Bland JM, Altman DG"
   date: "2011-01-01"
