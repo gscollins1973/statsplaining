@@ -135,18 +135,3 @@ html {
   overflow-y: scroll;
   scrollbar-gutter: stable;
 }
-
-/* Articles page: table and topic list share the 1200px width */
-/* Articles page: keep a separate column for categories */
-@media (min-width: 992px) {
-  body:has(#notes-table) main.content {
-    padding-right: calc(220px + 3rem) !important;
-  }
-
-  body:has(#notes-table) #quarto-margin-sidebar {
-    position: absolute !important;
-    top: 5rem;
-    right: max(1.5rem, calc((100% - 1200px) / 2 + 1.5rem));
-    width: 220px !important;
-  }
-}
