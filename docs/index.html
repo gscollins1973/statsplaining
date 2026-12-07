@@ -120,6 +120,16 @@ ul.task-list li input[type="checkbox"] {
   body #quarto-content > main.content {
     grid-column: screen-start / screen-end !important;
   }
+            body .nav-footer {
+    padding-inline: max(1.5rem, calc((100% - 1360px) / 2 + 1.5rem)) !important;
+  }
+  body .nav-footer-left,
+  body .nav-footer-right {
+    margin: 0 !important;
+    padding-inline: 0 !important;
+  }
+  body .nav-footer-left { text-align: left !important; }
+  body .nav-footer-right { text-align: right !important; }
 </style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
