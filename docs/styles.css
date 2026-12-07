@@ -135,3 +135,29 @@ html {
   overflow-y: scroll;
   scrollbar-gutter: stable;
 }
+
+/* Articles page: table and topic list share the 1200px width */
+@media (min-width: 992px) {
+  #quarto-content:has(.quarto-listing-category) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    column-gap: 2rem;
+    align-items: start;
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+
+  #quarto-content:has(.quarto-listing-category) > main.content {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  #quarto-content:has(.quarto-listing-category) > #quarto-margin-sidebar {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
