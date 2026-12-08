@@ -470,6 +470,9 @@ window.Quarto = {
       <option value="listing-date-sort" data-direction="desc">
         Year - Newest
       </option>
+      <option value="listing-categories" data-direction="asc">
+        Categories
+      </option>
     </select>
   </div>
     <div class="input-group input-group-sm quarto-listing-filter">
@@ -502,7 +505,7 @@ Reference
 </th>
 
 <th>
-Categories
+<a class="sort" data-sort="listing-categories" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Categories</a>
 </th>
 
 </tr>

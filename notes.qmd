@@ -15,7 +15,7 @@ listing:
     citation: "Reference"
     date: "Year"
   date-format: "YYYY"
-  sort-ui: [no, title, author, date]
+  sort-ui: [no, title, author, date, categories]
   filter-ui: true
   categories: true
   page-size: 100
