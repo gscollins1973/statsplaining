@@ -9,21 +9,21 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Statistical ideas, explained clearly",
+    "title": "Statistical concepts, explained clearly",
     "section": "",
     "text": "Announced in the BMJ (&lt;LINK to BMJ opinion piece&gt;), the series is being restarted in 2027, led by Professors Gary Collins and Richard Riley. Alongside the new notes will be short explainer videos. You can browse and search all Statistics Notes, including those from the original series by Doug Altman and Martin Bland.\n\n\nBrowse the notesMeet the authors\n\n\n\n\n\n\nOdds ratio (95% CI)\n\n0.75\n1\n1.5\n2\n\nSubgroup A: treatment effect1.30 (1.11, 1.52)\nSubgroup B: treatment effect0.98 (0.78, 1.23)\n\nA versus B: ratio of treatment effects1.33 (1.01, 1.75)\n\nOdds ratio\n\nClick to replay.\n\nRiley RD, Collins GS. Overlapping confidence intervals. BMJ 2027. (to appear) doi: XXXX"
   },
   {
     "objectID": "index.html#latest-notes",
     "href": "index.html#latest-notes",
-    "title": "Statistical ideas, explained clearly",
+    "title": "Statistical concepts, explained clearly",
     "section": "Latest notes",
     "text": "Latest notes\n\n\n\n\n\n\n\nPopulation attributable fraction\n\n\n\nEffect measures\n\n\n\n\nMansournia MA, Altman DG\n\n\n2018\n\n\n\n\n\n\n\n\n\n\nPercentage differences, symmetry, and natural logarithms\n\n\n\nEffect measures\n\nTransformations\n\n\n\n\nCole TJ, Altman DG\n\n\n2017\n\n\n\n\n\n\n\n\n\n\nWhat is a percentage difference?\n\n\n\nEffect measures\n\n\n\n\nCole TJ, Altman DG\n\n\n2017\n\n\n\n\n\n\n\n\n\n\nInverse probability weighting\n\n\n\nStatistical methods\n\n\n\n\nMansournia MA, Altman DG\n\n\n2016\n\n\n\n\n\n\n\n\n\n\nBootstrap resampling methods\n\n\n\nStatistical methods\n\n\n\n\nBland JM, Altman DG\n\n\n2015\n\n\n\n\n\n\n\n\n\n\nUncertainty beyond sampling error\n\n\n\nUncertainty and confidence intervals\n\n\n\n\nAltman DG, Bland JM\n\n\n2014\n\n\n\n\n\n\nNo matching items\n\nSee all notes"
   },
   {
     "objectID": "index.html#browse-by-topic",
     "href": "index.html#browse-by-topic",
-    "title": "Statistical ideas, explained clearly",
+    "title": "Statistical concepts, explained clearly",
     "section": "Browse by topic",
     "text": "Browse by topic\n\nRandomised trials Cluster trials Diagnostic tests Survival analysis Uncertainty and confidence intervals Missing data Correlation and regression Hypothesis tests and P values Effect measures Interaction and heterogeneity Transformations Measurement\n\n\n\n \n\n\nGary Collins and Richard Riley are NIHR Senior Investigators and lead the series from 2027. This website is funded by their NIHR Senior Investigator awards\n\nAbout the authors"
   },
