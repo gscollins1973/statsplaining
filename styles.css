@@ -135,3 +135,19 @@ html {
   overflow-y: scroll;
   scrollbar-gutter: stable;
 }
+
+/* Mobile: let a wide table scroll (Quarto hides the category menu by default) */
+@media (max-width: 767.98px) {
+  .quarto-listing {
+    overflow-x: auto;
+  }
+}
+
+/* Desktop fix: only if the table and category menu overlap or stack.
+   To enable, delete the comment markers around this block.
+@media (min-width: 768px) {
+  #quarto-content:has(.quarto-listing-category) > main.content {
+    grid-column: screen-start / body-content-end;
+  }
+}
+*/
