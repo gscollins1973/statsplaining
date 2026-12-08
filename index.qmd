@@ -25,7 +25,7 @@ listing:
 
 <p class="lede">
 
-### The home of the BMJ Statistics Notes
+### The home of *The BMJ* Statistics Notes series
 
 </p>
 
@@ -35,7 +35,8 @@ Announced in the BMJ (\<LINK to BMJ opinion piece\>), the series is being
 restarted in 2027, led by Professors [Gary
 Collins](authors.qmd#gary-collins) and [Richard
 Riley](authors.qmd#richard-riley). Alongside the new notes will be short
-explainer videos. You can browse and search all Statistics Notes, including those from the original series by Doug Altman and Martin Bland.
+explainer videos. You can browse and search all Statistics Notes, including
+those from the original series by Doug Altman and Martin Bland.
 
 </p>
 
@@ -68,7 +69,8 @@ tests](notes.html#category=Diagnostic%20tests) [Survival
 analysis](notes.html#category=Survival%20analysis) [Uncertainty and
 confidence
 intervals](notes.html#category=Uncertainty%20and%20confidence%20intervals)
-[Missing data](notes.html#category=Missing%20data) [Correlation and regression](notes.html#category=Correlation%20and%20regression) [Hypothesis
+[Missing data](notes.html#category=Missing%20data) [Correlation and
+regression](notes.html#category=Correlation%20and%20regression) [Hypothesis
 tests and P
 values](notes.html#category=Hypothesis%20tests%20and%20P%20values) [Effect
 measures](notes.html#category=Effect%20measures) [Interaction and
