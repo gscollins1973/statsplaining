@@ -25,13 +25,13 @@ listing:
 
 <p class="lede">
 
-### The home of *The BMJ*   Statistics Notes series
+### The home of *The BMJ*&ensp;Statistics Notes series
 
 </p>
 
 <p class="support">
 
-Announced in the BMJ (\<LINK to BMJ opinion piece\>), the series is being
+Announced in the BMJ (https://www.bmj.com/) (\<LINK to BMJ opinion piece\>), the series is being
 restarted in 2027, led by Professors [Gary
 Collins](authors.qmd#gary-collins) and [Richard
 Riley](authors.qmd#richard-riley). Alongside the new notes will be short
