@@ -135,3 +135,26 @@ html {
   overflow-y: scroll;
   scrollbar-gutter: stable;
 }
+
+/* Mobile: show the category menu and let the table scroll */
+@media (max-width: 767.98px) {
+  #quarto-content > #quarto-margin-sidebar:has(.quarto-listing-category) {
+    display: block !important;
+    grid-column: screen-start / screen-end;
+    position: static;
+    max-height: none;
+    padding-inline: 1.5rem;
+  }
+  .quarto-listing {
+    overflow-x: auto;
+  }
+}
+
+/* Desktop fix: only if the table and category menu overlap or stack.
+   To enable, delete the comment markers around this block.
+@media (min-width: 768px) {
+  #quarto-content:has(.quarto-listing-category) > main.content {
+    grid-column: screen-start / body-content-end;
+  }
+}
+*/
