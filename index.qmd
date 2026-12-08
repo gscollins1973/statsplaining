@@ -21,7 +21,7 @@ listing:
 
 :::::: hero
 :::: hero-text
-# Statistical ideas, explained clearly {.unnumbered}
+# Statistical concepts, explained clearly {.unnumbered}
 
 <p class="lede">
 
