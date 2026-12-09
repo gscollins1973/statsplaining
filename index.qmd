@@ -24,7 +24,7 @@ listing:
 # Statistical concepts, explained clearly {.unnumbered}
 
 ::: lede
-### **The home of *The BMJ* Statistics Notes series**
+### **The home of *The BMJ* Statistics Notes series**
 :::
 
 ::: support
