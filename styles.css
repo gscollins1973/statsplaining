@@ -168,3 +168,13 @@ html {
 }
 /* Widen the space between "The BMJ" and "Statistics" in the hero lede (all screen sizes) */
 .hero .lede .bmj-gap { margin-inline-end: .3em; }
+
+/* Mobile: tighten the vertical gap between the hero h1 and the lede.
+   !important and the section selectors beat Quarto/Bootstrap heading margins
+   and the <section> wrappers Quarto puts around headings. */
+@media (max-width: 900px) {
+  .hero .hero-text section { margin: 0 !important; padding: 0 !important; }
+  .hero .hero-text h1 { margin: 0 0 .3rem !important; padding: 0 !important; }
+  .hero .hero-text .lede { margin: 0 0 .75rem !important; padding: 0 !important; }
+  .hero .hero-text .lede h3 { margin: 0 !important; padding: 0 !important; line-height: 1.35; }
+}
