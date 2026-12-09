@@ -151,3 +151,18 @@ html {
   }
 }
 */
+
+.hero h1 { margin-bottom: .5rem; }
+.hero .lede h3 {
+  margin: 0 0 1rem;
+  font-family: var(--sp-sans);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.hero .support p { margin: 0; }
+
+@media (max-width: 900px) {
+  .hero { gap: 1.25rem; padding: 1.5rem 0 1rem; }
+}
