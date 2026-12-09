@@ -166,7 +166,5 @@ html {
 @media (max-width: 900px) {
   .hero { gap: 1.25rem; padding: 1.5rem 0 1rem; }
 }
-/* Mobile: widen the space between "The BMJ" and "Statistics" in the hero lede */
-@media (max-width: 900px) {
-  .hero .lede .bmj-gap { margin-inline-end: .3em; }
-}
+/* Widen the space between "The BMJ" and "Statistics" in the hero lede (all screen sizes) */
+.hero .lede .bmj-gap { margin-inline-end: .3em; }
