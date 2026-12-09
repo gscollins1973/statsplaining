@@ -19,30 +19,35 @@ listing:
   max-description-length: 0
 ---
 
-:::::: hero
-:::: hero-text
+:::::::: hero
+:::::: hero-text
 # Statistical concepts, explained clearly {.unnumbered}
 
 ::: lede
-### The home of *The BMJ*&ensp;Statistics Notes series
+### **The home of *The BMJ* Statistics Notes series**
 :::
 
 ::: support
-[Announced in the BMJ](http://doi.org/10.1136/bmj-2026-101528), the series is being restarted in 2027, led by Professors [Gary Collins](authors.qmd#gary-collins) and [Richard Riley](authors.qmd#richard-riley). Alongside the new notes will be short explainer videos. You can browse and search all Statistics Notes, including those from the original series by Doug Altman and Martin Bland.
+[Announced in the BMJ](http://doi.org/10.1136/bmj-2026-101528), the series
+is being restarted in 2027, led by Professors [Gary
+Collins](authors.qmd#gary-collins) and [Richard
+Riley](authors.qmd#richard-riley). Alongside the new notes will be short
+explainer videos. You can browse and search all Statistics Notes, including
+those from the original series by Doug Altman and Martin Bland.
 :::
 
 ::: btn-row
 <a class="btn-sp primary" href="notes.html">Browse the
 notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a>
 :::
-::::
+::::::
 
 ::: hero-figure
 ```{=html}
 {{< include _forest.html >}}
 ```
 :::
-::::::
+::::::::
 
 ## Latest notes
 
