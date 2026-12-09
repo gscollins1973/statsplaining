@@ -31,7 +31,7 @@ website:
         href: about.qmd
   page-footer:
     border: false
-    left: "Statistics Notes were first published in The BMJ. This site catalogues them and links to the originals."
+    left: "Statistics Notes are published in The BMJ. This site catalogues them and links to the originals."
     right: "The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care."
 
 format:
