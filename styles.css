@@ -158,5 +158,5 @@ html {
   .hero-text > p:empty { display: none; }
 
   .hero-text > h1 { margin-top: 0; margin-bottom: .5rem; }
-  .hero-text > h3 { margin: 0 0 .75rem; line-height: 1.35; }
+  .hero-text > h3 { margin: 0 0 .5rem; line-height: 1.35; }
 }
