@@ -29,6 +29,8 @@ website:
             href: original-authors.qmd
       - text: "About"
         href: about.qmd
+      - text: "Contact us"
+        href: contact.qmd
   page-footer:
     border: false
     left: "Statistics Notes are published in *The BMJ*. This site catalogues them and links to the originals."
