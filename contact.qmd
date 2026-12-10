@@ -32,7 +32,7 @@ Have a question about a Statistics Note, an idea for a topic, or feedback on the
 
 ## Get in touch with any wesbite issues
 
-**Email:** [g.s.collins@bham.ac.uk]((mailto:g.s.collins@bham.ac.uk?subject=Statistics%20Notes%20Website))
+**Email:** [g.s.collins@bham.ac.uk](mailto:g.s.collins@bham.ac.uk?subject=Statistics%20Notes%20Website)
 
 
 <!-- Replace the email and postal address above with your real contact details. -->
