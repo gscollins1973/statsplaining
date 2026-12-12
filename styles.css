@@ -178,3 +178,6 @@ html {
   .hero .hero-text .lede { margin: 0 0 .75rem !important; padding: 0 !important; }
   .hero .hero-text .lede h3 { margin: 0 !important; padding: 0 !important; line-height: 1.35; }
 }
+
+/* Hide the Quarto title block on pages that have their own hero heading */
+main:has(.hero) > header.quarto-title-block { display: none; }

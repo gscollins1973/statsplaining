@@ -53,9 +53,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-284f1bee4bce063b14d5ae31bd4403bb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-db10accaec32951b84954ea8e7fa3f9a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-284f1bee4bce063b14d5ae31bd4403bb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-89faf6d7b122d918fde54b28e89d7831.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8723c457e76541f7dafd970a82f613f9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-89faf6d7b122d918fde54b28e89d7831.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -95,7 +95,7 @@ ul.task-list li input[type="checkbox"] {
       valueNames: ['listing-date','listing-title','listing-author','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       page: 18,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-author","listing-date","listing-no","listing-citation","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-no","listing-description","listing-citation","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -444,15 +444,18 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="unnumbered title display-7">Statistical concepts, explained clearly</h1></header>
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">BMJ Statistics Notes</h1></header>
 
 
+<header id="title-block-header">
 
+
+</header>
 
 
 <div class="hero">
 <section id="statistical-concepts-explained-clearly" class="level1 unnumbered hero-text">
-
+<h1 class="unnumbered">Statistical concepts, explained clearly</h1>
 <section id="the-home-of-the-bmj-statistics-notes-series" class="level3 lede">
 <h3 class="anchored" data-anchor-id="the-home-of-the-bmj-statistics-notes-series">The home of <em>The BMJ</em><span class="bmj-gap"> </span>Statistics Notes series</h3>
 </section>
@@ -465,7 +468,7 @@ Alongside the new notes will be short explainer videos. You can browse and searc
 <p><a class="btn-sp primary" href="notes.html">Browse the notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a></p>
 </div>
 </section>
-<div class="hero-figure">
+
 <figure class="forest figure" aria-labelledby="forest-cap">
 <svg viewbox="0 0 660 230" role="img" aria-label="Animated forest plot. Odds ratio in subgroup A 1.30 (95% CI 1.11 to 1.52), in subgroup B 0.98 (0.78 to 1.23); ratio of treatment effects, A versus B, 1.33 (1.01 to 1.75)" xmlns="http://www.w3.org/2000/svg">
 <text class="f-head" x="652" y="22" text-anchor="end">Odds ratio (95% CI)</text>
@@ -490,7 +493,8 @@ Riley RD, Collins GS. Overlapping confidence intervals. <em>BMJ</em> 2027. (to a
 </figure>
 <script>document.querySelectorAll('figure.forest').forEach(function(f){f.addEventListener('click',function(e){if(e.target.closest('a'))return;f.classList.remove('play');void f.offsetWidth;f.classList.add('play')});f.classList.add('play')});</script>
 
-</div>
+
+
 </div>
 <section id="latest-notes" class="level2">
 <h2 class="anchored" data-anchor-id="latest-notes">Latest notes</h2>

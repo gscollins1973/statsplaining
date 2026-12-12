@@ -52,9 +52,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b45cd523bcf2219fc4180df57971efa4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8be7730d5fbd0cc59732f1e32f4a24de.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b1af451d79a145e3e45db20db03d80fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-8be7730d5fbd0cc59732f1e32f4a24de.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -91,9 +91,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-no','listing-title','listing-author','listing-date','listing-citation','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-no','listing-title','listing-author','listing-date','listing-citation','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-no","listing-citation","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-no","listing-description","listing-citation","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -545,6 +545,10 @@ Reference
 </th>
 
 <th>
+Description
+</th>
+
+<th>
 <a class="sort" data-sort="listing-categories" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Categories</a>
 </th>
 
@@ -569,6 +573,9 @@ Reference
 <span class="listing-citation">BMJ 2018;360:k757</span>
 </td>
 <td>
+<span class="listing-description">What the population attributable fraction estimates and how to interpret it.</span>
+</td>
+<td>
 <span class="listing-categories">Effect measures</span>
 </td>
 
@@ -589,6 +596,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2017;358:j3683</span>
+</td>
+<td>
+<span class="listing-description">How natural logarithms give a symmetric measure of percentage difference.</span>
 </td>
 <td>
 <span class="listing-categories">Effect measures, Transformations</span>
@@ -613,6 +623,9 @@ Reference
 <span class="listing-citation">BMJ 2017;358:j3663</span>
 </td>
 <td>
+<span class="listing-description">What a percentage difference means and why the choice of reference value matters.</span>
+</td>
+<td>
 <span class="listing-categories">Effect measures</span>
 </td>
 
@@ -633,6 +646,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2016;352:i189</span>
+</td>
+<td>
+<span class="listing-description">Weighting by the inverse of the probability of being observed or treated, to reduce bias.</span>
 </td>
 <td>
 <span class="listing-categories">Statistical methods</span>
@@ -657,6 +673,9 @@ Reference
 <span class="listing-citation">BMJ 2015;350:h2622</span>
 </td>
 <td>
+<span class="listing-description">Using repeated resampling of the data to estimate uncertainty.</span>
+</td>
+<td>
 <span class="listing-categories">Statistical methods</span>
 </td>
 
@@ -677,6 +696,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2014;349:g7065</span>
+</td>
+<td>
+<span class="listing-description">Sources of uncertainty, such as bias, that confidence intervals do not capture.</span>
 </td>
 <td>
 <span class="listing-categories">Uncertainty and confidence intervals</span>
@@ -701,6 +723,9 @@ Reference
 <span class="listing-citation">BMJ 2014;349:g7064</span>
 </td>
 <td>
+<span class="listing-description">How sampling creates uncertainty in estimates and how that uncertainty is expressed.</span>
+</td>
+<td>
 <span class="listing-categories">Uncertainty and confidence intervals</span>
 </td>
 
@@ -721,6 +746,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2013;346:f3438</span>
+</td>
+<td>
+<span class="listing-description">The problem of missing outcome data in randomised trials and how it can be addressed.</span>
 </td>
 <td>
 <span class="listing-categories">Missing data, Randomised trials</span>
@@ -745,6 +773,9 @@ Reference
 <span class="listing-citation">BMJ 2011;343:d570</span>
 </td>
 <td>
+<span class="listing-description">How brackets show the order of operations in formulas.</span>
+</td>
+<td>
 <span class="listing-categories">Descriptive statistics</span>
 </td>
 
@@ -765,6 +796,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2011;343:d2304</span>
+</td>
+<td>
+<span class="listing-description">How to recover an approximate P value from an estimate and its confidence interval.</span>
 </td>
 <td>
 <span class="listing-categories">Uncertainty and confidence intervals, Hypothesis tests and P values</span>
@@ -789,6 +823,9 @@ Reference
 <span class="listing-citation">BMJ 2011;343:d2090</span>
 </td>
 <td>
+<span class="listing-description">How to recover an approximate confidence interval from an estimate and its P value.</span>
+</td>
+<td>
 <span class="listing-categories">Uncertainty and confidence intervals, Hypothesis tests and P values</span>
 </td>
 
@@ -809,6 +846,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2011;342:d561</span>
+</td>
+<td>
+<span class="listing-description">Why separate before-and-after tests in each randomised group are no substitute for comparing the groups.</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -833,6 +873,9 @@ Reference
 <span class="listing-citation">BMJ 2011;342:d556</span>
 </td>
 <td>
+<span class="listing-description">Why the correlation between two variables depends on the range of values studied.</span>
+</td>
+<td>
 <span class="listing-categories">Correlation and regression</span>
 </td>
 
@@ -853,6 +896,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2009;338:a3166</span>
+</td>
+<td>
+<span class="listing-description">The difficulties of analysing continuous data when samples are small, and the choice of method.</span>
 </td>
 <td>
 <span class="listing-categories">Statistical methods</span>
@@ -877,6 +923,9 @@ Reference
 <span class="listing-citation">BMJ 2009;338:a3167</span>
 </td>
 <td>
+<span class="listing-description">Choosing between parametric and non-parametric methods of analysis.</span>
+</td>
+<td>
 <span class="listing-categories">Statistical methods</span>
 </td>
 
@@ -897,6 +946,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2007;334:424</span>
+</td>
+<td>
+<span class="listing-description">Why missing data can bias results, and broad approaches to handling it.</span>
 </td>
 <td>
 <span class="listing-categories">Missing data</span>
@@ -921,6 +973,9 @@ Reference
 <span class="listing-citation">BMJ 2006;332:1080</span>
 </td>
 <td>
+<span class="listing-description">Why splitting a continuous variable into two groups loses information and can mislead.</span>
+</td>
+<td>
 <span class="listing-categories">Statistical methods</span>
 </td>
 
@@ -941,6 +996,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2005;331:903</span>
+</td>
+<td>
+<span class="listing-description">The difference between describing variation in data and describing the precision of an estimate.</span>
 </td>
 <td>
 <span class="listing-categories">Descriptive statistics, Uncertainty and confidence intervals</span>
@@ -965,6 +1023,9 @@ Reference
 <span class="listing-citation">BMJ 2005;330:843</span>
 </td>
 <td>
+<span class="listing-description">Using minimisation to balance trial groups on important patient characteristics.</span>
+</td>
+<td>
 <span class="listing-categories">Randomised trials</span>
 </td>
 
@@ -985,6 +1046,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2004;329:168</span>
+</td>
+<td>
+<span class="listing-description">How likelihood ratios show how much a test result changes the odds of disease.</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -1009,6 +1073,9 @@ Reference
 <span class="listing-citation">BMJ 2004;328:1073</span>
 </td>
 <td>
+<span class="listing-description">Using the logrank test to compare survival between groups.</span>
+</td>
+<td>
 <span class="listing-categories">Survival analysis</span>
 </td>
 
@@ -1029,6 +1096,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2003;326:219</span>
+</td>
+<td>
+<span class="listing-description">Testing whether two estimates differ by analysing the difference between them and its uncertainty.</span>
 </td>
 <td>
 <span class="listing-categories">Interaction and heterogeneity</span>
@@ -1053,6 +1123,9 @@ Reference
 <span class="listing-citation">BMJ 2002;324:606</span>
 </td>
 <td>
+<span class="listing-description">How to assess whether a measurement scale or index measures what it is meant to.</span>
+</td>
+<td>
 <span class="listing-categories">Measurement</span>
 </td>
 
@@ -1073,6 +1146,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2001;323:1123</span>
+</td>
+<td>
+<span class="listing-description">Comparing treatments when outcomes are measured before and after, with attention to adjusting for baseline.</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -1097,6 +1173,9 @@ Reference
 <span class="listing-citation">BMJ 2001;323:446</span>
 </td>
 <td>
+<span class="listing-description">Why the next allocation must be hidden from those recruiting participants to a trial.</span>
+</td>
+<td>
 <span class="listing-categories">Randomised trials</span>
 </td>
 
@@ -1117,6 +1196,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 2000;321:504</span>
+</td>
+<td>
+<span class="listing-description">Why participants, clinicians or assessors may be kept unaware of treatment allocation, to reduce bias.</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -1141,6 +1223,9 @@ Reference
 <span class="listing-citation">BMJ 2000;320:1468</span>
 </td>
 <td>
+<span class="listing-description">What odds and odds ratios are, and how to interpret them.</span>
+</td>
+<td>
 <span class="listing-categories">Effect measures</span>
 </td>
 
@@ -1161,6 +1246,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1999;319:703</span>
+</td>
+<td>
+<span class="listing-description">Practical methods for generating a random allocation sequence.</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -1185,6 +1273,9 @@ Reference
 <span class="listing-citation">BMJ 1999;318:1667</span>
 </td>
 <td>
+<span class="listing-description">The difference between a variable, which is observed, and a parameter, which describes a population.</span>
+</td>
+<td>
 <span class="listing-categories">Descriptive statistics</span>
 </td>
 
@@ -1205,6 +1296,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1999;318:1209</span>
+</td>
+<td>
+<span class="listing-description">Why random allocation is used to create comparable groups in controlled trials.</span>
 </td>
 <td>
 <span class="listing-categories">Randomised trials</span>
@@ -1229,6 +1323,9 @@ Reference
 <span class="listing-citation">BMJ 1998;317:1572</span>
 </td>
 <td>
+<span class="listing-description">Estimating survival over time with the Kaplan-Meier method when some observations are censored.</span>
+</td>
+<td>
 <span class="listing-categories">Survival analysis</span>
 </td>
 
@@ -1249,6 +1346,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1998;317:1151</span>
+</td>
+<td>
+<span class="listing-description">How the Bayesian and frequentist approaches to statistical inference differ.</span>
 </td>
 <td>
 <span class="listing-categories">Statistical methods</span>
@@ -1273,6 +1373,9 @@ Reference
 <span class="listing-citation">BMJ 1998;317:468</span>
 </td>
 <td>
+<span class="listing-description">The special features of time to event data, including censoring.</span>
+</td>
+<td>
 <span class="listing-categories">Survival analysis</span>
 </td>
 
@@ -1293,6 +1396,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1998;317:409</span>
+</td>
+<td>
+<span class="listing-description">When study findings can reasonably be applied beyond the people and conditions studied.</span>
 </td>
 <td>
 <span class="listing-categories">Study design</span>
@@ -1317,6 +1423,9 @@ Reference
 <span class="listing-citation">BMJ 1998;316:1455</span>
 </td>
 <td>
+<span class="listing-description">Measuring how alike people in the same cluster are, using the intra-cluster correlation coefficient.</span>
+</td>
+<td>
 <span class="listing-categories">Cluster trials</span>
 </td>
 
@@ -1337,6 +1446,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1998;316:549</span>
+</td>
+<td>
+<span class="listing-description">How randomising clusters affects the number of participants a trial needs.</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1361,6 +1473,9 @@ Reference
 <span class="listing-citation">BMJ 1998;316:129</span>
 </td>
 <td>
+<span class="listing-description">Combining means using weights, for example to account for clusters of different sizes.</span>
+</td>
+<td>
 <span class="listing-categories">Cluster trials</span>
 </td>
 
@@ -1381,6 +1496,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1998;316:54</span>
+</td>
+<td>
+<span class="listing-description">How to analyse a cluster randomised trial while allowing for similarity within clusters.</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1405,6 +1523,9 @@ Reference
 <span class="listing-citation">BMJ 1997;315:600</span>
 </td>
 <td>
+<span class="listing-description">What cluster randomised trials are and how randomising groups differs from randomising individuals.</span>
+</td>
+<td>
 <span class="listing-categories">Cluster trials</span>
 </td>
 
@@ -1425,6 +1546,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1997;314:1874</span>
+</td>
+<td>
+<span class="listing-description">Why the unit of analysis matters, and the problems of treating related observations as independent.</span>
 </td>
 <td>
 <span class="listing-categories">Cluster trials</span>
@@ -1449,6 +1573,9 @@ Reference
 <span class="listing-citation">BMJ 1997;314:572</span>
 </td>
 <td>
+<span class="listing-description">What Cronbach’s alpha says about the internal consistency of a scale.</span>
+</td>
+<td>
 <span class="listing-categories">Measurement</span>
 </td>
 
@@ -1469,6 +1596,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;313:1200</span>
+</td>
+<td>
+<span class="listing-description">Using reported means and standard deviations to spot skewed data.</span>
 </td>
 <td>
 <span class="listing-categories">Descriptive statistics</span>
@@ -1493,6 +1623,9 @@ Reference
 <span class="listing-citation">BMJ 1996;313:862</span>
 </td>
 <td>
+<span class="listing-description">Appropriate ways to examine whether an effect differs between groups.</span>
+</td>
+<td>
 <span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
@@ -1513,6 +1646,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;313:808</span>
+</td>
+<td>
+<span class="listing-description">Why subgroup effects should be compared directly, not by whether each P value is significant.</span>
 </td>
 <td>
 <span class="listing-categories">Interaction and heterogeneity</span>
@@ -1537,6 +1673,9 @@ Reference
 <span class="listing-citation">BMJ 1996;313:486</span>
 </td>
 <td>
+<span class="listing-description">What it means for an effect to differ between subgroups or studies.</span>
+</td>
+<td>
 <span class="listing-categories">Interaction and heterogeneity</span>
 </td>
 
@@ -1557,6 +1696,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;313:106</span>
+</td>
+<td>
+<span class="listing-description">How to handle measurement error that grows with the size of the measurement.</span>
 </td>
 <td>
 <span class="listing-categories">Measurement</span>
@@ -1581,6 +1723,9 @@ Reference
 <span class="listing-citation">BMJ 1996;313:41</span>
 </td>
 <td>
+<span class="listing-description">Why correlation coefficients are a problematic way to describe measurement error.</span>
+</td>
+<td>
 <span class="listing-categories">Measurement, Correlation and regression</span>
 </td>
 
@@ -1601,6 +1746,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;313:744</span>
+</td>
+<td>
+<span class="listing-description">What measurement error is and how to quantify it from repeated measurements.</span>
 </td>
 <td>
 <span class="listing-categories">Measurement</span>
@@ -1625,6 +1773,9 @@ Reference
 <span class="listing-citation">BMJ 1996;312:1472</span>
 </td>
 <td>
+<span class="listing-description">Using analysis of variance to compare the means of more than two groups.</span>
+</td>
+<td>
 <span class="listing-categories">Statistical methods</span>
 </td>
 
@@ -1645,6 +1796,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;312:1153</span>
+</td>
+<td>
+<span class="listing-description">Comparing two means on a transformed scale, and interpreting the result.</span>
 </td>
 <td>
 <span class="listing-categories">Transformations</span>
@@ -1669,6 +1823,9 @@ Reference
 <span class="listing-citation">BMJ 1996;312:1079</span>
 </td>
 <td>
+<span class="listing-description">How to interpret means and confidence intervals after transforming data back to the original scale.</span>
+</td>
+<td>
 <span class="listing-categories">Transformations, Uncertainty and confidence intervals</span>
 </td>
 
@@ -1689,6 +1846,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;312:770</span>
+</td>
+<td>
+<span class="listing-description">How transforming data can help meet the assumptions of an analysis.</span>
 </td>
 <td>
 <span class="listing-categories">Transformations</span>
@@ -1713,6 +1873,9 @@ Reference
 <span class="listing-citation">BMJ 1996;312:700</span>
 </td>
 <td>
+<span class="listing-description">What logarithms are and why they are useful in statistics.</span>
+</td>
+<td>
 <span class="listing-categories">Transformations</span>
 </td>
 
@@ -1733,6 +1896,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1996;312:572</span>
+</td>
+<td>
+<span class="listing-description">Guidance on reporting numbers clearly and with sensible precision.</span>
 </td>
 <td>
 <span class="listing-categories">Descriptive statistics</span>
@@ -1757,6 +1923,9 @@ Reference
 <span class="listing-citation">BMJ 1995;310:170</span>
 </td>
 <td>
+<span class="listing-description">Why testing many hypotheses raises the chance of false positives, and how the Bonferroni correction addresses this.</span>
+</td>
+<td>
 <span class="listing-categories">Hypothesis tests and P values</span>
 </td>
 
@@ -1777,6 +1946,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1995;311:485</span>
+</td>
+<td>
+<span class="listing-description">Why a non-significant result does not show that there is no difference or effect.</span>
 </td>
 <td>
 <span class="listing-categories">Hypothesis tests and P values, Uncertainty and confidence intervals</span>
@@ -1801,6 +1973,9 @@ Reference
 <span class="listing-citation">BMJ 1995;310:633</span>
 </td>
 <td>
+<span class="listing-description">Estimating the correlation between individuals when each contributes repeated observations.</span>
+</td>
+<td>
 <span class="listing-categories">Correlation and regression</span>
 </td>
 
@@ -1821,6 +1996,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1995;310:446</span>
+</td>
+<td>
+<span class="listing-description">Estimating the correlation between two variables within individuals using repeated observations.</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1845,6 +2023,9 @@ Reference
 <span class="listing-citation">BMJ 1995;310:298</span>
 </td>
 <td>
+<span class="listing-description">What the normal distribution is and why it matters in statistical analysis.</span>
+</td>
+<td>
 <span class="listing-categories">Descriptive statistics</span>
 </td>
 
@@ -1865,6 +2046,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1994;309:1128</span>
+</td>
+<td>
+<span class="listing-description">How matching is used to make comparison groups similar, and what it means for the analysis.</span>
 </td>
 <td>
 <span class="listing-categories">Study design</span>
@@ -1889,6 +2073,9 @@ Reference
 <span class="listing-citation">BMJ 1994;309:996</span>
 </td>
 <td>
+<span class="listing-description">What quantiles are, and the difference between the cut points and the groups they define.</span>
+</td>
+<td>
 <span class="listing-categories">Descriptive statistics</span>
 </td>
 
@@ -1909,6 +2096,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1994;309:780</span>
+</td>
+<td>
+<span class="listing-description">Practical examples showing how regression towards the mean can be mistaken for a real change.</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
@@ -1933,6 +2123,9 @@ Reference
 <span class="listing-citation">BMJ 1994;309:248</span>
 </td>
 <td>
+<span class="listing-description">The difference between one-sided and two-sided significance tests, and why two-sided tests are usually preferred.</span>
+</td>
+<td>
 <span class="listing-categories">Hypothesis tests and P values</span>
 </td>
 
@@ -1953,6 +2146,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1994;309:188</span>
+</td>
+<td>
+<span class="listing-description">Using ROC curves to show the trade-off between sensitivity and specificity across cut-off points.</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -1977,6 +2173,9 @@ Reference
 <span class="listing-citation">BMJ 1994;309:102</span>
 </td>
 <td>
+<span class="listing-description">What positive and negative predictive values mean, and why they depend on how common the disease is.</span>
+</td>
+<td>
 <span class="listing-categories">Diagnostic tests</span>
 </td>
 
@@ -1997,6 +2196,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1994;308:1552</span>
+</td>
+<td>
+<span class="listing-description">How sensitivity and specificity describe a test’s ability to identify people with and without a disease.</span>
 </td>
 <td>
 <span class="listing-categories">Diagnostic tests</span>
@@ -2021,6 +2223,9 @@ Reference
 <span class="listing-citation">BMJ 1994;308:1499</span>
 </td>
 <td>
+<span class="listing-description">Why unusually high or low measurements tend to be closer to average when repeated.</span>
+</td>
+<td>
 <span class="listing-categories">Correlation and regression</span>
 </td>
 
@@ -2041,6 +2246,9 @@ Reference
 </td>
 <td>
 <span class="listing-citation">BMJ 1994;308:896</span>
+</td>
+<td>
+<span class="listing-description">Why ordinary correlation and regression mislead when the same subjects are measured more than once.</span>
 </td>
 <td>
 <span class="listing-categories">Correlation and regression</span>
