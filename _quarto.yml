@@ -35,6 +35,8 @@ website:
     border: false
     left: "Statistics Notes are published in *The BMJ*. This site catalogues them and links to the originals."
     right: "The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care."
+  google-analytics: "GTM-WJK5HDN8"
+  cookie-consent: true
 
 format:
   html:
