@@ -1,4 +1,5 @@
 ---
+title: "Contact us"
 pagetitle: "Contact us | BMJ Statistics Notes"
 description-meta: "Get in touch with the team behind the BMJ Statistics Notes: suggest a topic, ask a question, or report a problem with the site."
 page-layout: full
@@ -36,7 +37,7 @@ back to you as soon as we can; Email [Gary Collins and Richard Riley](mailto:g.s
 ::: -->
 ```
 
-## Get in touch with any wesbite issues
+## Get in touch with any website issues
 
 **Email:**
 [g.s.collins\@bham.ac.uk](mailto:g.s.collins@bham.ac.uk?subject=Statistics%20Notes%20Website)

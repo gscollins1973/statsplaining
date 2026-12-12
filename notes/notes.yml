@@ -4,6 +4,7 @@
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 1
+  description: "Why ordinary correlation and regression mislead when the same subjects are measured more than once."
   citation: "BMJ 1994;308:896"
   path: "https://doi.org/10.1136/bmj.308.6933.896"
   categories: ["Correlation and regression"]
@@ -11,6 +12,7 @@
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 2
+  description: "Why unusually high or low measurements tend to be closer to average when repeated."
   citation: "BMJ 1994;308:1499"
   path: "https://doi.org/10.1136/bmj.308.6942.1499"
   categories: ["Correlation and regression"]
@@ -18,6 +20,7 @@
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
   no: 3
+  description: "How sensitivity and specificity describe a test's ability to identify people with and without a disease."
   citation: "BMJ 1994;308:1552"
   path: "https://doi.org/10.1136/bmj.308.6943.1552"
   categories: ["Diagnostic tests"]
@@ -25,6 +28,7 @@
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
   no: 4
+  description: "What positive and negative predictive values mean, and why they depend on how common the disease is."
   citation: "BMJ 1994;309:102"
   path: "https://doi.org/10.1136/bmj.309.6947.102"
   categories: ["Diagnostic tests"]
@@ -32,6 +36,7 @@
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
   no: 5
+  description: "Using ROC curves to show the trade-off between sensitivity and specificity across cut-off points."
   citation: "BMJ 1994;309:188"
   path: "https://doi.org/10.1136/bmj.309.6948.188"
   categories: ["Diagnostic tests"]
@@ -39,6 +44,7 @@
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 6
+  description: "The difference between one-sided and two-sided significance tests, and why two-sided tests are usually preferred."
   citation: "BMJ 1994;309:248"
   path: "https://doi.org/10.1136/bmj.309.6949.248"
   categories: ["Hypothesis tests and P values"]
@@ -46,6 +52,7 @@
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 7
+  description: "Practical examples showing how regression towards the mean can be mistaken for a real change."
   citation: "BMJ 1994;309:780"
   path: "https://doi.org/10.1136/bmj.309.6957.780"
   categories: ["Correlation and regression"]
@@ -53,6 +60,7 @@
   author: "Altman DG, Bland JM"
   date: "1994-01-01"
   no: 8
+  description: "What quantiles are, and the difference between the cut points and the groups they define."
   citation: "BMJ 1994;309:996"
   path: "https://doi.org/10.1136/bmj.309.6960.996"
   categories: ["Descriptive statistics"]
@@ -60,6 +68,7 @@
   author: "Bland JM, Altman DG"
   date: "1994-01-01"
   no: 9
+  description: "How matching is used to make comparison groups similar, and what it means for the analysis."
   citation: "BMJ 1994;309:1128"
   path: "https://doi.org/10.1136/bmj.309.6962.1128"
   categories: ["Study design"]
@@ -67,6 +76,7 @@
   author: "Altman DG, Bland JM"
   date: "1995-01-01"
   no: 10
+  description: "What the normal distribution is and why it matters in statistical analysis."
   citation: "BMJ 1995;310:298"
   path: "https://doi.org/10.1136/bmj.310.6975.298"
   categories: ["Descriptive statistics"]
@@ -74,6 +84,7 @@
   author: "Bland JM, Altman DG"
   date: "1995-01-01"
   no: 11
+  description: "Estimating the correlation between two variables within individuals using repeated observations."
   citation: "BMJ 1995;310:446"
   path: "https://doi.org/10.1136/bmj.310.6977.446"
   categories: ["Correlation and regression"]
@@ -81,6 +92,7 @@
   author: "Bland JM, Altman DG"
   date: "1995-01-01"
   no: 12
+  description: "Estimating the correlation between individuals when each contributes repeated observations."
   citation: "BMJ 1995;310:633"
   path: "https://doi.org/10.1136/bmj.310.6980.633"
   categories: ["Correlation and regression"]
@@ -88,6 +100,7 @@
   author: "Altman DG, Bland JM"
   date: "1995-01-01"
   no: 13
+  description: "Why a non-significant result does not show that there is no difference or effect."
   citation: "BMJ 1995;311:485"
   path: "https://doi.org/10.1136/bmj.311.7003.485"
   categories: ["Hypothesis tests and P values", "Uncertainty and confidence intervals"]
@@ -95,6 +108,7 @@
   author: "Bland JM, Altman DG"
   date: "1995-01-01"
   no: 14
+  description: "Why testing many hypotheses raises the chance of false positives, and how the Bonferroni correction addresses this."
   citation: "BMJ 1995;310:170"
   path: "https://doi.org/10.1136/bmj.310.6973.170"
   categories: ["Hypothesis tests and P values"]
@@ -102,6 +116,7 @@
   author: "Altman DG, Bland JM"
   date: "1996-01-01"
   no: 15
+  description: "Guidance on reporting numbers clearly and with sensible precision."
   citation: "BMJ 1996;312:572"
   path: "https://doi.org/10.1136/bmj.312.7030.572"
   categories: ["Descriptive statistics"]
@@ -109,6 +124,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 16
+  description: "What logarithms are and why they are useful in statistics."
   citation: "BMJ 1996;312:700"
   path: "https://doi.org/10.1136/bmj.312.7032.700"
   categories: ["Transformations"]
@@ -116,6 +132,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 17
+  description: "How transforming data can help meet the assumptions of an analysis."
   citation: "BMJ 1996;312:770"
   path: "https://doi.org/10.1136/bmj.312.7033.770"
   categories: ["Transformations"]
@@ -123,6 +140,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 18
+  description: "How to interpret means and confidence intervals after transforming data back to the original scale."
   citation: "BMJ 1996;312:1079"
   path: "https://doi.org/10.1136/bmj.312.7038.1079"
   categories: ["Transformations", "Uncertainty and confidence intervals"]
@@ -130,6 +148,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 19
+  description: "Comparing two means on a transformed scale, and interpreting the result."
   citation: "BMJ 1996;312:1153"
   path: "https://doi.org/10.1136/bmj.312.7039.1153"
   categories: ["Transformations"]
@@ -137,6 +156,7 @@
   author: "Altman DG, Bland JM"
   date: "1996-01-01"
   no: 20
+  description: "Using analysis of variance to compare the means of more than two groups."
   citation: "BMJ 1996;312:1472"
   path: "https://doi.org/10.1136/bmj.312.7044.1472"
   categories: ["Statistical methods"]
@@ -144,6 +164,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 21
+  description: "What measurement error is and how to quantify it from repeated measurements."
   citation: "BMJ 1996;313:744"
   path: "https://doi.org/10.1136/bmj.313.7059.744"
   categories: ["Measurement"]
@@ -151,6 +172,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 22
+  description: "Why correlation coefficients are a problematic way to describe measurement error."
   citation: "BMJ 1996;313:41"
   path: "https://doi.org/10.1136/bmj.313.7048.41"
   categories: ["Measurement", "Correlation and regression"]
@@ -158,6 +180,7 @@
   author: "Bland JM, Altman DG"
   date: "1996-01-01"
   no: 23
+  description: "How to handle measurement error that grows with the size of the measurement."
   citation: "BMJ 1996;313:106"
   path: "https://doi.org/10.1136/bmj.313.7049.106"
   categories: ["Measurement"]
@@ -165,6 +188,7 @@
   author: "Altman DG, Matthews JNS"
   date: "1996-01-01"
   no: 24
+  description: "What it means for an effect to differ between subgroups or studies."
   citation: "BMJ 1996;313:486"
   path: "https://doi.org/10.1136/bmj.313.7055.486"
   categories: ["Interaction and heterogeneity"]
@@ -172,6 +196,7 @@
   author: "Matthews JNS, Altman DG"
   date: "1996-01-01"
   no: 25
+  description: "Why subgroup effects should be compared directly, not by whether each P value is significant."
   citation: "BMJ 1996;313:808"
   path: "https://doi.org/10.1136/bmj.313.7060.808"
   categories: ["Interaction and heterogeneity"]
@@ -179,6 +204,7 @@
   author: "Matthews JNS, Altman DG"
   date: "1996-01-01"
   no: 26
+  description: "Appropriate ways to examine whether an effect differs between groups."
   citation: "BMJ 1996;313:862"
   path: "https://doi.org/10.1136/bmj.313.7061.862"
   categories: ["Interaction and heterogeneity"]
@@ -186,6 +212,7 @@
   author: "Altman DG, Bland JM"
   date: "1996-01-01"
   no: 27
+  description: "Using reported means and standard deviations to spot skewed data."
   citation: "BMJ 1996;313:1200"
   path: "https://doi.org/10.1136/bmj.313.7066.1200"
   categories: ["Descriptive statistics"]
@@ -193,6 +220,7 @@
   author: "Bland JM, Altman DG"
   date: "1997-01-01"
   no: 28
+  description: "What Cronbach's alpha says about the internal consistency of a scale."
   citation: "BMJ 1997;314:572"
   path: "https://doi.org/10.1136/bmj.314.7080.572"
   categories: ["Measurement"]
@@ -200,6 +228,7 @@
   author: "Altman DG, Bland JM"
   date: "1997-01-01"
   no: 29
+  description: "Why the unit of analysis matters, and the problems of treating related observations as independent."
   citation: "BMJ 1997;314:1874"
   path: "https://doi.org/10.1136/bmj.314.7098.1874"
   categories: ["Cluster trials"]
@@ -207,6 +236,7 @@
   author: "Bland JM, Kerry SM"
   date: "1997-01-01"
   no: 30
+  description: "What cluster randomised trials are and how randomising groups differs from randomising individuals."
   citation: "BMJ 1997;315:600"
   path: "https://doi.org/10.1136/bmj.315.7108.600"
   categories: ["Cluster trials"]
@@ -214,6 +244,7 @@
   author: "Kerry SM, Bland JM"
   date: "1998-01-01"
   no: 31
+  description: "How to analyse a cluster randomised trial while allowing for similarity within clusters."
   citation: "BMJ 1998;316:54"
   path: "https://doi.org/10.1136/bmj.316.7124.54"
   categories: ["Cluster trials"]
@@ -221,6 +252,7 @@
   author: "Bland JM, Kerry SM"
   date: "1998-01-01"
   no: 32
+  description: "Combining means using weights, for example to account for clusters of different sizes."
   citation: "BMJ 1998;316:129"
   path: "https://doi.org/10.1136/bmj.316.7125.129"
   categories: ["Cluster trials"]
@@ -228,6 +260,7 @@
   author: "Kerry SM, Bland JM"
   date: "1998-01-01"
   no: 33
+  description: "How randomising clusters affects the number of participants a trial needs."
   citation: "BMJ 1998;316:549"
   path: "https://doi.org/10.1136/bmj.316.7130.549"
   categories: ["Cluster trials"]
@@ -235,6 +268,7 @@
   author: "Kerry SM, Bland JM"
   date: "1998-01-01"
   no: 34
+  description: "Measuring how alike people in the same cluster are, using the intra-cluster correlation coefficient."
   citation: "BMJ 1998;316:1455"
   path: "https://doi.org/10.1136/bmj.316.7142.1455"
   categories: ["Cluster trials"]
@@ -242,6 +276,7 @@
   author: "Altman DG, Bland JM"
   date: "1998-01-01"
   no: 35
+  description: "When study findings can reasonably be applied beyond the people and conditions studied."
   citation: "BMJ 1998;317:409"
   path: "https://doi.org/10.1136/bmj.317.7155.409"
   categories: ["Study design"]
@@ -249,6 +284,7 @@
   author: "Altman DG, Bland JM"
   date: "1998-01-01"
   no: 36
+  description: "The special features of time to event data, including censoring."
   citation: "BMJ 1998;317:468"
   path: "https://doi.org/10.1136/bmj.317.7156.468"
   categories: ["Survival analysis"]
@@ -256,6 +292,7 @@
   author: "Bland JM, Altman DG"
   date: "1998-01-01"
   no: 37
+  description: "How the Bayesian and frequentist approaches to statistical inference differ."
   citation: "BMJ 1998;317:1151"
   path: "https://doi.org/10.1136/bmj.317.7166.1151"
   categories: ["Statistical methods"]
@@ -263,6 +300,7 @@
   author: "Bland JM, Altman DG"
   date: "1998-01-01"
   no: 38
+  description: "Estimating survival over time with the Kaplan-Meier method when some observations are censored."
   citation: "BMJ 1998;317:1572"
   path: "https://doi.org/10.1136/bmj.317.7172.1572"
   categories: ["Survival analysis"]
@@ -270,6 +308,7 @@
   author: "Altman DG, Bland JM"
   date: "1999-01-01"
   no: 39
+  description: "Why random allocation is used to create comparable groups in controlled trials."
   citation: "BMJ 1999;318:1209"
   path: "https://doi.org/10.1136/bmj.318.7192.1209"
   categories: ["Randomised trials"]
@@ -277,6 +316,7 @@
   author: "Altman DG, Bland JM"
   date: "1999-01-01"
   no: 40
+  description: "The difference between a variable, which is observed, and a parameter, which describes a population."
   citation: "BMJ 1999;318:1667"
   path: "https://doi.org/10.1136/bmj.318.7199.1667"
   categories: ["Descriptive statistics"]
@@ -284,6 +324,7 @@
   author: "Altman DG, Bland JM"
   date: "1999-01-01"
   no: 41
+  description: "Practical methods for generating a random allocation sequence."
   citation: "BMJ 1999;319:703"
   path: "https://doi.org/10.1136/bmj.319.7211.703"
   categories: ["Randomised trials"]
@@ -291,6 +332,7 @@
   author: "Bland JM, Altman DG"
   date: "2000-01-01"
   no: 42
+  description: "What odds and odds ratios are, and how to interpret them."
   citation: "BMJ 2000;320:1468"
   path: "https://doi.org/10.1136/bmj.320.7247.1468"
   categories: ["Effect measures"]
@@ -298,6 +340,7 @@
   author: "Day SJ, Altman DG"
   date: "2000-01-01"
   no: 43
+  description: "Why participants, clinicians or assessors may be kept unaware of treatment allocation, to reduce bias."
   citation: "BMJ 2000;321:504"
   path: "https://doi.org/10.1136/bmj.321.7259.504"
   categories: ["Randomised trials"]
@@ -305,6 +348,7 @@
   author: "Altman DG, Schulz KF"
   date: "2001-01-01"
   no: 44
+  description: "Why the next allocation must be hidden from those recruiting participants to a trial."
   citation: "BMJ 2001;323:446"
   path: "https://doi.org/10.1136/bmj.323.7310.446"
   categories: ["Randomised trials"]
@@ -312,6 +356,7 @@
   author: "Vickers AJ, Altman DG"
   date: "2001-01-01"
   no: 45
+  description: "Comparing treatments when outcomes are measured before and after, with attention to adjusting for baseline."
   citation: "BMJ 2001;323:1123"
   path: "https://doi.org/10.1136/bmj.323.7321.1123"
   categories: ["Randomised trials"]
@@ -319,6 +364,7 @@
   author: "Bland JM, Altman DG"
   date: "2002-01-01"
   no: 46
+  description: "How to assess whether a measurement scale or index measures what it is meant to."
   citation: "BMJ 2002;324:606"
   path: "https://doi.org/10.1136/bmj.324.7337.606"
   categories: ["Measurement"]
@@ -326,6 +372,7 @@
   author: "Altman DG, Bland JM"
   date: "2003-01-01"
   no: 47
+  description: "Testing whether two estimates differ by analysing the difference between them and its uncertainty."
   citation: "BMJ 2003;326:219"
   path: "https://doi.org/10.1136/bmj.326.7382.219"
   categories: ["Interaction and heterogeneity"]
@@ -333,6 +380,7 @@
   author: "Bland JM, Altman DG"
   date: "2004-01-01"
   no: 48
+  description: "Using the logrank test to compare survival between groups."
   citation: "BMJ 2004;328:1073"
   path: "https://doi.org/10.1136/bmj.328.7447.1073"
   categories: ["Survival analysis"]
@@ -340,6 +388,7 @@
   author: "Deeks JJ, Altman DG"
   date: "2004-01-01"
   no: 49
+  description: "How likelihood ratios show how much a test result changes the odds of disease."
   citation: "BMJ 2004;329:168"
   path: "https://doi.org/10.1136/bmj.329.7458.168"
   categories: ["Diagnostic tests"]
@@ -347,6 +396,7 @@
   author: "Altman DG, Bland JM"
   date: "2005-01-01"
   no: 50
+  description: "Using minimisation to balance trial groups on important patient characteristics."
   citation: "BMJ 2005;330:843"
   path: "https://doi.org/10.1136/bmj.330.7495.843"
   categories: ["Randomised trials"]
@@ -354,6 +404,7 @@
   author: "Altman DG, Bland JM"
   date: "2005-01-01"
   no: 51
+  description: "The difference between describing variation in data and describing the precision of an estimate."
   citation: "BMJ 2005;331:903"
   path: "https://doi.org/10.1136/bmj.331.7521.903"
   categories: ["Descriptive statistics", "Uncertainty and confidence intervals"]
@@ -361,6 +412,7 @@
   author: "Altman DG, Royston P"
   date: "2006-01-01"
   no: 52
+  description: "Why splitting a continuous variable into two groups loses information and can mislead."
   citation: "BMJ 2006;332:1080"
   path: "https://doi.org/10.1136/bmj.332.7549.1080"
   categories: ["Statistical methods"]
@@ -368,6 +420,7 @@
   author: "Altman DG, Bland JM"
   date: "2007-01-01"
   no: 53
+  description: "Why missing data can bias results, and broad approaches to handling it."
   citation: "BMJ 2007;334:424"
   path: "https://doi.org/10.1136/bmj.38977.682025.2C"
   categories: ["Missing data"]
@@ -375,6 +428,7 @@
   author: "Altman DG, Bland JM"
   date: "2009-01-01"
   no: 54
+  description: "Choosing between parametric and non-parametric methods of analysis."
   citation: "BMJ 2009;338:a3167"
   path: "https://doi.org/10.1136/bmj.a3167"
   categories: ["Statistical methods"]
@@ -382,6 +436,7 @@
   author: "Bland JM, Altman DG"
   date: "2009-01-01"
   no: 55
+  description: "The difficulties of analysing continuous data when samples are small, and the choice of method."
   citation: "BMJ 2009;338:a3166"
   path: "https://doi.org/10.1136/bmj.a3166"
   categories: ["Statistical methods"]
@@ -389,6 +444,7 @@
   author: "Bland JM, Altman DG"
   date: "2011-01-01"
   no: 56
+  description: "Why the correlation between two variables depends on the range of values studied."
   citation: "BMJ 2011;342:d556"
   path: "https://doi.org/10.1136/bmj.d556"
   categories: ["Correlation and regression"]
@@ -396,6 +452,7 @@
   author: "Bland JM, Altman DG"
   date: "2011-01-01"
   no: 57
+  description: "Why separate before-and-after tests in each randomised group are no substitute for comparing the groups."
   citation: "BMJ 2011;342:d561"
   path: "https://doi.org/10.1136/bmj.d561"
   categories: ["Randomised trials"]
@@ -403,6 +460,7 @@
   author: "Altman DG, Bland JM"
   date: "2011-01-01"
   no: 58
+  description: "How to recover an approximate confidence interval from an estimate and its P value."
   citation: "BMJ 2011;343:d2090"
   path: "https://doi.org/10.1136/bmj.d2090"
   categories: ["Uncertainty and confidence intervals", "Hypothesis tests and P values"]
@@ -410,6 +468,7 @@
   author: "Altman DG, Bland JM"
   date: "2011-01-01"
   no: 59
+  description: "How to recover an approximate P value from an estimate and its confidence interval."
   citation: "BMJ 2011;343:d2304"
   path: "https://doi.org/10.1136/bmj.d2304"
   categories: ["Uncertainty and confidence intervals", "Hypothesis tests and P values"]
@@ -417,6 +476,7 @@
   author: "Altman DG, Bland JM"
   date: "2011-01-01"
   no: 60
+  description: "How brackets show the order of operations in formulas."
   citation: "BMJ 2011;343:d570"
   path: "https://doi.org/10.1136/bmj.d570"
   categories: ["Descriptive statistics"]
@@ -424,6 +484,7 @@
   author: "Vickers AJ, Altman DG"
   date: "2013-01-01"
   no: 61
+  description: "The problem of missing outcome data in randomised trials and how it can be addressed."
   citation: "BMJ 2013;346:f3438"
   path: "https://doi.org/10.1136/bmj.f3438"
   categories: ["Missing data", "Randomised trials"]
@@ -431,6 +492,7 @@
   author: "Altman DG, Bland JM"
   date: "2014-01-01"
   no: 62
+  description: "How sampling creates uncertainty in estimates and how that uncertainty is expressed."
   citation: "BMJ 2014;349:g7064"
   path: "https://doi.org/10.1136/bmj.g7064"
   categories: ["Uncertainty and confidence intervals"]
@@ -438,6 +500,7 @@
   author: "Altman DG, Bland JM"
   date: "2014-01-01"
   no: 63
+  description: "Sources of uncertainty, such as bias, that confidence intervals do not capture."
   citation: "BMJ 2014;349:g7065"
   path: "https://doi.org/10.1136/bmj.g7065"
   categories: ["Uncertainty and confidence intervals"]
@@ -445,6 +508,7 @@
   author: "Bland JM, Altman DG"
   date: "2015-01-01"
   no: 64
+  description: "Using repeated resampling of the data to estimate uncertainty."
   citation: "BMJ 2015;350:h2622"
   path: "https://doi.org/10.1136/bmj.h2622"
   categories: ["Statistical methods"]
@@ -452,6 +516,7 @@
   author: "Mansournia MA, Altman DG"
   date: "2016-01-01"
   no: 65
+  description: "Weighting by the inverse of the probability of being observed or treated, to reduce bias."
   citation: "BMJ 2016;352:i189"
   path: "https://doi.org/10.1136/bmj.i189"
   categories: ["Statistical methods"]
@@ -459,6 +524,7 @@
   author: "Cole TJ, Altman DG"
   date: "2017-01-01"
   no: 66
+  description: "What a percentage difference means and why the choice of reference value matters."
   citation: "BMJ 2017;358:j3663"
   path: "https://doi.org/10.1136/bmj.j3663"
   categories: ["Effect measures"]
@@ -466,6 +532,7 @@
   author: "Cole TJ, Altman DG"
   date: "2017-01-01"
   no: 67
+  description: "How natural logarithms give a symmetric measure of percentage difference."
   citation: "BMJ 2017;358:j3683"
   path: "https://doi.org/10.1136/bmj.j3683"
   categories: ["Effect measures", "Transformations"]
@@ -473,6 +540,7 @@
   author: "Mansournia MA, Altman DG"
   date: "2018-01-01"
   no: 68
+  description: "What the population attributable fraction estimates and how to interpret it."
   citation: "BMJ 2018;360:k757"
   path: "https://doi.org/10.1136/bmj.k757"
   categories: ["Effect measures"]

@@ -9,7 +9,7 @@ listing:
     - notes/new/*.qmd
   type: table
   sort: "no desc"
-  fields: [no, title, author, date, citation, categories]
+  fields: [no, title, author, date, citation, description, categories]
   field-display-names:
     no: "No."
     citation: "Reference"
@@ -19,7 +19,7 @@ listing:
   filter-ui: true
   categories: true
   page-size: 100
-  max-description-length: 0
+  max-description-length: 300
 ---
 
 ```{=html}
