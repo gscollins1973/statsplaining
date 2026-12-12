@@ -47,7 +47,7 @@ editor:
 Collins](assets/gary-collins.jpg){fig-alt="Portrait of Professor Gary Collins"}
 
 ::: {}
-## Gary Collins {#gary-collins .unnumbered}
+## Gary Collins, PhD {#gary-collins .unnumbered}
 
 <p class="role">
 
@@ -103,7 +103,7 @@ Find him on
 Riley](assets/richard-riley.jpg){fig-alt="Portrait of Professor Richard Riley"}
 
 ::: {}
-## Richard Riley {#richard-riley .unnumbered}
+## Richard Riley, PhD {#richard-riley .unnumbered}
 
 <p class="role">
 
