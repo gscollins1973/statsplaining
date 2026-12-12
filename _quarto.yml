@@ -37,6 +37,9 @@ website:
     center:
       - text: "Privacy Policy"
         href: privacy-policy.qmd
+      - icon: github
+        aria-label: Statsplaining GitHub
+        href: https://github.com/gscollins1973/statsplaining
     right: "The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care."
   google-analytics: "GTM-TQ8HNHK5"
   cookie-consent: true
