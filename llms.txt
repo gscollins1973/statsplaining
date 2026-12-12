@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [Contact us](https://statsplaining.com/contact.llms.md)
-- [The original authors](https://statsplaining.com/original-authors.llms.md)
-- [BMJ Statistics Notes](https://statsplaining.com/index.llms.md)
-- [About statsplaining](https://statsplaining.com/about.llms.md)
 - [The Statistics Notes](https://statsplaining.com/notes.llms.md)
-- [The current authors](https://statsplaining.com/authors.llms.md)
+- [BMJ Statistics Notes](https://statsplaining.com/index.llms.md)
+- [Contact us](https://statsplaining.com/contact.llms.md)
 - [Privacy policy](https://statsplaining.com/privacy-policy.llms.md)
+- [About statsplaining](https://statsplaining.com/about.llms.md)
+- [The original authors](https://statsplaining.com/original-authors.llms.md)
+- [The current authors](https://statsplaining.com/authors.llms.md)
