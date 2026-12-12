@@ -13,7 +13,7 @@ a{text-underline-offset:.2em}
 
 /* Hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:3rem;align-items:center;padding:3rem 0 2rem}
-.hero h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1;margin:0 0 .6rem;font-weight:800;letter-spacing:-.045em}
+.hero h1{font-size:clamp(2rem,4vw,3rem);line-height:1;margin:0 0 .6rem;font-weight:800;letter-spacing:-.045em}
 .hero .lede{font-size:1.25rem;line-height:1.5;color:var(--sp-ink);margin:0 0 1rem}
 .hero .support{color:var(--sp-muted);font-size:1rem}
 .hero .btn-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
