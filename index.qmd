@@ -1,6 +1,5 @@
 ---
 title: "BMJ Statistics Notes"
-pagetitle: "BMJ Statistics Notes"
 description-meta: "Home of the BMJ Statistics Notes: short, clear explanations of statistical ideas for health and medical research."
 page-layout: full
 toc: false
