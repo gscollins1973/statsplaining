@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.9.38">
@@ -33,6 +33,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="/site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="/">
 <link href="/./assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="/site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="/site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="/site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="/site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="/site_libs/quarto-html/popper.min.js"></script>
@@ -73,13 +75,69 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-TQ8HNHK5"></script>
+
+<script type="text/plain" cookie-consent="tracking">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'GTM-TQ8HNHK5', { 'anonymize_ip': true});
+</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"en-GB"
+  });
+});
+</script> 
+  
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+  body .navbar > .navbar-container,
+  body #quarto-content > main.content {
+    width: 100% !important;
+    max-width: 1360px !important;
+    margin-inline: auto !important;
+    padding-inline: 1.5rem !important;
+  }
+  body #quarto-content > main.content {
+    grid-column: screen-start / screen-end !important;
+  }
+            body .nav-footer {
+    padding-inline: max(1.5rem, calc((100% - 1360px) / 2 + 1.5rem)) !important;
+  }
+  body .nav-footer-left,
+  body .nav-footer-right {
+    margin: 0 !important;
+    padding-inline: 0 !important;
+  }
+  body .nav-footer-left { text-align: left !important; }
+  body .nav-footer-right { text-align: right !important; }
+</style>
 
 
 <link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Page not found | statsplaining">
+<meta property="og:description" content="The BMJ Statistics Notes: statistical ideas explained clearly.">
+<meta property="og:site_name" content="statsplaining">
+<meta name="twitter:title" content="Page not found | statsplaining">
+<meta name="twitter:description" content="The BMJ Statistics Notes: statistical ideas explained clearly.">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://statsplaining.com/404.html">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -269,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="/notes.html"> 
 <span class="menu-text">Articles</span></a>
@@ -278,7 +336,7 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Authors</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-authors">    
         <li>
     <a class="dropdown-item" href="/authors.html">
  <span class="dropdown-text">Current series</span></a>
@@ -292,6 +350,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="/about.html"> 
 <span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/contact.html"> 
+<span class="menu-text">Contact us</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -424,7 +486,7 @@ The page you were looking for may have moved, been renamed, or never existed. Ev
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/statsplaining\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -755,11 +817,23 @@ The page you were looking for may have moved, been renamed, or never existed. Ev
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Statistics Notes were first published in The BMJ. This site catalogues them and links to the originals.</p>
+<p>Statistics Notes are published in <em>The BMJ</em>. This site catalogues them and links to the originals.</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="/privacy-policy.html">
+<p>Privacy Policy</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/gscollins1973/statsplaining">
+      <i class="bi bi-github" role="img" aria-label="Statsplaining GitHub">
+</i> 
+    </a>
+  </li>  
+</ul>
+    <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
 <p>The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care.</p>
 </div>
