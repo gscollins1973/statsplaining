@@ -1,6 +1,8 @@
 # The current authors
 
-Leading the Statistics Notes series in 2027
+# The current authors
+
+### Leading the Statistics Notes series in 2027
 
 **Authors** [Gary Collins](#gary-collins) [Richard Riley](#richard-riley)
 

@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b45cd523bcf2219fc4180df57971efa4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-c27100e1b881a2d89b91d02d43c258da.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-284f1bee4bce063b14d5ae31bd4403bb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-db10accaec32951b84954ea8e7fa3f9a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-284f1bee4bce063b14d5ae31bd4403bb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -136,14 +136,12 @@ cookieconsent.run({
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="The current authors – statsplaining">
-<meta property="og:description" content="Leading the Statistics Notes series in 2027">
 <meta property="og:image" content="https://statsplaining.com/assets/gary-collins.jpg">
 <meta property="og:site_name" content="statsplaining">
 <meta property="og:image:alt" content="Portrait of Professor Gary Collins">
 <meta property="og:image:height" content="1140">
 <meta property="og:image:width" content="1140">
 <meta name="twitter:title" content="The current authors – statsplaining">
-<meta name="twitter:description" content="Leading the Statistics Notes series in 2027">
 <meta name="twitter:image" content="https://statsplaining.com/assets/gary-collins.jpg">
 <meta name="twitter:image:alt" content="Portrait of Professor Gary Collins">
 <meta name="twitter:card" content="summary_large_image">
@@ -383,31 +381,15 @@ cookieconsent.run({
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">The current authors</h1></header>
 
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">The current authors</h1>
-<p class="subtitle lead">Leading the Statistics Notes series in 2027</p>
-</div>
-
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
+<header id="title-block-header">
 
 
 </header>
@@ -420,27 +402,48 @@ cookieconsent.run({
     flex-direction: column;
     gap: 0.4rem;
     font-size: 0.9rem;
+    margin-bottom: 1.5rem;
   }
   @media (min-width: 992px) {
-    body #quarto-content > main.content {
-      padding-right: 220px !important;
+    .authors-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 170px;
+      gap: 2rem;
+      align-items: start;
+    }
+    .authors-nav-col {
+      grid-column: 2;
+      grid-row: 1;
+      position: sticky;
+      top: 7rem;
+    }
+    .authors-main {
+      grid-column: 1;
+      grid-row: 1;
     }
     .author-nav {
-      position: fixed;
-      top: 7rem;
-      right: max(1.5rem, calc((100% - 1360px) / 2 + 1.5rem));
-      width: 170px;
       padding-left: 1rem;
       border-left: 2px solid var(--sp-line);
     }
   }
 </style>
-
+<div class="hero">
+<section id="the-current-authors" class="level1 unnumbered hero-text">
+<h1 class="unnumbered">The current authors</h1>
+<section id="leading-the-statistics-notes-series-in-2027" class="level3 lede">
+<h3 class="anchored" data-anchor-id="leading-the-statistics-notes-series-in-2027">Leading the Statistics Notes series in 2027</h3>
+</section>
+</section>
+</div>
+<div class="authors-layout">
+<div class="authors-nav-col">
 <nav class="author-nav" aria-label="Authors">
   <strong>Authors</strong>
   <a href="#gary-collins">Gary Collins</a>
   <a href="#richard-riley">Richard Riley</a>
 </nav>
+</div>
+<div class="authors-main">
 <div class="profile">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -482,6 +485,8 @@ Find him on <a href="https://www.linkedin.com/in/richard-riley-r%C2%B2-300227291
 <a href="https://www.ipdma.co.uk/">Individual Participant Data (IPD) Meta-Analysis (ipdma.co.uk)</a><br>
 Richard has his own <a href="https://www.youtube.com/@Richard_D_Riley">YouTube</a> channel</p>
 </section>
+</div>
+</div>
 </div>
 
 

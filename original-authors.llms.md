@@ -1,6 +1,8 @@
 # The original authors
 
-The Statistics Notes of 1994 to 2018
+# The original authors
+
+### The Statistics Notes of 1994 to 2018
 
 The first Statistics Note appeared in The BMJ in 1994. Doug Altman and Martin Bland wrote all of the 68 notes in the original series, in some cases with co-authors.
 

@@ -1,6 +1,8 @@
 # The Statistics Notes
 
-Every note in the BMJ series, searchable by title, author, year or topic.
+# The Statistics Notes
+
+### Every note in the BMJ series, searchable by title, author, year or topic.
 
 Titles link to the original article via its DOI.
 
