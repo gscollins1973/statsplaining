@@ -1,0 +1,7 @@
+# statsplaining
+
+> The BMJ Statistics Notes: statistical ideas explained clearly.
+
+## Pages
+
+- [index](https://statsplaining.com/index.llms.md)

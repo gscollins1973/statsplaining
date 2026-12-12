@@ -8,6 +8,7 @@ website:
   title: "statsplaining"
   site-url: "https://statsplaining.com"
   description: "The BMJ Statistics Notes: statistical ideas explained clearly."
+  llms-txt: true
   open-graph: true
   twitter-card: true
   favicon: assets/favicon.svg
