@@ -2,9 +2,9 @@
 
 # Statistical concepts, explained clearly
 
-### The home of *The BMJ* Statistics Notes series
+### The home of *The BMJ* Statistics Notes series
 
-[Announced in the BMJ](http://doi.org/10.1136/bmj-2026-101528), the series is being restarted in 2027, led and written by BMJ Statistics Editors, Professors [Gary Collins](authors.llms.md#gary-collins) and [Richard Riley](authors.llms.md#richard-riley).\
+[Announced in The BMJ](http://doi.org/10.1136/bmj-2026-101528), the series is being restarted in 2027, led and written by BMJ Statistics Editors, Professors [Gary Collins](authors.llms.md#gary-collins) and [Richard Riley](authors.llms.md#richard-riley).\
 \
 Alongside the new notes will be short explainer videos. You can browse and search all Statistics Notes, including those from the original series by Doug Altman and Martin Bland.
 
