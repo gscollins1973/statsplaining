@@ -4,11 +4,11 @@
 
 ### We’d like to hear from you
 
-Have a question about a Statistics Note, an idea for a topic you want us to write about, or feedback on the website? Send us a message and we will get back to you as soon as we can; Email [Gary Collins and Richard Riley](mailto:g.s.collins@bham.ac.uk,r.d.riley@bham.ac.uk?subject=Statistics%20Notes)
+Have a question about a Statistics Note, or an idea for a topic you want us to write about Send us a message and we will get back to you as soon as we can; Email [Gary Collins and Richard Riley](mailto:g.s.collins@bham.ac.uk,r.d.riley@bham.ac.uk?subject=Statistics%20Notes)
 
 ## Get in touch with any website issues
 
-**Email:** [g.s.collins@bham.ac.uk](mailto:g.s.collins@bham.ac.uk?subject=Statistics%20Notes%20Website)
+**Email:** [Gary Collins](mailto:g.s.collins@bham.ac.uk?subject=Statistics%20Notes%20Website)
 
 ## Before you write
 
