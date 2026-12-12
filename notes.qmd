@@ -1,7 +1,5 @@
 ---
 title: "The Statistics Notes"
-subtitle: "Every note in the BMJ series, searchable by title, author, year or topic."
-page-layout: full
 listing:
   id: notes-table
   contents:
@@ -20,6 +18,9 @@ listing:
   categories: true
   page-size: 100
   max-description-length: 300
+page-layout: full
+toc: false
+title-block-style: none
 ---
 
 ```{=html}
@@ -52,7 +53,19 @@ listing:
 </style>
 ```
 
+:::::: hero
+::::: hero-text
+# The Statistics Notes {.unnumbered}
+
+::: lede
+### Every note in the BMJ series, searchable by title, author, year or topic.
+:::
+
+::: support
 Titles link to the original article via its DOI.
+:::
+:::::
+::::::
 
 ::: {#notes-table}
 :::

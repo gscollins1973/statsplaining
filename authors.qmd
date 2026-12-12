@@ -1,14 +1,12 @@
 ---
 title: "The current authors"
-subtitle: "Leading the Statistics Notes series in 2027"
-toc: true
-toc-location: right
-toc-title: "Authors"
-toc-depth: 2
 smooth-scroll: true
 editor: 
   markdown: 
     wrap: 72
+page-layout: full
+toc: false
+title-block-style: none
 ---
 
 ```{=html}
@@ -19,29 +17,55 @@ editor:
     flex-direction: column;
     gap: 0.4rem;
     font-size: 0.9rem;
+    margin-bottom: 1.5rem;
   }
   @media (min-width: 992px) {
-    body #quarto-content > main.content {
-      padding-right: 220px !important;
+    .authors-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 170px;
+      gap: 2rem;
+      align-items: start;
+    }
+    .authors-nav-col {
+      grid-column: 2;
+      grid-row: 1;
+      position: sticky;
+      top: 7rem;
+    }
+    .authors-main {
+      grid-column: 1;
+      grid-row: 1;
     }
     .author-nav {
-      position: fixed;
-      top: 7rem;
-      right: max(1.5rem, calc((100% - 1360px) / 2 + 1.5rem));
-      width: 170px;
       padding-left: 1rem;
       border-left: 2px solid var(--sp-line);
     }
   }
 </style>
+```
 
+:::::: hero
+::::: hero-text
+# The current authors {.unnumbered}
+
+::: lede
+### Leading the Statistics Notes series in 2027
+:::
+:::::
+::::::
+
+::::::: authors-layout
+:::::: authors-nav-col
+```{=html}
 <nav class="author-nav" aria-label="Authors">
   <strong>Authors</strong>
   <a href="#gary-collins">Gary Collins</a>
   <a href="#richard-riley">Richard Riley</a>
 </nav>
 ```
+::::::
 
+:::::: authors-main
 :::: profile
 ![Professor Gary
 Collins](assets/gary-collins.jpg){fig-alt="Portrait of Professor Gary Collins"}
@@ -149,3 +173,5 @@ Richard has his own [YouTube](https://www.youtube.com/@Richard_D_Riley)
 channel
 :::
 ::::
+::::::
+:::::::
