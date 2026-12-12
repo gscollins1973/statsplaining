@@ -19,25 +19,30 @@ listing:
   max-description-length: 0
 ---
 
-:::::: hero
-:::: hero-text
+::::::::: hero
+:::::: hero-text
 # Statistical concepts, explained clearly {.unnumbered}
 
 ::: lede
-### The home of *The BMJ*[&emsp13;]{.bmj-gap}Statistics Notes series
+### The home of *The BMJ*[ ]{.bmj-gap}Statistics Notes series
 :::
 
 ::: support
-[Announced in The BMJ](http://doi.org/10.1136/bmj-2026-101528), the series is being restarted in 2027, led and written by BMJ Statistics Editors, Professors [Gary Collins](authors.qmd#gary-collins) and [Richard Riley](authors.qmd#richard-riley). \
+[Announced in *The BMJ*](http://doi.org/10.1136/bmj-2026-101528), the
+series is being restarted in 2027, led and written by BMJ Statistics
+Editors, Professors [Gary Collins](authors.qmd#gary-collins) and [Richard
+Riley](authors.qmd#richard-riley).\
 \
-Alongside the new notes will be short explainer videos. You can browse and search all Statistics Notes, including those from the original series by Doug Altman and Martin Bland.
+Alongside the new notes will be short explainer videos. You can browse and
+search all Statistics Notes, including those from the original series by
+Doug Altman and Martin Bland.
 :::
 
 ::: btn-row
 <a class="btn-sp primary" href="notes.html">Browse the
 notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a>
 :::
-::::
+::::::
 
 ::: {.hero-figure .content-hidden when-format="llms-txt"}
 ```{=html}
@@ -46,9 +51,13 @@ notes</a><a class="btn-sp ghost" href="authors.html">Meet the authors</a>
 :::
 
 ::: {.content-visible when-format="llms-txt"}
-Figure: odds ratios (95% CI) for a treatment effect are 1.30 (1.11 to 1.52) in subgroup A and 0.98 (0.78 to 1.23) in subgroup B. The two intervals overlap, yet the ratio of the two effects is 1.33 (1.01 to 1.75), which excludes 1. Overlapping confidence intervals do not show that two effects are the same.
+Figure: odds ratios (95% CI) for a treatment effect are 1.30 (1.11 to 1.52)
+in subgroup A and 0.98 (0.78 to 1.23) in subgroup B. The two intervals
+overlap, yet the ratio of the two effects is 1.33 (1.01 to 1.75), which
+excludes 1. Overlapping confidence intervals do not show that two effects
+are the same.
 :::
-::::::
+:::::::::
 
 ## Latest notes
 
