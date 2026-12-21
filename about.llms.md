@@ -9,11 +9,3 @@ The series is being restarted, led by [Gary Collins and Richard Riley](authors.l
 ## How the catalogue works
 
 Each entry links to the published article through its DOI. Notes can be filtered by topic, sorted by number, author or year, and searched from the box on the [Notes](notes.llms.md) page or the search icon in the navigation bar.
-
-## A note on references
-
-Some DOIs in the catalogue were assembled from journal URL patterns rather than checked against the publisher. Notes 1 and 53 are the least certain. If a link fails, search for the title on [bmj.com](https://www.bmj.com).
-
-## Contributing a new note
-
-New notes are plain Quarto documents. See the project README for the short recipe.

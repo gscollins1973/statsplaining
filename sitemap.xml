@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://statsplaining.com/notes.html</loc>
-    <lastmod>2026-12-12T20:26:47.964Z</lastmod>
-  </url>
-  <url>
     <loc>https://statsplaining.com/index.html</loc>
-    <lastmod>2026-12-12T20:26:47.964Z</lastmod>
-  </url>
-  <url>
-    <loc>https://statsplaining.com/contact.html</loc>
-    <lastmod>2026-12-12T20:26:47.948Z</lastmod>
-  </url>
-  <url>
-    <loc>https://statsplaining.com/privacy-policy.html</loc>
-    <lastmod>2026-12-12T20:26:47.964Z</lastmod>
+    <lastmod>2026-12-21T22:43:47.670Z</lastmod>
   </url>
   <url>
     <loc>https://statsplaining.com/about.html</loc>
-    <lastmod>2026-12-12T20:26:47.947Z</lastmod>
+    <lastmod>2026-12-21T22:43:47.653Z</lastmod>
   </url>
   <url>
     <loc>https://statsplaining.com/original-authors.html</loc>
-    <lastmod>2026-12-12T20:26:47.964Z</lastmod>
+    <lastmod>2026-12-21T22:43:47.671Z</lastmod>
+  </url>
+  <url>
+    <loc>https://statsplaining.com/notes.html</loc>
+    <lastmod>2026-12-21T22:43:47.670Z</lastmod>
+  </url>
+  <url>
+    <loc>https://statsplaining.com/contact.html</loc>
+    <lastmod>2026-12-21T22:43:47.654Z</lastmod>
+  </url>
+  <url>
+    <loc>https://statsplaining.com/privacy-policy.html</loc>
+    <lastmod>2026-12-21T22:43:47.671Z</lastmod>
   </url>
   <url>
     <loc>https://statsplaining.com/authors.html</loc>
-    <lastmod>2026-12-12T20:26:47.948Z</lastmod>
+    <lastmod>2026-12-21T22:43:47.654Z</lastmod>
   </url>
 </urlset>
